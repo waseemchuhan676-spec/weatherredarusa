@@ -51,6 +51,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "name": "Central Plains Weather Radar - Live Doppler Map for Tornado Alley",
       "url": "https://weatherradarusa.online/regions/central-plains-radar.html",
       "description": "Track live Central Plains weather radar in real time. Interactive Doppler radar loop, tornado and supercell tracking, large hail alerts and NWS coverage for Oklahoma City and Dallas.",
+      "dateModified": "2026-11-28",
       "provider": {
         "@type": "Organization",
         "@name": "Weather Radar USA",
@@ -103,7 +104,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
           "name": "Which NOAA NEXRAD radar stations cover the Central Plains?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The primary National Weather Service Doppler radar stations serving the Central Plains include KTLX (Oklahoma City) and KFWS (Dallas / Fort Worth). Each operates with high-frequency S-band dual-polarization technology to monitor severe storms, hail, and precipitation within a 230-nautical-mile radius."
+            "text": "The primary National Weather Service Doppler radar stations serving the Central Plains are KTLX (Oklahoma City) and KFWS (Dallas / Fort Worth), with 14 more across Oklahoma, Kansas, Missouri, Iowa, Nebraska and North Texas. Each is an S-band dual-polarization radar that monitors severe storms, hail and precipitation \u2014 Doppler velocity data reaches 230 km (143 miles), and reflectivity reaches 460 km (248 nautical miles)."
           }
         },
         {
@@ -120,6 +121,14 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. Use the city links below for live radar in Oklahoma City and Dallas, or search any city or 5-digit ZIP code on our homepage map."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far can a NEXRAD radar see?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A WSR-88D NEXRAD radar sees reflectivity out to 460 km (248 nautical miles) and Doppler velocity out to 230 km (143 miles). In practice the lowest radar beam climbs as it travels, so a distant storm is seen higher up \u2014 the station nearest you gives the clearest low-level view."
           }
         }
       ]
@@ -572,19 +581,44 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         <!-- Regional Weather & Radar Guide -->
         <section class="city-guide-section">
             <h2>🌇️ Central Plains Weather &amp; Live Doppler Radar Guide</h2>
-            <p>The Central Plains are the core of Tornado Alley: flat terrain where warm, moist Gulf air meets cool, dry air from the Rockies, capped by strong upper-level winds. Spring is peak tornado season, when supercell thunderstorms produce the most violent tornadoes and largest hail in the United States. Winter brings ice storms and blizzards to the same corridor.</p>
+            <p>The Central Plains are the core of Tornado Alley: flat terrain where warm, moist Gulf air meets cool, dry air from the Rockies, capped by strong upper-level winds. Spring is peak tornado season, when supercell thunderstorms produce some of the most violent tornadoes and largest hail in the United States. Winter brings ice storms and blizzards to the same corridor.</p>
 
-            <h3>📡 NOAA NEXRAD Stations: KTLX & KFWS (Oklahoma City & Dallas / Fort Worth)</h3>
-            <p>Our interactive Central Plains radar connects directly to NOAA Level-III NEXRAD stations across the region, including <strong>KTLX</strong> (Oklahoma City) and <strong>KFWS</strong> (Dallas / Fort Worth). These dual-polarization S-band Doppler radars detect horizontal and vertical hydrometeor dimensions, allowing meteorologists and residents to distinguish between light rain, hail cores, sleet, snow, and tornadic debris signatures in the most tornado-watched skies in America.</p>
+            <h3>📡 NOAA NEXRAD Stations Across the Central Plains</h3>
+            <p>Our interactive Central Plains radar connects directly to NOAA Level-III NEXRAD stations across the region. Two stations anchor the heart of Tornado Alley — <strong>KTLX</strong> (Oklahoma City) and <strong>KFWS</strong> (Dallas / Fort Worth) — and 14 more cover the rest of Oklahoma, Kansas, Missouri, Iowa, Nebraska and North Texas. These dual-polarization S-band Doppler radars detect horizontal and vertical hydrometeor dimensions, allowing meteorologists and residents to distinguish between light rain, hail cores, sleet, snow, and tornadic debris signatures in the most tornado-watched skies in America.</p>
+
+            <h2>Central Plains NEXRAD Radar Stations</h2>
+            <p>The Central Plains are covered by 16 NEXRAD (WSR-88D) Doppler radar stations run by the National Weather Service. Each station scans its own area, and the regional loop on this page stitches their data together. If you live near one of these cities, that station gives you the sharpest view of storms overhead.</p>
+            <div style="overflow-x:auto;margin:16px 0">
+            <table style="width:100%;border-collapse:collapse;font-size:15px">
+            <tr><th style="text-align:left;padding:10px 12px;border:1px solid #dbe7f3;background:#eef4fb">Station</th><th style="text-align:left;padding:10px 12px;border:1px solid #dbe7f3;background:#eef4fb">Location</th></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KTLX</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Oklahoma City, OK</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KINX</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Tulsa, OK</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KVNX</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Vance AFB / Enid, OK</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KFDR</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Altus AFB / Frederick, OK</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KICT</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Wichita, KS</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KDDC</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Dodge City, KS</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KGLD</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Goodland, KS</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KTWX</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Topeka, KS</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KEAX</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Kansas City, MO</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KSGF</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Springfield, MO</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KDMX</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Des Moines, IA</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KOAX</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Omaha, NE</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KLNX</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">North Platte, NE</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KUEX</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Hastings, NE</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KFWS</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Dallas / Fort Worth, TX</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><strong>KAMA</strong></td><td style="padding:9px 12px;border:1px solid #dbe7f3">Amarillo, TX</td></tr>
+            </table>
+            </div>
+            <p style="margin-top:12px;">Station codes follow the National Weather Service radar network (source: NOAA). The closest station to you is usually the best one to watch during severe weather.</p>
 
             <div class="radar-meta-grid">
                 <div class="radar-meta-item">
                     <div class="radar-meta-label">Radar Stations</div>
-                    <div class="radar-meta-val">KTLX - Oklahoma City, KFWS - Dallas / Fort Worth</div>
+                    <div class="radar-meta-val">KTLX · KFWS + 14 more</div>
                 </div>
                 <div class="radar-meta-item">
                     <div class="radar-meta-label">Coverage Radius</div>
-                    <div class="radar-meta-val">230 Nautical Miles</div>
+                    <div class="radar-meta-val">230 km velocity · 460 km reflectivity</div>
                 </div>
                 <div class="radar-meta-item">
                     <div class="radar-meta-label">Radar Frequency</div>
@@ -625,7 +659,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 <details class="faq-item">
                     <summary class="faq-question">Which NOAA NEXRAD radar stations cover the Central Plains?</summary>
                     <div class="faq-answer">
-                        The primary National Weather Service Doppler radar stations serving the Central Plains include KTLX (Oklahoma City) and KFWS (Dallas / Fort Worth). Each operates with high-frequency S-band dual-polarization technology to monitor severe storms, hail, and precipitation within a 230-nautical-mile radius.
+                        The primary National Weather Service Doppler radar stations serving the Central Plains are KTLX (Oklahoma City) and KFWS (Dallas / Fort Worth), with 14 more across Oklahoma, Kansas, Missouri, Iowa, Nebraska and North Texas. Each is an S-band dual-polarization radar that monitors severe storms, hail and precipitation — Doppler velocity data reaches 230 km (143 miles), and reflectivity reaches 460 km (248 nautical miles).
                     </div>
                 </details>
 
@@ -640,6 +674,13 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <summary class="faq-question">Can I check radar for a specific Central Plains city?</summary>
                     <div class="faq-answer">
                         Yes. Use the city links below for live radar in Oklahoma City and Dallas, or search any city or 5-digit ZIP code on our homepage map.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">How far can a NEXRAD radar see?</summary>
+                    <div class="faq-answer">
+                        A WSR-88D NEXRAD radar sees reflectivity out to 460 km (248 nautical miles) and Doppler velocity out to 230 km (143 miles). In practice the lowest radar beam climbs as it travels, so a distant storm is seen higher up — the station nearest you gives the clearest low-level view.
                     </div>
                 </details>
 
