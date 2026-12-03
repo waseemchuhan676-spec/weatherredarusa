@@ -104,6 +104,11 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       ]
     },
     {
+      "@type": "WebPage",
+      "@id": "https://weatherradarusa.online/radar-rain-totals.html",
+      "dateModified": "2026-12-03"
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
@@ -111,7 +116,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
           "name": "How much rain has fallen in my area in the last 24 hours?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use the 24-hour view on the map above and zoom to your town: every colored area shows the radar-estimated rainfall total for the last 24 hours, in inches. Light blue is a trace to about a tenth of an inch, green is roughly a quarter to one inch, yellow and orange are one to three inches, and red, purple and white are three inches and more. The totals update once an hour, usually within a few minutes after the hour. For an official number at one exact spot, compare with the nearest National Weather Service rain gauge or the NWS point forecast — radar estimates the average over about a 1-kilometre square, not the reading at your door."
+            "text": "Use the 24-hour view on the map above and zoom to your town: every colored area shows the radar-estimated rainfall total for the last 24 hours, in inches. Light blue is a trace to about half an inch, green is roughly half an inch to two inches, yellow and orange are two to five inches, red is five to nine inches, purple is nine to sixteen inches, and white is sixteen inches and more. The totals update once an hour, usually within a few minutes after the hour. For an official number at one exact spot, compare with the nearest National Weather Service rain gauge or the NWS point forecast — radar estimates the average over about a 1-kilometre square, not the reading at your door."
           }
         },
         {
@@ -127,7 +132,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
           "name": "What is storm total precipitation, and how is it different from the 24-hour total?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Storm total precipitation is the National Weather Service radar product (NTP) that adds up all the rain from the start of one storm until it ends, however long the storm lasts — a 6-hour storm gets a 6-hour total, a 3-day storm gets a 3-day total. The 24-hour total on this page is different: it is a fixed window, always the last 24 hours, no matter how many storms passed through. Use the storm total to judge one storm, and the 24-hour total to compare today with yesterday or to check the last day's rain at a glance."
+            "text": "Storm total precipitation is the National Weather Service radar product (NTP) that adds up all the rain since the last one-hour break in precipitation — the total keeps growing until rain stops for a full hour anywhere in the radar's range, then a new storm total starts. A 6-hour storm gets a 6-hour total, a 3-day storm gets a 3-day total. One limit: the product only covers the short range, out to 124 nautical miles (about 143 miles) from the radar, so for rain farther away you need the neighbouring radar. The 24-hour total on this page is different: it is a fixed window, always the last 24 hours, no matter how many storms passed through. Use the storm total to judge one storm, and the 24-hour total to compare today with yesterday or to check the last day's rain at a glance."
           }
         },
         {
@@ -152,6 +157,22 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. The map shows the latest NOAA MRMS quantitative precipitation estimate, a radar-based accumulation that updates once an hour, usually within a few minutes after the hour, and the page re-fetches it automatically. The 1-hour view covers the last hour and the 24-hour view covers the last 24 hours. Because it is an hourly product, the map changes once an hour rather than every few minutes like the live reflectivity loop — the 'last checked' time under the map tells you exactly when it was fetched."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate are radar rain totals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are estimates, not measurements, so there is no single accuracy figure — it depends on where you are. As a rule of thumb, in flat country with good radar coverage the radar total usually lands within about 10 to 15 percent of a nearby rain gauge (How Much Fell, which checks NOAA radar estimates against volunteer CoCoRaHS gauges). The gap widens far from a radar, where the beam passes high above the ground, in mountains where hills block the beam, and when hail or melting snow inflates the total. The gauge-corrected Multi-Sensor QPE is the more accurate product where it matters; the radar-only totals on this page are the better picture of the whole storm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between radar-only QPE and gauge-corrected QPE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Radar-only QPE — the totals on this map — comes from radar alone: reflectivity turned into rain rates and added up over 1 or 24 hours, on a 1-kilometre grid. Multi-Sensor QPE starts from the same radar totals and then blends in rain gauges — about 20,000 hourly gauge observations across the MRMS domains — plus model rainfall forecasts where radar coverage is poor. It comes in two passes: Pass 1, about 20 minutes behind with fewer gauges included, and Pass 2, about an hour behind with most gauges included. Use the radar-only map for the live picture during a storm, and the gauge-corrected product when you need the most accurate total after the rain has ended."
           }
         }
       ]
@@ -699,8 +720,19 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                         <div><strong style="color:#a400a4;">9.00 – 16.00 in (24 h):</strong> Extreme — purple; a major flood event</div>
                         <div><strong style="color:#c0c0ff;">16.00 – 24.00+ in (24 h):</strong> Record-level — white to pale blue; historic rainfall</div>
                     </div>
-                    <p>On the 1-hour view the same colors mean smaller amounts: blue up to about 0.2 inches, green up to 1 inch, yellow up to 2 inches, red from 3 inches, purple from 4 inches, and white above 6 inches in a single hour. Two things to keep in mind. First, always check which window you are looking at — the same green that means "a rainy day" on the 24-hour view means "raining hard right now" on the 1-hour view. Second, totals are an average over about a 1-kilometre square, so one street can be wetter than the color over it suggests.</p>
+                    <p>On the 1-hour view the same colors mean smaller amounts, matching the stops on the map legend: blue up to about 0.05 inches, green up to about 0.6 inches, yellow around 1 inch, orange around 1.5 inches, red from about 3 inches, and white above about 8 inches in a single hour. Two things to keep in mind. First, always check which window you are looking at — the same green that means "a rainy day" on the 24-hour view means "raining hard right now" on the 1-hour view. Second, totals are an average over about a 1-kilometre square, so one street can be wetter than the color over it suggests.</p>
 
+                    <h3>All Seven MRMS Rainfall Windows</h3>
+                    <p>The map on this page shows two windows, but the same MRMS QPE service publishes seven accumulation periods — 1, 3, 6, 12, 24, 48 and 72 hours — all in inches on the same 1-kilometre grid. Inside MRMS itself, the 1-hour field is refreshed every 2 minutes and the longer windows hourly at the top of the hour; the image service this page draws from is usually updated by about four minutes past the hour. Longer windows are the ones for slow storms: a 72-hour total is what shows the rain behind a river flood, while a 1-hour total is what warns of a flash flood.</p>
+                    <div style="background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;padding:14px;margin-bottom:18px;font-size:0.88rem;line-height:1.9;">
+                        <div><strong>1 hour:</strong> the last 60 minutes — flash-flood watch during a storm</div>
+                        <div><strong>3 hours:</strong> the last 3 hours — one storm cell or squall line</div>
+                        <div><strong>6 hours:</strong> the last 6 hours — a morning or evening storm</div>
+                        <div><strong>12 hours:</strong> the last 12 hours — overnight rain</div>
+                        <div><strong>24 hours:</strong> the last 24 hours — the whole day's rain</div>
+                        <div><strong>48 hours:</strong> the last 2 days — a slow storm, or two storms in a row</div>
+                        <div><strong>72 hours:</strong> the last 3 days — a multi-day storm, and the rain behind river flooding</div>
+                    </div>
                     <h3>What Rain Totals Are For</h3>
                     <ul>
                         <li><strong>Flash flooding:</strong> watch the 1-hour view during a storm — deep yellow, orange or red over your area means rain is falling fast enough to matter, and the 24-hour view shows whether the ground is already soaked.</li>
@@ -712,8 +744,8 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     </ul>
 
                     <h3>How Rain Totals Are Made</h3>
-                    <p>The picture starts at more than 160 <strong>WSR-88D NEXRAD</strong> Doppler radar stations across the United States, jointly operated by the National Weather Service, the Department of Defense, and the Federal Aviation Administration. Each radar measures reflectivity — how strongly precipitation bounces its microwave pulses back — and turns it into a rain rate with a reflectivity-to-rainfall relationship (a Z–R relationship). The National Weather Service's single-radar one-hour product (N1P) uses its Precipitation Processing System algorithm for this step.</p>
-                    <p><strong>MRMS</strong> then mosaics all those radars onto one 1-kilometre grid and adds the rain rates up over time: the last hour for the 1-hour total, the last 24 hours for the 24-hour total. The layer on this page is the National Weather Service's MRMS QPE Image Service, which is radar-only — a separate gauge-corrected MultiSensor QPE also exists, blending in about 7,000 rain gauges, but this service shows the radar estimate alone. The totals update once an hour, usually within a few minutes after the hour. The National Weather Service also publishes a storm-total precipitation product (NTP), which accumulates from the start of one storm until it ends, rather than over a fixed window.</p>
+                    <p>The picture starts at 158 <strong>WSR-88D NEXRAD</strong> Doppler radar stations across the United States (National Weather Service radar list, August 2026), jointly operated by the National Weather Service, the Department of Defense, and the Federal Aviation Administration. Each radar measures reflectivity — how strongly precipitation bounces its microwave pulses back — and turns it into a rain rate with a reflectivity-to-rainfall relationship (a Z–R relationship). The National Weather Service's single-radar one-hour product (N1P) uses its Precipitation Processing System algorithm for this step.</p>
+                    <p><strong>MRMS</strong> then mosaics all those radars onto one 1-kilometre grid and adds the rain rates up over time: the last hour for the 1-hour total, the last 24 hours for the 24-hour total. The layer on this page is the National Weather Service's MRMS QPE Image Service, which is radar-only — a separate gauge-corrected MultiSensor QPE also exists, blending in about 20,000 hourly rain-gauge observations, but this service shows the radar estimate alone. The totals update once an hour, usually within a few minutes after the hour. The National Weather Service also publishes a storm-total precipitation product (NTP), which accumulates since the last one-hour break in precipitation, rather than over a fixed window — and only out to 124 nautical miles (about 143 miles) from the radar.</p>
 
                     <h3>What Rain Totals Can't Tell You</h3>
                     <ul>
@@ -734,7 +766,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                             <span class="faq-icon">+</span>
                         </button>
                         <div class="faq-answer">
-                            Use the 24-hour view on the map above and zoom to your town: every colored area shows the radar-estimated rainfall total for the last 24 hours, in inches. Light blue is a trace to about a tenth of an inch, green is roughly a quarter to one inch, yellow and orange are one to three inches, and red, purple and white are three inches and more. The totals update once an hour, usually within a few minutes after the hour. For an official number at one exact spot, compare with the nearest National Weather Service rain gauge or the NWS point forecast — radar estimates the average over about a 1-kilometre square, not the reading at your door.
+                            Use the 24-hour view on the map above and zoom to your town: every colored area shows the radar-estimated rainfall total for the last 24 hours, in inches. Light blue is a trace to about half an inch, green is roughly half an inch to two inches, yellow and orange are two to five inches, red is five to nine inches, purple is nine to sixteen inches, and white is sixteen inches and more. The totals update once an hour, usually within a few minutes after the hour. For an official number at one exact spot, compare with the nearest National Weather Service rain gauge or the NWS point forecast — radar estimates the average over about a 1-kilometre square, not the reading at your door.
                         </div>
                     </div>
                     <div class="faq-item">
@@ -752,7 +784,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                             <span class="faq-icon">+</span>
                         </button>
                         <div class="faq-answer">
-                            Storm total precipitation is the National Weather Service radar product (NTP) that adds up all the rain from the start of one storm until it ends, however long the storm lasts — a 6-hour storm gets a 6-hour total, a 3-day storm gets a 3-day total. The 24-hour total on this page is different: it is a fixed window, always the last 24 hours, no matter how many storms passed through. Use the storm total to judge one storm, and the 24-hour total to compare today with yesterday or to check the last day's rain at a glance.
+                            Storm total precipitation is the National Weather Service radar product (NTP) that adds up all the rain since the last one-hour break in precipitation — the total keeps growing until rain stops for a full hour anywhere in the radar's range, then a new storm total starts. A 6-hour storm gets a 6-hour total, a 3-day storm gets a 3-day total. One limit: the product only covers the short range, out to 124 nautical miles (about 143 miles) from the radar, so for rain farther away you need the neighbouring radar. The 24-hour total on this page is different: it is a fixed window, always the last 24 hours, no matter how many storms passed through. Use the storm total to judge one storm, and the 24-hour total to compare today with yesterday or to check the last day's rain at a glance.
                         </div>
                     </div>
                     <div class="faq-item">
@@ -782,8 +814,26 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                             Yes. The map shows the latest NOAA MRMS quantitative precipitation estimate, a radar-based accumulation that updates once an hour, usually within a few minutes after the hour, and the page re-fetches it automatically. The 1-hour view covers the last hour and the 24-hour view covers the last 24 hours. Because it is an hourly product, the map changes once an hour rather than every few minutes like the live reflectivity loop — the 'last checked' time under the map tells you exactly when it was fetched.
                         </div>
                     </div>
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>How accurate are radar rain totals?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            They are estimates, not measurements, so there is no single accuracy figure — it depends on where you are. As a rule of thumb, in flat country with good radar coverage the radar total usually lands within about 10 to 15 percent of a nearby rain gauge (How Much Fell, which checks NOAA radar estimates against volunteer CoCoRaHS gauges). The gap widens far from a radar, where the beam passes high above the ground, in mountains where hills block the beam, and when hail or melting snow inflates the total. The gauge-corrected Multi-Sensor QPE is the more accurate product where it matters; the radar-only totals on this page are the better picture of the whole storm.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>What is the difference between radar-only QPE and gauge-corrected QPE?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Radar-only QPE — the totals on this map — comes from radar alone: reflectivity turned into rain rates and added up over 1 or 24 hours, on a 1-kilometre grid. Multi-Sensor QPE starts from the same radar totals and then blends in rain gauges — about 20,000 hourly gauge observations across the MRMS domains — plus model rainfall forecasts where radar coverage is poor. It comes in two passes: Pass 1, about 20 minutes behind with fewer gauges included, and Pass 2, about an hour behind with most gauges included. Use the radar-only map for the live picture during a storm, and the gauge-corrected product when you need the most accurate total after the rain has ended.
+                        </div>
+                    </div>
                     <h3>About This Page</h3>
-                    <p style="font-size:0.88rem;">Published: 13 November 2026 &bull; Updated: 13 November 2026. Sources: NOAA / National Weather Service &mdash; MRMS QPE Image Service (mapservices.weather.noaa.gov); NOAA National Severe Storms Laboratory &mdash; MRMS; National Weather Service &mdash; New Radar Webpage (RIDGE2) FAQ: One Hour Precipitation (BOHP/N1P), Storm Total Precipitation (BSTP/NTP) (weather.gov); Iowa State University IEM &mdash; MRMS raster documentation (mesonet.agron.iastate.edu); National Weather Service &mdash; radar.weather.gov. Rain totals update once an hour, usually within a few minutes after the hour. Note: totals are radar-only estimates (this service), not rain-gauge readings — for one exact spot, compare with the nearest gauge.</p>
+                    <p style="font-size:0.88rem;">Published: 13 November 2026 &bull; Updated: 3 December 2026. Sources: NOAA / National Weather Service &mdash; MRMS QPE Image Service (mapservices.weather.noaa.gov); NOAA National Severe Storms Laboratory &mdash; MRMS; National Weather Service &mdash; New Radar Webpage (RIDGE2) FAQ: One Hour Precipitation (BOHP/N1P), Storm Total Precipitation (BSTP/NTP) (weather.gov); NOAA Warning Decision Training Division &mdash; QPE Radar Only and Multi-Sensor QPE (vlab.noaa.gov); NOAA Radar Operations Center &mdash; MRMS Deeper Dive (weather.gov); National Weather Service Glossary &mdash; Storm Total Precipitation (forecast.weather.gov); Iowa State University IEM &mdash; MRMS raster documentation (mesonet.agron.iastate.edu); National Weather Service &mdash; radar.weather.gov. Rain totals update once an hour, usually within a few minutes after the hour. Note: totals are radar-only estimates (this service), not rain-gauge readings — for one exact spot, compare with the nearest gauge.</p>
                 </div>
 
                 <!-- Sidebar -->
