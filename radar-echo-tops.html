@@ -101,7 +101,8 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         "Echo Tops Scale: 5,000 to 70,000 Feet Explained",
         "How Radar Measures Storm Height, and Its Limits",
         "Interactive Zoom and Pan to Local Street Level"
-      ]
+      ],
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "FAQPage",
@@ -151,7 +152,15 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
           "name": "Is the echo tops map on this page live?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The map shows the latest NEXRAD Enhanced Echo Tops mosaic from the Iowa State University IEM, built from more than 160 NEXRAD radars across the United States and updated about every 5 minutes. The page re-fetches it automatically, and the 'last checked' time under the map tells you exactly when it was fetched."
+            "text": "Yes. The map shows the latest NEXRAD Enhanced Echo Tops mosaic from the Iowa State University IEM, built from 158 WSR-88D radar sites across the United States and updated about every 5 to 10 minutes. The page re-fetches it automatically, and the 'last checked' time under the map tells you exactly when it was fetched."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far from a radar can echo tops be trusted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The beam rises with distance, so echo tops get less reliable the farther a storm is from its radar: at 124 nautical miles the lowest beam is already about 18,000 feet high, and at 248 nautical miles it is about 54,000 feet, so shallow precipitation far away can be missed entirely. The enhanced echo tops product itself only reaches 345 kilometres (186 nautical miles) from each radar. Storms very close to a radar can be underestimated too, because the beam cannot sample the top of a storm nearly overhead. If a storm looks oddly short on this map, check how far it is from the nearest radar and compare with the reflectivity map."
           }
         }
       ]
@@ -673,7 +682,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             <div id="eetError" style="display:none;border-top:1px solid var(--border);padding:12px 16px;font-size:0.85rem;color:var(--text-muted);"></div>
             <div style="border-top:1px solid var(--border);padding:12px 16px;font-size:0.85rem;color:var(--text-muted);">
                 <strong style="color:var(--text-primary);">⏱️ About echo tops:</strong>
-                The map shows the latest NOAA NEXRAD Enhanced Echo Tops (EET) mosaic from the Iowa State University IEM — the height of the top of the precipitation core, in thousands of feet, on a national mosaic updated about every 5 minutes. This page re-fetches it automatically every 5 minutes. Echo tops are the top of the precipitation, not the visible cloud top — the cloud usually extends 5,000 to 10,000 feet higher. A blank map means no precipitation strong enough to measure a top, not a broken map. To watch precipitation falling right now, open the <a href="/national-radar-loop.html">live national radar loop</a>; to compare with the raw reflectivity, open the <a href="/radar-reflectivity.html">reflectivity map</a>.
+                The map shows the latest NOAA NEXRAD Enhanced Echo Tops (EET) mosaic from the Iowa State University IEM — the height of the top of the precipitation core, in thousands of feet, on a national mosaic updated about every 5 to 10 minutes. This page re-fetches it automatically every 5 minutes. Echo tops are the top of the precipitation, not the visible cloud top — the cloud usually extends 5,000 to 10,000 feet higher. A blank map means no precipitation strong enough to measure a top, not a broken map. To watch precipitation falling right now, open the <a href="/national-radar-loop.html">live national radar loop</a>; to compare with the raw reflectivity, open the <a href="/radar-reflectivity.html">reflectivity map</a>.
             </div>
         </section>
 
@@ -695,14 +704,14 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                         <div><strong style="color:#ffdd00;">31 – 40 kft:</strong> Very strong storms — yellow; tops pushing toward the tropopause</div>
                         <div><strong style="color:#ffa200;">41 – 49 kft:</strong> Severe storms likely — orange; large hail possible</div>
                         <div><strong style="color:#ff0000;">50 – 60 kft:</strong> Intense storms, often supercells — red; large hail and tornadoes possible</div>
-                        <div><strong style="color:#e10be3;">61 – 70+ kft:</strong> Extreme overshooting tops — pink to magenta; among the tallest storms on Earth</div>
+                        <div><strong style="color:#e10be3;">61 – 70 kft:</strong> Extreme overshooting tops — pink to magenta; among the tallest storms on Earth</div>
                     </div>
-                    <p>Two things to keep in mind. First, height is not the same as intensity — a tall, thin storm can drop less rain than a shorter, wider one, so check the <a href="/radar-rain-totals.html">rain totals map</a> for how much rain actually fell. Second, the scale tops out at 70,000 feet, the limit of the NWS echo tops product — the very tallest storms reach that ceiling, they do not go beyond it on this map.</p>
+                    <p>Two things to keep in mind. First, height is not the same as intensity — a tall, thin storm can drop less rain than a shorter, wider one, so check the <a href="/radar-rain-totals.html">rain totals map</a> for how much rain actually fell. Second, the scale tops out just under 70,000 feet — the product reports tops from 0 to 69.9 thousand feet, and anything at or above 70,000 feet is coded as missing data, so the very tallest storms are shown at the ceiling, not beyond it.</p>
 
                     <h3>What Echo Tops Are For</h3>
                     <ul>
                         <li><strong>Finding the strongest storms:</strong> the tallest tops mark the strongest updrafts — scan the map for the red and orange cores and you have found the storms that matter most.</li>
-                        <li><strong>Severe weather:</strong> forecasters watch tops above about 35,000 to 40,000 feet combined with strong reflectivity; when a 50 or 60 dBZ core is held high, large hail is likely, and the 30 dBZ echo-top height tracks lightning activity closely.</li>
+                        <li><strong>Severe weather:</strong> forecasters watch tops above about 35,000 to 40,000 feet combined with strong reflectivity; when a 50 or 60 dBZ core is held high, large hail is likely, and the 30 dBZ echo-top height tracks lightning activity closely. For example, on 17 May 2025 a Vermont supercell showed echo tops of 45,000 to 50,000 feet and produced hail up to 2 inches.</li>
                         <li><strong>Aviation:</strong> pilots use echo tops to judge whether they can fly over a storm — a top above the aircraft's altitude means go around, not over. Never use an echo top as a cloud top: the visible cloud runs 5,000 to 10,000 feet higher.</li>
                         <li><strong>Watching a storm grow or die:</strong> tops rising fast over a few scans mean a storm is strengthening; tops collapsing mean the updraft is weakening and the storm is dying.</li>
                         <li><strong>Winter weather:</strong> snow bands have low tops — lake-effect snow often tops out under 15,000 feet — so blue on this map in winter still means a real storm, just a shallow one.</li>
@@ -710,14 +719,15 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     </ul>
 
                     <h3>How Echo Tops Are Made</h3>
-                    <p>The picture starts at more than 160 <strong>WSR-88D NEXRAD</strong> Doppler radar stations across the United States, jointly operated by the National Weather Service, the Department of Defense, and the Federal Aviation Administration. Each radar scans the sky in a volume coverage pattern — a series of tilts from near the horizon up to high elevation angles — measuring reflectivity at each height.</p>
-                    <p>At every point on the map, the <strong>Enhanced Echo Tops (EET)</strong> algorithm scans the vertical column from the top down and finds the highest altitude where reflectivity reaches 18 dBZ, interpolating between the two nearest elevation scans. The Iowa State University <strong>IEM</strong> then mosaics the echo tops from all the radars into one national picture, on a 1-kilometre grid, about every 5 minutes — that mosaic is the tile layer on this page. The legacy NEXRAD echo tops product used a 4-by-4-kilometre grid and 5,000-foot steps; the enhanced product resolves heights to 1,000 feet.</p>
+                    <p>The picture starts at 158 <strong>WSR-88D NEXRAD</strong> Doppler radar stations across the United States, jointly operated by the National Weather Service, the Department of Defense, and the Federal Aviation Administration. Each radar scans the sky in a volume coverage pattern — a series of tilts from near the horizon up to high elevation angles — measuring reflectivity at each height.</p>
+                    <p>At every point on the map, the <strong>Enhanced Echo Tops (EET)</strong> algorithm scans the vertical column from the top down and finds the highest altitude where reflectivity reaches 18 dBZ, interpolating between the two nearest elevation scans. The Iowa State University <strong>IEM</strong> then mosaics the echo tops from all the radars into one national picture, on a 1-kilometre grid, about every 5 to 10 minutes — that mosaic is the tile layer on this page. The legacy NEXRAD echo tops product used a 4-by-4-kilometre grid, an 18.5 dBZ threshold and 5,000-foot steps; the enhanced product resolves heights to 1,000 feet.</p>
 
                     <h3>What Echo Tops Can't Tell You</h3>
                     <ul>
                         <li><strong>Cloud tops:</strong> the visible cloud is usually 5,000 to 10,000 feet higher than the echo top — radar cannot see the smallest cloud droplets, so the echo top is always lower than the cloud top.</li>
                         <li><strong>How much rain will fall:</strong> height is not intensity — a tall, thin storm can drop less rain than a short, wide one. For rainfall amounts, see the <a href="/radar-rain-totals.html">rain totals map</a>.</li>
-                        <li><strong>The exact height far from a radar:</strong> the beam widens with distance and the Earth curves away, so tops can be over- or underestimated far from a radar site, and low precipitation can be overshot entirely.</li>
+                        <li><strong>The exact height far from a radar:</strong> the beam widens with distance and the Earth curves away, so tops can be over- or underestimated far from a radar site, and low precipitation can be overshot entirely. At 124 nautical miles the lowest beam is already about 18,000 feet high, and at 248 nautical miles it is about 54,000 feet — so shallow precipitation far from a radar may not appear at all. The enhanced echo tops product itself only reaches 345 kilometres (186 nautical miles) from each radar.</li>
+                        <li><strong>The exact height very close to a radar:</strong> storms nearly overhead can be underestimated too — the beam cannot sample the top of a storm that is too close, so echo tops for a strong storm right next to a radar site are often lower than the real top.</li>
                         <li><strong>Clouds with no precipitation:</strong> no echo does not mean no cloud — thin cirrus anvils and developing cumulus may be invisible to the radar while still being there.</li>
                         <li><strong>Hail size directly:</strong> high tops plus strong reflectivity suggest hail, but only a Severe Thunderstorm Warning or a ground report confirms it.</li>
                         <li><strong>Whether a storm is severe:</strong> height is one clue among many — warnings combine reflectivity, velocity, lightning, and spotter reports, so always follow the warning, not the height alone.</li>
@@ -776,11 +786,20 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                             <span class="faq-icon">+</span>
                         </button>
                         <div class="faq-answer">
-                            Yes. The map shows the latest NEXRAD Enhanced Echo Tops mosaic from the Iowa State University IEM, built from more than 160 NEXRAD radars across the United States and updated about every 5 minutes. The page re-fetches it automatically, and the 'last checked' time under the map tells you exactly when it was fetched.
+                            Yes. The map shows the latest NEXRAD Enhanced Echo Tops mosaic from the Iowa State University IEM, built from 158 WSR-88D radar sites across the United States and updated about every 5 to 10 minutes. The page re-fetches it automatically, and the 'last checked' time under the map tells you exactly when it was fetched.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>How far from a radar can echo tops be trusted?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            The beam rises with distance, so echo tops get less reliable the farther a storm is from its radar: at 124 nautical miles the lowest beam is already about 18,000 feet high, and at 248 nautical miles it is about 54,000 feet, so shallow precipitation far away can be missed entirely. The enhanced echo tops product itself only reaches 345 kilometres (186 nautical miles) from each radar. Storms very close to a radar can be underestimated too, because the beam cannot sample the top of a storm nearly overhead. If a storm looks oddly short on this map, check how far it is from the nearest radar and compare with the reflectivity map.
                         </div>
                     </div>
                     <h3>About This Page</h3>
-                    <p style="font-size:0.88rem;">Published: 14 November 2026 &bull; Updated: 14 November 2026. Sources: NOAA / National Weather Service &mdash; Glossary: Echo Tops (forecast.weather.gov); NOAA Warning Decision Training Division &mdash; xx dBZ Echo Top (ET) (vlab.noaa.gov); National Weather Service / NEXRAD Radar Operations Center &mdash; Echo Tops product specification (5,000&ndash;70,000 ft, 18 dBZ threshold); Iowa State University IEM &mdash; composite_eet raster documentation and tile service (mesonet.agron.iastate.edu); Flying Magazine &mdash; &ldquo;What Are Echo Tops?&rdquo; (echo tops vs cloud tops). Echo tops update about every 5 minutes. Note: echo tops show the top of the precipitation core, not the visible cloud top — the cloud usually extends 5,000 to 10,000 feet higher.</p>
+                    <p style="font-size:0.88rem;">Published: 14 November 2026 &bull; Updated: 4 December 2026. Sources: NOAA / National Weather Service &mdash; Glossary: Echo Tops (forecast.weather.gov); NOAA Warning Decision Training Division &mdash; xx dBZ Echo Top (ET) (vlab.noaa.gov); National Weather Service / NEXRAD Radar Operations Center &mdash; Echo Tops product specification (5,000&ndash;70,000 ft, 18 dBZ threshold); Iowa State University IEM &mdash; composite_eet raster documentation and tile service (mesonet.agron.iastate.edu); Flying Magazine &mdash; &ldquo;What Are Echo Tops?&rdquo; (echo tops vs cloud tops); National Weather Service &mdash; WSR-88D Radar List (18 August 2026, 158 sites); NWS Burlington &mdash; Large Hail and Flash Flooding Event, 17 May 2025 (echo tops 45,000&ndash;50,000 ft, hail to 2 inches); FAA Aviation Weather Handbook &mdash; beam height about 18,000 ft at 124 NM and about 54,000 ft at 248 NM. Echo tops update about every 5 to 10 minutes. Note: echo tops show the top of the precipitation core, not the visible cloud top — the cloud usually extends 5,000 to 10,000 feet higher.</p>
                 </div>
 
                 <!-- Sidebar -->
@@ -845,15 +864,15 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         // Live echo tops come from the Iowa State University IEM
         // tile service — the NEXRAD Enhanced Echo Tops (EET) mosaic,
         // the height of the highest 18 dBZ echo, in thousands of feet,
-        // composited from 160+ NEXRAD radars and updated about every
-        // 5 minutes. Verified live 14 Nov 2026: the nexrad-eet tile
+        // composited from 158 WSR-88D sites and updated about every
+        // 5 to 10 minutes. Verified live 14 Nov 2026: the nexrad-eet tile
         // returns 200 PNGs with real data, and the legend colors below
         // are the official IEM composite_eet lookup table
         // (mesonet.agron.iastate.edu/GIS/rasters.php?rid=9).
         const EET_TILE_URL = 'https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/nexrad-eet/{z}/{x}/{y}.png';
         const EET_SCALES = {
             // Representative stops from the official IEM composite_eet
-            // lookup table (1-kft steps, 1 to 70+ kft).
+            // lookup table (1-kft steps, 1 to 70 kft).
             stops: [
                 { v: '5', c: '#415b9e' },
                 { v: '10', c: '#599fc7' },
@@ -995,7 +1014,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 eetLoaded = true;
                 lastEetUpdate = new Date();
                 const upd = document.getElementById('radarUpdated');
-                if (upd) upd.textContent = 'Echo tops last checked: ' + formatFeedTime(lastEetUpdate) + ' \u2022 Source: NOAA NEXRAD EET via Iowa State IEM (updates about every 5 minutes)';
+                if (upd) upd.textContent = 'Echo tops last checked: ' + formatFeedTime(lastEetUpdate) + ' \u2022 Source: NOAA NEXRAD EET via Iowa State IEM (updates about every 5 to 10 minutes)';
                 if (badge) badge.textContent = '🟢 Echo Tops Live';
                 const err = document.getElementById('eetError');
                 if (err) err.style.display = 'none';
