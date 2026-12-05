@@ -51,6 +51,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "name": "US Regional Weather Radar",
       "url": "https://weatherradarusa.online/regions.html",
       "description": "Browse live US regional weather radar maps: East Coast, Southeast, Texas & Gulf Coast, Northeast, Midwest & Ohio Valley, Central Plains and West Coast Doppler loops.",
+      "dateModified": "2026-12-05",
       "provider": {
         "@type": "Organization",
         "@name": "Weather Radar USA",
@@ -112,6 +113,30 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The East Coast is covered by two regional pages: the Northeast page for the Northeast Corridor from Boston to Washington, and the Southeast page for Florida and the Southeast coast. Both track nor'easters, coastal storms, and Atlantic hurricanes moving up the Eastern Seaboard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often does regional weather radar update?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each NEXRAD radar completes a full volume scan about every 4 to 10 minutes — about every 4 to 6 minutes in precipitation mode when storms are active, and about every 10 minutes in clear-air mode when the sky is quiet. During severe weather, extra low-level scans can refresh the lowest tilt every 1 to 2 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far can a NEXRAD radar see?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A WSR-88D radar sees reflectivity (rain and snow) out to 460 km (286 miles) and Doppler velocity (wind and rotation) out to 230 km (143 miles). Beyond that range the radar beam is too high above the ground to see low-level storms clearly, which is why neighbouring stations overlap to cover each region."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I read the colors on a regional radar map?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Colors show radar reflectivity in dBZ: green (15–30 dBZ) is light rain, yellow and orange (35–45 dBZ) moderate to heavy rain, red (50–55 dBZ) heavy storms, and purple (60+ dBZ) often means hail or severe weather. Brighter colors mean heavier precipitation, not necessarily a warning — always check the NWS alerts for your area."
           }
         }
       ]
@@ -543,6 +568,48 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 <a href="https://chris-bailey-weather.vercel.app/kentucky-weather" class="city-link">🗺️ Kentucky Weather Radar</a>
             </div>
             <p style="margin-top:18px;">Prefer one national view? Open the <a href="/national-radar-loop.html">National Radar Loop</a> and use its region buttons to jump between the Entire USA, Southeast, Texas &amp; Gulf Coast, Northeast Corridor, Midwest &amp; Ohio Valley, West Coast &amp; California, and Central Plains views.</p>
+
+            <h3>📡 The NOAA NEXRAD Network Behind These Maps</h3>
+            <p>Every regional map on this page is built from the same NOAA NEXRAD network — 158 WSR-88D dual-polarization S-band Doppler radars run by the National Weather Service, the FAA and the US Air Force. Each radar sweeps the sky in a full volume scan about every 4 to 10 minutes, so the regional loops stay close to real time.</p>
+            <div class="radar-meta-grid">
+                <div class="radar-meta-item">
+                    <div class="radar-meta-label">Radar Network</div>
+                    <div class="radar-meta-val">158 WSR-88D sites</div>
+                </div>
+                <div class="radar-meta-item">
+                    <div class="radar-meta-label">Update Frequency</div>
+                    <div class="radar-meta-val">Full scan about every 4–10 min</div>
+                </div>
+                <div class="radar-meta-item">
+                    <div class="radar-meta-label">Radar Range</div>
+                    <div class="radar-meta-val">460 km reflectivity · 230 km velocity</div>
+                </div>
+                <div class="radar-meta-item">
+                    <div class="radar-meta-label">Radar Type</div>
+                    <div class="radar-meta-val">Dual-Pol S-Band Doppler</div>
+                </div>
+            </div>
+
+            <h3>🗺️ NEXRAD Stations by Region</h3>
+            <p>Each region is covered by its own set of overlapping NEXRAD stations — no single radar covers a whole region. The counts below come from the station tables on each regional page.</p>
+            <table style="width:100%;border-collapse:collapse;font-size:15px">
+            <tr><th style="text-align:left;padding:10px 12px;border:1px solid #dbe7f3;background:#eef4fb">Region</th><th style="text-align:left;padding:10px 12px;border:1px solid #dbe7f3;background:#eef4fb">NEXRAD stations</th><th style="text-align:left;padding:10px 12px;border:1px solid #dbe7f3;background:#eef4fb">Coverage</th></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><a href="/regions/southeast-radar.html"><strong>Southeast</strong></a></td><td style="padding:9px 12px;border:1px solid #dbe7f3">34</td><td style="padding:9px 12px;border:1px solid #dbe7f3">Florida, Georgia, Alabama, South Carolina, North Carolina, Tennessee, Mississippi, Kentucky, Virginia &amp; West Virginia</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><a href="/regions/texas-gulf-coast-radar.html"><strong>Texas &amp; Gulf Coast</strong></a></td><td style="padding:9px 12px;border:1px solid #dbe7f3">16</td><td style="padding:9px 12px;border:1px solid #dbe7f3">Texas &amp; Louisiana Gulf Coast</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><a href="/regions/northeast-radar.html"><strong>Northeast</strong></a></td><td style="padding:9px 12px;border:1px solid #dbe7f3">13</td><td style="padding:9px 12px;border:1px solid #dbe7f3">New York, New Jersey, Pennsylvania, Connecticut, Massachusetts, Maryland &amp; Delaware</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><a href="/regions/midwest-ohio-valley-radar.html"><strong>Midwest &amp; Ohio Valley</strong></a></td><td style="padding:9px 12px;border:1px solid #dbe7f3">20</td><td style="padding:9px 12px;border:1px solid #dbe7f3">Illinois, Indiana, Ohio, Michigan, Wisconsin &amp; Kentucky</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><a href="/regions/west-coast-radar.html"><strong>West Coast &amp; California</strong></a></td><td style="padding:9px 12px;border:1px solid #dbe7f3">19</td><td style="padding:9px 12px;border:1px solid #dbe7f3">California, Oregon, Washington &amp; Nevada</td></tr>
+            <tr><td style="padding:9px 12px;border:1px solid #dbe7f3"><a href="/regions/central-plains-radar.html"><strong>Central Plains</strong></a></td><td style="padding:9px 12px;border:1px solid #dbe7f3">16</td><td style="padding:9px 12px;border:1px solid #dbe7f3">Oklahoma, Kansas, Missouri, Iowa, Nebraska &amp; North Texas</td></tr>
+            </table>
+
+            <h3>🎨 How to Read the Radar Colors (dBZ Scale)</h3>
+            <p>Radar reflectivity measures precipitation density in decibels of Z (dBZ). Use this color reference on any regional radar map:</p>
+            <div class="dbz-legend-bar">
+                <div class="dbz-pill" style="background:rgba(34, 197, 94, 0.2);color:#15803d;border:1px solid #86efac;">15-30 dBZ: Light Rain</div>
+                <div class="dbz-pill" style="background:rgba(234, 179, 8, 0.2);color:#a16207;border:1px solid #fde047;">35-45 dBZ: Moderate Rain</div>
+                <div class="dbz-pill" style="background:rgba(239, 68, 68, 0.2);color:#b91c1c;border:1px solid #fca5a5;">50-55 dBZ: Heavy Storms</div>
+                <div class="dbz-pill" style="background:rgba(168, 85, 247, 0.2);color:#7e22ce;border:1px solid #d8b4fe;">60+ dBZ: Hail / Severe</div>
+            </div>
         </section>
 
         <!-- Regional Weather Radar FAQ -->
@@ -569,6 +636,27 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <summary class="faq-question">Which regional radar covers the East Coast?</summary>
                     <div class="faq-answer">
                         The East Coast is covered by two regional pages: the Northeast page for the Northeast Corridor from Boston to Washington, and the Southeast page for Florida and the Southeast coast. Both track nor'easters, coastal storms, and Atlantic hurricanes moving up the Eastern Seaboard.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">How often does regional weather radar update?</summary>
+                    <div class="faq-answer">
+                        Each NEXRAD radar completes a full volume scan about every 4 to 10 minutes — about every 4 to 6 minutes in precipitation mode when storms are active, and about every 10 minutes in clear-air mode when the sky is quiet. During severe weather, extra low-level scans can refresh the lowest tilt every 1 to 2 minutes.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">How far can a NEXRAD radar see?</summary>
+                    <div class="faq-answer">
+                        A WSR-88D radar sees reflectivity (rain and snow) out to 460 km (286 miles) and Doppler velocity (wind and rotation) out to 230 km (143 miles). Beyond that range the radar beam is too high above the ground to see low-level storms clearly, which is why neighbouring stations overlap to cover each region.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">How do I read the colors on a regional radar map?</summary>
+                    <div class="faq-answer">
+                        Colors show radar reflectivity in dBZ: green (15–30 dBZ) is light rain, yellow and orange (35–45 dBZ) moderate to heavy rain, red (50–55 dBZ) heavy storms, and purple (60+ dBZ) often means hail or severe weather. Brighter colors mean heavier precipitation, not necessarily a warning — always check the NWS alerts for your area.
                     </div>
                 </details>
 
