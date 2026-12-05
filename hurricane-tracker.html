@@ -143,6 +143,14 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             "@type": "Answer",
             "text": "The National Hurricane Center publishes a Tropical Weather Outlook for the next 2 and 7 days at nhc.noaa.gov. It marks every disturbance being watched with a coloured X and a development chance, and it is the first place a new storm appears."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Which hurricane basins threaten the United States?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Three: the North Atlantic (Atlantic Ocean, Caribbean Sea and Gulf of Mexico, season 1 June to 30 November, forecast by the National Hurricane Center in Miami); the Eastern Pacific (Mexico and Central America west to 140 degrees W, season 15 May to 30 November, also NHC Miami); and the Central Pacific (140 degrees W to the International Date Line, including Hawaii, season 1 June to 30 November, forecast by the Central Pacific Hurricane Center in Honolulu). Western Pacific typhoons do not threaten the US mainland."
+          }
         }
       ]
     }
@@ -341,6 +349,35 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             color: var(--primary);
         }
 
+        /* Basin & Coastline Cards */
+        .basin-grid, .coast-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 14px;
+            margin-top: 16px;
+        }
+        .basin-card, .coast-card {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            padding: 18px;
+        }
+        .basin-card h3, .coast-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+        .basin-card p, .coast-card p { font-size: 0.9rem; color: var(--text-sub); margin-bottom: 6px; }
+        .basin-card p:last-child, .coast-card p:last-child { margin-bottom: 0; }
+        .live-note { font-size: 0.88rem; color: var(--text-muted); margin-top: 6px; }
+        .live-note strong { color: var(--primary); }
+        .coast-card .city-links { margin-top: 8px; font-size: 0.88rem; }
+        .coast-card .city-links a { color: var(--primary); text-decoration: none; font-weight: 600; margin-right: 10px; }
+        .coast-card .city-links a:hover { text-decoration: underline; }
+
+        /* Severe Events Table */
+        .sev-badge { display: inline-block; padding: 3px 9px; border-radius: 6px; font-weight: 800; font-size: 0.78rem; color: #fff; white-space: nowrap; }
+        .sev-critical { background: #dc2626; }
+        .sev-high { background: #f97316; }
+        .sev-medium { background: #ca8a04; }
+        .event-headline { font-size: 0.82rem; color: var(--text-muted); margin-top: 2px; }
+
         /* Footer */
         .footer {
             background: #ffffff;
@@ -413,6 +450,105 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 </div>
                 <div id="hurricaneRadarMap"></div>
             </div>
+        </section>
+
+        <!-- Storms by Basin -->
+        <section class="scale-section" id="basins">
+            <h2>&#127758; Storms by Basin</h2>
+            <p style="color:var(--text-muted);font-size:0.92rem;">Every tropical cyclone basin that can threaten the United States, with its season dates and the average activity for a normal year. Basins stay listed year-round, in and out of season.</p>
+            <p class="live-note" id="basinLiveStatus">Live status loads from the NWS alerts feed below.</p>
+            <div class="basin-grid">
+                <div class="basin-card">
+                    <h3>North Atlantic</h3>
+                    <p><strong>Waters:</strong> Atlantic Ocean, Caribbean Sea and Gulf of Mexico.</p>
+                    <p><strong>Season:</strong> 1 June &ndash; 30 November; peak 10 September.</p>
+                    <p><strong>Average year (1991&ndash;2020):</strong> 14 named storms, 7 hurricanes, 3 major hurricanes.</p>
+                    <p><strong>Forecast office:</strong> National Hurricane Center, Miami.</p>
+                    <p><strong>Threatens:</strong> the US East and Gulf coasts, Puerto Rico and the US Virgin Islands.</p>
+                </div>
+                <div class="basin-card">
+                    <h3>Eastern Pacific</h3>
+                    <p><strong>Waters:</strong> Mexico and Central America west to 140&deg;W.</p>
+                    <p><strong>Season:</strong> 15 May &ndash; 30 November.</p>
+                    <p><strong>Average year (1991&ndash;2020):</strong> 15 named storms, 8 hurricanes, 4 major hurricanes.</p>
+                    <p><strong>Forecast office:</strong> National Hurricane Center, Miami.</p>
+                    <p><strong>Threatens:</strong> Mexico and Central America; storms that cross 140&deg;W can reach Hawaii, and remnants can bring heavy rain to the US Southwest.</p>
+                </div>
+                <div class="basin-card">
+                    <h3>Central Pacific</h3>
+                    <p><strong>Waters:</strong> 140&deg;W to the International Date Line, including Hawaii.</p>
+                    <p><strong>Season:</strong> 1 June &ndash; 30 November.</p>
+                    <p><strong>Average year (1991&ndash;2020):</strong> 4 named storms, 3 hurricanes, 2 major hurricanes.</p>
+                    <p><strong>Forecast office:</strong> Central Pacific Hurricane Center, Honolulu.</p>
+                    <p><strong>Threatens:</strong> Hawaii.</p>
+                </div>
+            </div>
+            <p class="live-note">Averages: NOAA / National Hurricane Center, Tropical Cyclone Climatology (1991&ndash;2020). Live storm positions and the NHC 7-day outlook: <a href="https://www.nhc.noaa.gov/" style="color:var(--primary);font-weight:600;">nhc.noaa.gov</a>.</p>
+        </section>
+
+        <!-- Storms by Threatened Coastline -->
+        <section class="scale-section" id="coastlines">
+            <h2>&#127754; Storms by Threatened Coastline</h2>
+            <p style="color:var(--text-muted);font-size:0.92rem;">Impact view &mdash; which US coastlines each basin threatens, the main dangers on each coast, and the coastal NEXRAD radars that watch them.</p>
+            <div class="coast-grid">
+                <div class="coast-card">
+                    <h3>US Gulf Coast</h3>
+                    <p><strong>States:</strong> Texas, Louisiana, Mississippi, Alabama, Florida (Panhandle and west coast).</p>
+                    <p><strong>Main threats:</strong> storm surge over the shallow continental shelf, and slow-moving storms dumping extreme rain &mdash; Harvey (2017) dropped more than 60 inches near Houston.</p>
+                    <p><strong>Coastal radars:</strong> KBRO Brownsville, KHGX Houston, KLCH Lake Charles, KLIX New Orleans, KMOB Mobile, KTBW Tampa Bay.</p>
+                    <p class="city-links">City radars: <a href="/cities/houston-tx.html">Houston</a> <a href="/cities/san-antonio-tx.html">San Antonio</a> <a href="/cities/tampa-fl.html">Tampa</a></p>
+                </div>
+                <div class="coast-card">
+                    <h3>Southeast Atlantic Coast</h3>
+                    <p><strong>States:</strong> Florida (east coast), Georgia, South Carolina, North Carolina.</p>
+                    <p><strong>Main threats:</strong> landfalling Cape Verde storms, storm surge and wind, plus tornadoes in the outer rainbands.</p>
+                    <p><strong>Coastal radars:</strong> KAMX Miami, KBYX Key West, KJAX Jacksonville, KCLX Charleston, KLTX Wilmington.</p>
+                    <p class="city-links">City radars: <a href="/cities/miami-fl.html">Miami</a> <a href="/cities/orlando-fl.html">Orlando</a> <a href="/cities/jacksonville-fl.html">Jacksonville</a> <a href="/cities/charlotte-nc.html">Charlotte</a></p>
+                </div>
+                <div class="coast-card">
+                    <h3>Mid-Atlantic &amp; Northeast Coast</h3>
+                    <p><strong>States:</strong> Virginia, Maryland, Delaware, New Jersey, New York, Connecticut, Rhode Island, Massachusetts, New Hampshire, Maine.</p>
+                    <p><strong>Main threats:</strong> recurving storms, surge funnelled into Chesapeake Bay and New York Harbor, and storms transitioning into powerful nor&rsquo;easter-like systems.</p>
+                    <p><strong>Coastal radars:</strong> KAKQ Wakefield, KDOX Dover AFB, KLWX Sterling, KDIX Fort Dix, KOKX New York City, KBOX Boston, KGYX Portland.</p>
+                    <p class="city-links">City radars: <a href="/cities/new-york-ny.html">New York</a> <a href="/cities/philadelphia-pa.html">Philadelphia</a> <a href="/cities/boston-ma.html">Boston</a></p>
+                </div>
+                <div class="coast-card">
+                    <h3>Hawaii</h3>
+                    <p><strong>Islands:</strong> Kauai, Oahu, Molokai, Maui and the Big Island.</p>
+                    <p><strong>Main threats:</strong> Central Pacific hurricanes are rare but strike with little warning; steep terrain turns heavy rain into flash floods and landslides.</p>
+                    <p><strong>Coastal radars:</strong> PHKI South Kauai, PHKM Kamuela, PHMO Molokai, PHWA South Shore.</p>
+                </div>
+                <div class="coast-card">
+                    <h3>Puerto Rico &amp; US Virgin Islands</h3>
+                    <p><strong>Territories:</strong> Puerto Rico, St. Thomas, St. Croix, St. John.</p>
+                    <p><strong>Main threats:</strong> direct Atlantic hits and island-wide power and water loss &mdash; Maria (2017) struck Puerto Rico as a Category 4 and knocked out the entire power grid.</p>
+                    <p><strong>Coastal radar:</strong> TJUA San Juan.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7-Day Severe Events Table -->
+        <section class="scale-section" id="severe-events">
+            <h2>&#9888;&#65039; Severe Weather Events &mdash; Past 7 Days</h2>
+            <p style="color:var(--text-muted);font-size:0.92rem;">All severe weather events in the past 7 days, including hurricanes, tropical storms, tornadoes, floods and winter storms. <span id="eventsWindow"></span></p>
+            <p class="live-note" id="eventsUpdated">Loading live NWS alerts&hellip;</p>
+            <div class="table-wrap">
+                <table class="scale-table">
+                    <thead>
+                        <tr>
+                            <th>Event</th>
+                            <th>Areas</th>
+                            <th>Issued</th>
+                            <th>Until</th>
+                            <th>Severity</th>
+                        </tr>
+                    </thead>
+                    <tbody id="severeEventsBody">
+                        <tr><td colspan="5">Loading live NWS alerts&hellip;</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="live-note">Source: National Weather Service active alerts feed (api.weather.gov), refreshed on every page load. The feed lists alerts that are active right now &mdash; alerts that have already expired drop off this table. For storms before they form, see the NHC 7-day Tropical Weather Outlook at <a href="https://www.nhc.noaa.gov/" style="color:var(--primary);font-weight:600;">nhc.noaa.gov</a>, issued during hurricane season.</p>
         </section>
 
         <!-- Saffir-Simpson Scale -->
@@ -538,6 +674,13 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <summary>Where can I see the NHC 7-day tropical outlook?</summary>
                     <div class="faq-answer">
                         The National Hurricane Center publishes a Tropical Weather Outlook for the next 2 and 7 days at nhc.noaa.gov. It marks every disturbance being watched with a coloured X and a development chance, and it is the first place a new storm appears.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Which hurricane basins threaten the United States?</summary>
+                    <div class="faq-answer">
+                        Three: the North Atlantic (Atlantic Ocean, Caribbean Sea and Gulf of Mexico, season 1 June to 30 November, forecast by the National Hurricane Center in Miami); the Eastern Pacific (Mexico and Central America west to 140&deg;W, season 15 May to 30 November, also NHC Miami); and the Central Pacific (140&deg;W to the International Date Line, including Hawaii, season 1 June to 30 November, forecast by the Central Pacific Hurricane Center in Honolulu). Western Pacific typhoons do not threaten the US mainland.
                     </div>
                 </details>
             </div>
@@ -709,8 +852,125 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             if (map) map.flyTo([BASIN_LAT, BASIN_LON], BASIN_ZOOM, { duration: 1 });
         }
 
+        /* ---- 7-day severe events table (live NWS alerts) ---- */
+        const SEVERE_EVENTS = [
+            'Tornado Warning', 'Tornado Watch',
+            'Severe Thunderstorm Warning', 'Severe Thunderstorm Watch',
+            'Flash Flood Warning', 'Flood Warning',
+            'Hurricane Warning', 'Hurricane Watch',
+            'Tropical Storm Warning', 'Tropical Storm Watch',
+            'Storm Surge Warning', 'Storm Surge Watch',
+            'Winter Storm Warning', 'Blizzard Warning', 'Ice Storm Warning',
+            'High Wind Warning', 'Extreme Wind Warning',
+            'Dust Storm Warning', 'Fire Warning', 'Tsunami Warning'
+        ];
+        const EVENT_ICONS = {
+            'Tornado': '\uD83C\uDF2A\uFE0F',
+            'Severe Thunderstorm': '\u26C8\uFE0F',
+            'Flash Flood': '\uD83C\uDF0A',
+            'Flood': '\uD83C\uDF0A',
+            'Hurricane': '\uD83C\uDF00',
+            'Tropical Storm': '\uD83C\uDF00',
+            'Storm Surge': '\uD83C\uDF00',
+            'Winter Storm': '\u2744\uFE0F',
+            'Blizzard': '\u2744\uFE0F',
+            'Ice Storm': '\u2744\uFE0F',
+            'High Wind': '\uD83D\uDCA8',
+            'Extreme Wind': '\uD83D\uDCA8',
+            'Dust Storm': '\uD83C\uDF2B\uFE0F',
+            'Fire': '\uD83D\uDD25',
+            'Tsunami': '\uD83C\uDF0A'
+        };
+        const EVENT_SEVERITY = {
+            'Tornado Warning': ['CRITICAL', 'sev-critical'],
+            'Hurricane Warning': ['CRITICAL', 'sev-critical'],
+            'Flash Flood Warning': ['CRITICAL', 'sev-critical'],
+            'Extreme Wind Warning': ['CRITICAL', 'sev-critical'],
+            'Tsunami Warning': ['CRITICAL', 'sev-critical'],
+            'Severe Thunderstorm Warning': ['HIGH', 'sev-high'],
+            'Tropical Storm Warning': ['HIGH', 'sev-high'],
+            'Storm Surge Warning': ['HIGH', 'sev-high'],
+            'Blizzard Warning': ['HIGH', 'sev-high'],
+            'Ice Storm Warning': ['HIGH', 'sev-high'],
+            'Winter Storm Warning': ['HIGH', 'sev-high'],
+            'High Wind Warning': ['HIGH', 'sev-high'],
+            'Flood Warning': ['HIGH', 'sev-high'],
+            'Fire Warning': ['HIGH', 'sev-high'],
+            'Dust Storm Warning': ['HIGH', 'sev-high']
+        };
+        function eventIcon(eventName) {
+            for (const key in EVENT_ICONS) {
+                if (eventName.indexOf(key) === 0) return EVENT_ICONS[key];
+            }
+            return '\u26A0\uFE0F';
+        }
+        function fmtAlertTime(iso) {
+            if (!iso) return '\u2014';
+            const d = new Date(iso);
+            if (isNaN(d)) return '\u2014';
+            return d.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+        }
+        function escHtml(s) {
+            return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        }
+        async function loadSevereEvents() {
+            const body = document.getElementById('severeEventsBody');
+            const updatedEl = document.getElementById('eventsUpdated');
+            const windowEl = document.getElementById('eventsWindow');
+            const basinEl = document.getElementById('basinLiveStatus');
+            const now = new Date();
+            const weekAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
+            const fmtDay = d => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+            if (windowEl) windowEl.textContent = 'Window: ' + fmtDay(weekAgo) + ' \u2013 ' + fmtDay(now) + '.';
+            try {
+                const url = 'https://api.weather.gov/alerts/active?event=' + encodeURIComponent(SEVERE_EVENTS.join(','));
+                const res = await fetch(url, { headers: { 'Accept': 'application/geo+json' } });
+                if (!res.ok) throw new Error('NWS feed returned ' + res.status);
+                const data = await res.json();
+                const feats = (data.features || []).filter(f => {
+                    const p = f.properties || {};
+                    const sent = p.sent ? new Date(p.sent) : null;
+                    return sent && sent >= weekAgo && sent <= now;
+                });
+                feats.sort((a, b) => new Date(b.properties.sent) - new Date(a.properties.sent));
+                const shown = feats.slice(0, 15);
+                const timeStr = now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+                if (updatedEl) updatedEl.innerHTML = 'Last updated: <strong>' + escHtml(timeStr) + '</strong> &bull; ' + shown.length + ' severe event' + (shown.length === 1 ? '' : 's') + ' in the past 7 days (showing up to 15, newest first).';
+                const tropical = feats.filter(f => /Hurricane|Tropical Storm|Storm Surge/.test(f.properties.event || '')).length;
+                if (basinEl) {
+                    const m = now.getMonth() + 1;
+                    const inSeason = (m >= 6 && m <= 11);
+                    basinEl.innerHTML = 'Live check (NWS, ' + escHtml(timeStr) + '): ' + (tropical > 0
+                        ? '<strong>' + tropical + ' tropical alert' + (tropical === 1 ? '' : 's') + ' active</strong> in the US right now &mdash; see the 7-day events table below.'
+                        : 'no tropical cyclone alerts active in the US right now. Atlantic season runs 1 June &ndash; 30 November' + (inSeason ? ' (in season now).' : ' (out of season now).'));
+                }
+                if (!shown.length) {
+                    body.innerHTML = '<tr><td colspan="5">No severe weather alerts active in the past 7 days.</td></tr>';
+                    return;
+                }
+                body.innerHTML = shown.map(f => {
+                    const p = f.properties || {};
+                    const sev = EVENT_SEVERITY[p.event] || ['MEDIUM', 'sev-medium'];
+                    const headline = p.headline ? '<div class="event-headline">' + escHtml(p.headline.length > 140 ? p.headline.slice(0, 140) + '\u2026' : p.headline) + '</div>' : '';
+                    const areas = p.areaDesc ? escHtml(p.areaDesc.length > 90 ? p.areaDesc.slice(0, 90) + '\u2026' : p.areaDesc) : '\u2014';
+                    const office = p.senderName ? ' &mdash; ' + escHtml(p.senderName.replace(/^NWS /i, 'NWS ')) : '';
+                    return '<tr><td><strong>' + eventIcon(p.event || '') + ' ' + escHtml(p.event || 'Alert') + '</strong>' + headline + '<div class="event-headline">' + office.replace(/^ &mdash; /, '') + '</div></td>'
+                        + '<td>' + areas + '</td>'
+                        + '<td>' + escHtml(fmtAlertTime(p.sent)) + '</td>'
+                        + '<td>' + escHtml(fmtAlertTime(p.expires)) + '</td>'
+                        + '<td><span class="sev-badge ' + sev[1] + '">' + sev[0] + '</span></td></tr>';
+                }).join('');
+            } catch (err) {
+                console.warn('Severe events feed failed:', err);
+                if (updatedEl) updatedEl.textContent = 'Live NWS feed temporarily unavailable \u2014 check the NHC outlook at nhc.noaa.gov.';
+                if (body) body.innerHTML = '<tr><td colspan="5">Could not load live alerts. The NWS feed is temporarily unavailable; try reloading the page.</td></tr>';
+                if (basinEl) basinEl.textContent = 'Live status unavailable \u2014 the NWS feed could not be reached. Season dates and averages below are from NOAA / NHC climatology.';
+            }
+        }
+
         window.addEventListener('DOMContentLoaded', () => {
             initMap();
+            loadSevereEvents();
         });
     </script>
 </body>
