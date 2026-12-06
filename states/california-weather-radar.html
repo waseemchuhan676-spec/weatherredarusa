@@ -11,8 +11,8 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>California Weather Radar – Live Doppler Map</title>
-    <meta name="description" content="Live California weather radar with Doppler loop and current NWS warnings. Follow Los Angeles and San Diego radar, Pacific storms, and atmospheric rivers.">
-    <meta name="keywords" content="California weather radar, Los Angeles radar, San Diego radar, California doppler loop, atmospheric river radar">
+    <meta name="description" content="Live California weather radar: statewide Doppler loop, NWS warnings and the 10 NEXRAD stations covering Los Angeles, San Francisco and San Diego.">
+    <meta name="keywords" content="California weather radar, Los Angeles radar, San Diego radar, San Francisco radar, Sacramento radar, California doppler loop, atmospheric river radar, NEXRAD California">
     <meta name="author" content="Weather Radar USA">
     <meta name="robots" content="index, follow, max-image-preview:large">
         <!-- Monetag Site Verification -->
@@ -22,7 +22,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="California Weather Radar – Live Doppler Map">
-    <meta property="og:description" content="Live California Doppler radar and warnings: Los Angeles and San Diego radar loops, Pacific storms, and atmospheric river rain.">
+    <meta property="og:description" content="Live California Doppler radar and warnings: Los Angeles, San Francisco and San Diego radar loops, Pacific storms, and atmospheric river rain.">
     <meta property="og:url" content="https://weatherradarusa.online/states/california-weather-radar.html">
     <meta property="og:image" content="https://weatherradarusa.online/og-radar-preview.jpg">
     <meta property="og:site_name" content="Weather Radar USA">
@@ -30,7 +30,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="California Weather Radar – Live Doppler Map">
-    <meta name="twitter:description" content="Live California Doppler radar and warnings: Los Angeles and San Diego radar loops, Pacific storms, and atmospheric river rain.">
+    <meta name="twitter:description" content="Live California Doppler radar and warnings: Los Angeles, San Francisco and San Diego radar loops, Pacific storms, and atmospheric river rain.">
     <meta name="twitter:image" content="https://weatherradarusa.online/og-radar-preview.jpg">
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -52,9 +52,10 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "@type": "WebApplication",
       "name": "California Weather Radar – Live Doppler Map for California",
       "url": "https://weatherradarusa.online/states/california-weather-radar.html",
-      "description": "Live California weather radar with Doppler loop and current NWS warnings. Follow Los Angeles and San Diego radar, Pacific storms, and atmospheric rivers.",
+      "description": "Live California weather radar: statewide Doppler loop, NWS warnings and the 10 NEXRAD stations covering Los Angeles, San Francisco and San Diego.",
       "applicationCategory": "WeatherApplication",
       "operatingSystem": "All",
+      "dateModified": "2026-12-06",
       "provider": {
         "@type": "Organization",
         "name": "Weather Radar USA",
@@ -118,6 +119,31 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Pacific storms often weaken or shift direction before landfall, and coastal mountains can squeeze out moisture before it reaches inland valleys. The statewide loop helps you see whether a band of rain is holding together, breaking apart, or stalling offshore."
+      }
+    }
+,
+    {
+      "@type": "Question",
+      "name": "How often does the California radar update?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each NEXRAD radar completes a full volume scan every 4 to 6 minutes in precipitation mode, and about every 10 minutes in clear-air mode when there is little or no rain. During active weather the loop on this page refreshes within a few minutes of each new scan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far can a California weather radar see?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A WSR-88D NEXRAD radar sees reflectivity — the rain and snow picture — out to 460 km (248 nautical miles), and Doppler wind velocity out to 230 km (124 nautical miles), according to NOAA. In practice, coastal mountains and the curve of the Earth make the beam climb with distance, so low-level rain far from a station can be missed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which NEXRAD radar station covers my city in California?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on where you are — the station table above lists all ten. Los Angeles sits between KVTX and KSOX in the Santa Ana Mountains; the San Francisco Bay Area is covered by KMUX; Sacramento by KDAX; San Diego by KNKX; and the Central Valley by KHNX near Hanford."
       }
     }
   ]
@@ -381,7 +407,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 <a href="/">Home</a> &raquo; <span>California Weather Radar</span>
             </div>
             <h1 class="hero-title">📡 California Weather Radar – Live Doppler Map for California</h1>
-            <p class="hero-desc">Live California weather radar with a statewide Doppler loop and current National Weather Service warnings. Follow Pacific storms and atmospheric rivers as they reach Los Angeles, San Diego, and the rest of the Golden State.</p>
+            <p class="hero-desc">Live California weather radar with a statewide Doppler loop and current National Weather Service warnings. Follow Pacific storms and atmospheric rivers as they reach Los Angeles, San Diego, and the rest of the Golden State. Ten NEXRAD radars cover the state &mdash; see the station table below.</p>
         </div>
     </section>
 
@@ -413,13 +439,39 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         <!-- Guide -->
         <section class="guide-section">
             <h2>California Weather Radar by City</h2>
-<h3>Los Angeles</h3><p>Los Angeles radar covers the Southland, where Pacific storms bring most of the year's rain in winter. Watch it for atmospheric river events, when a narrow band of tropical moisture can drop very heavy rain on the coastal mountains and valleys.</p><h3>San Diego</h3><p>San Diego radar covers the southernmost California coast, tracking Pacific storms as they arrive and the rain bands that follow. San Diego's radar is also the last California view of storms moving in from the Pacific before they head inland.</p>
+<h3>Los Angeles</h3><p>Los Angeles radar covers the Southland, where Pacific storms bring most of the year's rain in winter. Watch it for atmospheric river events, when a narrow band of tropical moisture can drop very heavy rain on the coastal mountains and valleys.</p><h3>San Diego</h3><p>San Diego radar covers the southernmost California coast, tracking Pacific storms as they arrive and the rain bands that follow. San Diego's radar is also the last California view of storms moving in from the Pacific before they head inland.</p><h3>San Francisco</h3><p>San Francisco radar (KMUX) sits on Mount Umunhum above San Jose and watches the Bay Area and the Central Coast as Pacific storms come ashore. Winter rain bands usually reach the Bay Area before Southern California, so the San Francisco view often shows a storm first.</p><h3>Sacramento</h3><p>Sacramento radar (KDAX) covers the Sacramento Valley and the northern Central Valley, tracking winter storms as they drop rain in the valley and snow in the Sierra Nevada.</p>
         </section>
 
         <!-- Guide -->
         <section class="guide-section">
             <h2>How to Use This California Radar Hub</h2>
 <p>Start with the statewide radar loop above for the big picture, then open a city radar below for street-level detail. The live warnings feed shows current National Weather Service alerts for California, so you can see at a glance whether any part of the state is under a warning right now.</p><p>For a wider view, the regional radar page covers neighboring states and the same storm systems from a different angle. During hurricane season, coastal city radars are the ones to watch first; during severe weather season, inland city radars show storms as they develop.</p>
+        </section>
+
+        <!-- NEXRAD Stations -->
+        <section class="scale-section">
+            <h2>California NEXRAD Radar Stations</h2>
+            <p style="color:var(--text-muted);font-size:0.95rem;margin-top:6px;">California is covered by ten NEXRAD (WSR-88D) Doppler radars run by the National Weather Service, the Air Force and the FAA. Each radar sees rain and snow out to 460 km (248 nautical miles) and Doppler wind motion out to 230 km (124 nautical miles), so together they cover the state from the Oregon border to San Diego.</p>
+            <div class="table-wrap">
+                <table class="scale-table">
+                    <thead>
+                        <tr><th>Station</th><th>Location</th><th>Area covered</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>KBBX</strong></td><td>Beale AFB</td><td>Sacramento Valley, northern Central Valley</td></tr>
+                        <tr><td><strong>KBHX</strong></td><td>Eureka</td><td>North Coast</td></tr>
+                        <tr><td><strong>KDAX</strong></td><td>Sacramento</td><td>Sacramento area, northern Central Valley</td></tr>
+                        <tr><td><strong>KEYX</strong></td><td>Edwards AFB</td><td>Mojave Desert, Antelope Valley</td></tr>
+                        <tr><td><strong>KHNX</strong></td><td>San Joaquin Valley (Hanford)</td><td>Central Valley around Fresno and Visalia</td></tr>
+                        <tr><td><strong>KMUX</strong></td><td>San Francisco Bay Area</td><td>Bay Area, Central Coast</td></tr>
+                        <tr><td><strong>KNKX</strong></td><td>San Diego</td><td>San Diego County, southern coast</td></tr>
+                        <tr><td><strong>KSOX</strong></td><td>Santa Ana Mountains</td><td>Orange County, Inland Empire</td></tr>
+                        <tr><td><strong>KVBX</strong></td><td>Vandenberg AFB</td><td>Central Coast around Santa Barbara</td></tr>
+                        <tr><td><strong>KVTX</strong></td><td>Los Angeles</td><td>Los Angeles basin, Ventura County</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="color:var(--text-muted);font-size:0.82rem;margin-top:12px;">Source: National Weather Service WSR-88D radar list, updated 18 August 2026.</p>
         </section>
 
         <!-- FAQ -->
@@ -451,6 +503,27 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <summary>Why does the radar sometimes show rain offshore that never reaches land?</summary>
                     <div class="faq-answer">
                         Pacific storms often weaken or shift direction before landfall, and coastal mountains can squeeze out moisture before it reaches inland valleys. The statewide loop helps you see whether a band of rain is holding together, breaking apart, or stalling offshore.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How often does the California radar update?</summary>
+                    <div class="faq-answer">
+                        Each NEXRAD radar completes a full volume scan every 4 to 6 minutes in precipitation mode, and about every 10 minutes in clear-air mode when there is little or no rain. During active weather the loop on this page refreshes within a few minutes of each new scan.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How far can a California weather radar see?</summary>
+                    <div class="faq-answer">
+                        A WSR-88D NEXRAD radar sees reflectivity &mdash; the rain and snow picture &mdash; out to 460 km (248 nautical miles), and Doppler wind velocity out to 230 km (124 nautical miles), according to NOAA. In practice, coastal mountains and the curve of the Earth make the beam climb with distance, so low-level rain far from a station can be missed.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Which NEXRAD radar station covers my city in California?</summary>
+                    <div class="faq-answer">
+                        It depends on where you are &mdash; the station table above lists all ten. Los Angeles sits between KVTX and KSOX in the Santa Ana Mountains; the San Francisco Bay Area is covered by KMUX; Sacramento by KDAX; San Diego by KNKX; and the Central Valley by KHNX near Hanford.
                     </div>
                 </details>
             </div>
