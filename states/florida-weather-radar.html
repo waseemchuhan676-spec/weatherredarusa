@@ -55,6 +55,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "description": "Live Florida weather radar — Doppler loop and NWS warnings for Miami, Tampa, Orlando and Jacksonville, plus tropical storms and afternoon thunderstorms.",
       "applicationCategory": "WeatherApplication",
       "operatingSystem": "All",
+      "dateModified": "2026-12-07",
       "provider": {
         "@type": "Organization",
         "name": "Weather Radar USA",
@@ -118,6 +119,30 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "The Doppler radar loop on this page shows precipitation, not lightning directly. For lightning safety, follow the rule: when thunder roars, go indoors, and stay inside until 30 minutes after the last thunder. Severe thunderstorm warnings in the feed below also note when a storm is producing frequent lightning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far can a Florida weather radar see?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A WSR-88D NEXRAD radar sees reflectivity \u2014 the rain and snow picture \u2014 out to 460 km (248 nautical miles), and Doppler wind velocity out to 230 km (124 nautical miles), according to NOAA. In practice, the curve of the Earth makes the beam climb with distance, so low-level rain far from a station can be missed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often does the Florida radar update?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each NEXRAD radar completes a full volume scan every 4 to 6 minutes in precipitation mode, and about every 10 minutes in clear-air mode when there is little or no rain. During active weather the loop on this page refreshes within a few minutes of each new scan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is Florida hurricane season?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Atlantic hurricane season officially runs from 1 June to 30 November, with the peak around 10 September. Our hurricane tracker page follows Atlantic and Gulf storms with a dedicated tropical loop."
       }
     }
   ]
@@ -419,7 +444,51 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         <!-- Guide -->
         <section class="guide-section">
             <h2>How to Use This Florida Radar Hub</h2>
-<p>Start with the statewide radar loop above for the big picture, then open a city radar below for street-level detail. The live warnings feed shows current National Weather Service alerts for Florida, so you can see at a glance whether any part of the state is under a warning right now.</p><p>For a wider view, the regional radar page covers neighboring states and the same storm systems from a different angle. During hurricane season, coastal city radars are the ones to watch first; during severe weather season, inland city radars show storms as they develop.</p>
+<p>Start with the statewide radar loop above for the big picture, then open a city radar below for street-level detail. The live warnings feed shows current National Weather Service alerts for Florida, so you can see at a glance whether any part of the state is under a warning right now.</p><p>For a wider view, the <a href="/regions/southeast-radar.html">Southeast regional radar page</a> covers neighboring states and the same storm systems from a different angle. During hurricane season, coastal city radars are the ones to watch first; during severe weather season, inland city radars show storms as they develop.</p>
+        </section>
+
+        <!-- NEXRAD Stations -->
+        <section class="scale-section">
+            <h2>Florida NEXRAD Radar Stations</h2>
+            <p style="color:var(--text-muted);font-size:0.95rem;margin-top:6px;">Florida is covered by seven NEXRAD (WSR-88D) Doppler radars &mdash; six run by the National Weather Service and one (KEVX) by the Department of Defense at Eglin Air Force Base. Each radar sees rain and snow out to 460 km (248 nautical miles) and Doppler wind motion out to 230 km (124 nautical miles), so together they cover the state from the Panhandle to the Keys.</p>
+            <div class="table-wrap">
+                <table class="scale-table">
+                    <thead>
+                        <tr><th>Station</th><th>Location</th><th>Area covered</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>KAMX</strong></td><td>Miami</td><td>South Florida, Miami metro and the upper Florida Keys</td></tr>
+                        <tr><td><strong>KBYX</strong></td><td>Key West (Boca Chica Key)</td><td>Florida Keys and the Straits of Florida</td></tr>
+                        <tr><td><strong>KEVX</strong></td><td>Eglin AFB</td><td>Northwest Florida Panhandle</td></tr>
+                        <tr><td><strong>KJAX</strong></td><td>Jacksonville</td><td>Northeast Florida</td></tr>
+                        <tr><td><strong>KMLB</strong></td><td>Melbourne</td><td>East-central Florida, Space Coast and Orlando area</td></tr>
+                        <tr><td><strong>KTLH</strong></td><td>Tallahassee</td><td>Big Bend and the eastern Florida Panhandle</td></tr>
+                        <tr><td><strong>KTBW</strong></td><td>Tampa Bay (Ruskin)</td><td>Tampa Bay area and west-central Florida</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="color:var(--text-muted);font-size:0.82rem;margin-top:12px;">Source: National Weather Service WSR-88D radar list, updated 18 August 2026.</p>
+        </section>
+
+        <!-- Guide -->
+        <section class="guide-section">
+            <h2>How to Read the Florida Radar Colors</h2>
+            <p>Radar reflectivity is measured in dBZ: green means light rain, yellow and orange mean moderate to heavy rain, and red and purple mean intense thunderstorms or hail. NOAA gives these approximate hourly rain rates for common dBZ values:</p>
+            <div class="table-wrap">
+                <table class="scale-table">
+                    <thead>
+                        <tr><th>dBZ</th><th>What it means</th><th>Approximate rain rate</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>20</td><td>Very light rain</td><td>Trace</td></tr>
+                        <tr><td>30</td><td>Light rain</td><td>0.10 inch per hour</td></tr>
+                        <tr><td>40</td><td>Moderate rain</td><td>0.45 inch per hour</td></tr>
+                        <tr><td>50</td><td>Heavy rain</td><td>1.90 inches per hour</td></tr>
+                        <tr><td>60</td><td>Very heavy rain or hail</td><td>8.00 inches per hour</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-top:12px;">These are rates, not totals: a storm can sit over one spot and drop far more than the hourly rate, or move on quickly and drop far less. Source: NOAA reflectivity guide.</p>
         </section>
 
         <!-- FAQ -->
@@ -451,6 +520,26 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <summary>Does Florida radar show lightning?</summary>
                     <div class="faq-answer">
                         The Doppler radar loop on this page shows precipitation, not lightning directly. For lightning safety, follow the rule: when thunder roars, go indoors, and stay inside until 30 minutes after the last thunder. Severe thunderstorm warnings in the feed below also note when a storm is producing frequent lightning.
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>How far can a Florida weather radar see?</summary>
+                    <div class="faq-answer">
+                        A WSR-88D NEXRAD radar sees reflectivity &mdash; the rain and snow picture &mdash; out to 460 km (248 nautical miles), and Doppler wind velocity out to 230 km (124 nautical miles), according to NOAA. In practice, the curve of the Earth makes the beam climb with distance, so low-level rain far from a station can be missed.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How often does the Florida radar update?</summary>
+                    <div class="faq-answer">
+                        Each NEXRAD radar completes a full volume scan every 4 to 6 minutes in precipitation mode, and about every 10 minutes in clear-air mode when there is little or no rain. During active weather the loop on this page refreshes within a few minutes of each new scan.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>When is Florida hurricane season?</summary>
+                    <div class="faq-answer">
+                        The Atlantic hurricane season officially runs from 1 June to 30 November, with the peak around 10 September. Our <a href="/hurricane-tracker.html">hurricane tracker page</a> follows Atlantic and Gulf storms with a dedicated tropical loop.
                     </div>
                 </details>
             </div>
