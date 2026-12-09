@@ -51,7 +51,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "name": "Oklahoma City Weather Radar & Live Forecast",
       "url": "https://weatherradarusa.online/cities/oklahoma-city-ok.html",
       "datePublished": "2026-09-30",
-      "dateModified": "2026-12-03",
+      "dateModified": "2026-12-09",
       "areaServed": {
         "@type": "City",
         "name": "Oklahoma City",
@@ -137,6 +137,14 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Check it most from April through June, the peak severe weather season in Tornado Alley — the F5 tornado of May 3, 1999 and the EF5 of May 20, 2013 both struck the metro in May, and May is the wettest month. In May and June, also watch for flash flooding; 13 people died in flooding on May 31, 2013. In winter, December through February, check it when ice storms and snow hit — January and December tie as the snowiest months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it raining in Oklahoma City right now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check the live radar map at the top of this page. If coloured echoes cover Oklahoma City, it is raining there now: green is light rain, yellow and orange are moderate to heavy rain, and red or purple are intense storms or hail. No echoes over the city means it is dry right now. The radar updates every 5 to 10 minutes from NEXRAD station KTLX, and the Precipitation and Rain card above shows the current measured precipitation. For what comes next, tap 'Next 2 hours' above the map for a NOAA HRRR forecast radar of the next two hours."
           }
         }
       ]
@@ -544,6 +552,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 </div>
                 <div style="display:flex;align-items:center;gap:8px;">
                     <button class="radar-ctrl-btn" onclick="resetCityView()">🎯 Center Oklahoma City</button>
+                    <button class="radar-ctrl-btn" id="futureBtn" onclick="switchCityTimeframe()">⏩ Next 2 hours</button>
                     <a href="/national-radar-loop.html" class="radar-ctrl-btn" style="background:var(--primary);color:#fff;border-color:var(--primary);">🇺🇸 Entire USA Loop</a>
                     <a href="/#severe-alerts" class="radar-ctrl-btn" style="background:linear-gradient(135deg, #dc2626, #b91c1c);color:#ffffff;border:none;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:4px;" title="View Live Severe Weather Warnings">⚡ Live Warnings</a>
                 </div>
@@ -651,6 +660,11 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 </div>
             </div>
 
+            <h3 id="is-it-raining-now">&#127783;&#65039; Is it raining in Oklahoma City right now?</h3>
+            <p>The fastest answer is the live radar map at the top of this page. If coloured echoes cover Oklahoma City right now, it is raining there: green means light rain or drizzle, yellow and orange mean moderate to heavy rain, and red or purple mean intense storms or hail. If the map shows no echoes over the city, it is dry in Oklahoma City right now. The radar refreshes every 5 to 10 minutes from NEXRAD station KTLX, about 16 miles (26 km) from downtown Oklahoma City, so the picture you see is the current one &mdash; this page never states a fixed &ldquo;raining&rdquo; or &ldquo;not raining&rdquo; line in text, because conditions change every few minutes.</p>
+            <p>To see what happens next, tap <strong>&#9209; Next 2 hours</strong> above the map: the map switches to a NOAA HRRR forecast radar (simulated reflectivity &mdash; a model forecast, not observed radar) showing where rain is expected over the next two hours. It is most accurate for steady, organised rain in the first 30 to 60 minutes; fast-developing scattered thunderstorms are the hardest for any model to place exactly. Tap <strong>&#9664; Live loop</strong> to return to the observed radar.</p>
+            <p>Two more live checks on this page: the <strong>Precipitation &amp; Rain</strong> card above shows the current measured precipitation at Oklahoma City, and the 7-day forecast shows each day&rsquo;s rain chance. If the radar shows echoes over Oklahoma City but the card still reads 0.0 in, the rain is very light, just starting, or evaporating before it reaches the ground.</p>
+
             <h3>&#127912; How to Read Doppler Reflectivity (dBZ Scale)</h3>
             <p>Radar reflectivity measures precipitation density in decibels of Z (dBZ). Use this color reference when monitoring approaching storms on the Oklahoma City radar:</p>
             <div class="dbz-legend-bar">
@@ -705,7 +719,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             <p><strong>The May 3, 1999 Tornado Outbreak, May 3&ndash;4, 1999</strong> produced 72 tornadoes across Oklahoma, the largest outbreak ever recorded in the state. The F5 tornado that tore through Bridge Creek, Moore and southern Oklahoma City killed 36 people; 40 people were killed in Oklahoma and 675 injured, with damage estimated at $1.2 billion. Doppler on Wheels measured winds of 318 mph in the tornado near Bridge Creek, and NWS Norman issued the first Tornado Emergency ever for the OKC metro area. <span style="font-size:0.82rem;">Source: <a href="https://www.weather.gov/oun/events-19990503" target="_blank" rel="noopener">National Weather Service Norman &mdash; The Great Plains Tornado Outbreak of May 3-4, 1999</a>.</span></p>
             <p><strong>The Moore EF5 Tornado, May 20, 2013</strong> touched down at 2:56 PM CDT near Newcastle and tracked east-northeast through Moore and south Oklahoma City for about 14 miles in 40 minutes, reaching a maximum width of 1.1 miles. Rated EF5, it claimed 24 lives, including seven children killed when a wall collapsed at Plaza Towers Elementary School, and caused $2 billion in damage, making it the most costly tornado ever in Oklahoma. <span style="font-size:0.82rem;">Source: <a href="https://www.weather.gov/oun/events-20130520" target="_blank" rel="noopener">National Weather Service Norman &mdash; The Tornado Outbreak of May 20, 2013</a>.</span></p>
             <p><strong>The El Reno Tornado and Flash Flood, May 31, 2013</strong> saw the widest tornado ever recorded &mdash; the EF3 El Reno tornado reached a maximum width of 2.6 miles and killed 8 motorists along Interstate 40 and nearby roads. Training supercells then dumped heavy rain over the metro, and 13 people died in flash flooding in Oklahoma County, one of the most deadly flash flood events ever in Oklahoma City; at least 100,000 homes and businesses lost power. <span style="font-size:0.82rem;">Source: <a href="https://www.weather.gov/oun/events-20130531" target="_blank" rel="noopener">National Weather Service Norman &mdash; The May 31-June 1, 2013 Tornado and Flash Flooding Event</a>.</span></p>
-            <p style="font-size:0.82rem;color:var(--text-muted);margin-top:18px;">Published: September 30, 2026 &middot; Last updated: December 3, 2026. Climate and historic-event figures on this page are from the National Weather Service Norman office and NOAA NCEI &mdash; see <a href="#sources">Sources</a> below.</p>
+            <p style="font-size:0.82rem;color:var(--text-muted);margin-top:18px;">Published: September 30, 2026 &middot; Last updated: December 9, 2026. Climate and historic-event figures on this page are from the National Weather Service Norman office and NOAA NCEI &mdash; see <a href="#sources">Sources</a> below.</p>
         </section>
 
         <!-- Oklahoma City Weather Radar FAQ -->
@@ -747,6 +761,12 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <div class="faq-answer">
                         Check it most from April through June, the peak severe weather season in Tornado Alley &mdash; the F5 tornado of May 3, 1999 and the EF5 of May 20, 2013 both struck the metro in May, and May is the wettest month. In May and June, also watch for flash flooding; 13 people died in flooding on May 31, 2013. In winter, December through February, check it when ice storms and snow hit &mdash; January and December tie as the snowiest months.
                     </div>
+                <details class="faq-item">
+                    <summary class="faq-question">Is it raining in Oklahoma City right now?</summary>
+                    <div class="faq-answer">
+                        Check the live radar map at the top of this page &mdash; if coloured echoes cover Oklahoma City, it is raining there now: green is light rain, yellow and orange are moderate to heavy rain, and red or purple are intense storms or hail. No echoes over the city means it is dry right now. The radar updates every 5 to 10 minutes from NEXRAD station KTLX, and the Precipitation &amp; Rain card above shows the current measured precipitation. For what comes next, tap &#9209; Next 2 hours above the map for a NOAA HRRR forecast radar of the next two hours.
+                    </div>
+                </details>
                 </details>
             </div>
         </section>
@@ -852,6 +872,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         let currentFrameIndex = 0;
         let isPlaying = false;
         let playInterval = null;
+        let radarTimeframe = 'past';
 
         function initMap() {
             map = L.map('cityRadarMap', {
@@ -890,12 +911,17 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 const data = await res.json();
                 if (data && data.radar && data.radar.past && data.radar.past.length > 0) {
                     window._rvHost = data.host || 'https://tilecache.rainviewer.com';
-                    radarFrames = data.radar.past;
-                    currentFrameIndex = radarFrames.length - 1;
-                    showFrame(currentFrameIndex);
-                    setTimeout(() => startLoop(), 500);
+                    window._rvPast = data.radar.past;
+                    // Step 13: never clobber the HRRR future view with past frames
+                    // (RainViewer's free API publishes no nowcast frames).
+                    if (radarTimeframe !== 'future') {
+                        radarFrames = window._rvPast;
+                        currentFrameIndex = radarFrames.length - 1;
+                        showFrame(currentFrameIndex);
+                        setTimeout(() => startLoop(), 500);
+                    }
                 } else {
-                    loadNoaaFallback();
+                    if (radarTimeframe !== 'future') loadNoaaFallback();
                 }
             } catch (err) {
                 console.warn('Falling back to NOAA NEXRAD:', err);
@@ -917,16 +943,89 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             const frame = radarFrames[index];
             if (!frame) return;
 
-            const host = window._rvHost || 'https://tilecache.rainviewer.com';
-            const url = `${host}${frame.path}/256/{z}/{x}/{y}/2/1_1.png`;
+            let url;
+            if (frame.hrrr) {
+                // Step 13: NOAA HRRR forecast reflectivity (IEM tile service) —
+                // same documented alternative as Step 4 on the national loop page.
+                url = hrrrTileUrl(frame);
+            } else {
+                const host = window._rvHost || 'https://tilecache.rainviewer.com';
+                url = `${host}${frame.path}/256/{z}/{x}/{y}/2/1_1.png`;
+            }
 
             if (radarLayer) map.removeLayer(radarLayer);
             radarLayer = L.tileLayer(url, { opacity: 0.76, zIndex: 10 }).addTo(map);
 
             const date = new Date(frame.time * 1000);
-            const isLive = (index === radarFrames.length - 1);
             const timeStr = date.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', hour12: true });
-            document.getElementById('timeBadge').textContent = isLive ? `\uD83D\uDD34 ${timeStr} (Live)` : timeStr;
+            if (frame.hrrr) {
+                const minsAhead = Math.max(0, Math.round((frame.time * 1000 - Date.now()) / 60000));
+                document.getElementById('timeBadge').textContent = '\uD83D\uDD2E Forecast \u2022 ' + timeStr + ' (in ~' + minsAhead + ' min)';
+            } else {
+                const isLive = (index === radarFrames.length - 1);
+                document.getElementById('timeBadge').textContent = isLive ? `\uD83D\uDD34 ${timeStr} (Live)` : timeStr;
+            }
+        }
+
+        // ==========================================
+        // STEP 13 — NOWCAST: NEXT 2 HOURS (2026-12-09)
+        // ==========================================
+        // RainViewer's free public Weather Maps API publishes PAST radar only
+        // (live weather-maps.json returns "nowcast":[]). So the future view
+        // uses NOAA's HRRR model instead (documented working alternative,
+        // same as Step 4 on the national loop page): simulated reflectivity
+        // tiles from Iowa State University's IEM service
+        // (mesonet.agron.iastate.edu) — the same service that already serves
+        // this site's NOAA NEXRAD fallback layer. Template hrrr::REFD-FXXXX-0,
+        // FXXXX = forecast minute (15-min steps). The latest run is available
+        // ~:50 past the hour for the previous hour's initialization.
+        function hrrrRunInit() {
+            const now = new Date();
+            const init = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), now.getUTCHours(), 0, 0));
+            if (now.getUTCMinutes() < 50) init.setUTCHours(init.getUTCHours() - 1);
+            return init;
+        }
+        function hrrrFrames() {
+            const init = hrrrRunInit();
+            const initSec = Math.floor(init.getTime() / 1000);
+            const nowSec = Math.floor(Date.now() / 1000);
+            let first = Math.ceil((nowSec + 900 - initSec) / 900) * 15;
+            if (first < 15) first = 15;
+            return [first, first + 30, first + 60, first + 90].map(function (m) {
+                return {
+                    time: initSec + m * 60,
+                    minutes: m,
+                    hrrr: true,
+                    layer: 'hrrr::REFD-F' + String(m).padStart(4, '0') + '-0',
+                    runInit: init
+                };
+            });
+        }
+        function hrrrTileUrl(frame) {
+            return 'https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/' + frame.layer + '/{z}/{x}/{y}.png';
+        }
+        function switchCityTimeframe() {
+            const btn = document.getElementById('futureBtn');
+            if (radarTimeframe === 'future') {
+                radarTimeframe = 'past';
+                if (btn) btn.textContent = '\u23E9 Next 2 hours';
+                if (window._rvPast && window._rvPast.length > 0) {
+                    radarFrames = window._rvPast;
+                    currentFrameIndex = radarFrames.length - 1;
+                    showFrame(currentFrameIndex);
+                    setTimeout(() => startLoop(), 300);
+                } else {
+                    loadRadarData();
+                }
+            } else {
+                radarTimeframe = 'future';
+                if (btn) btn.textContent = '\u25C0 Live loop';
+                if (isPlaying) { isPlaying = false; if (playInterval) clearInterval(playInterval); }
+                radarFrames = hrrrFrames();
+                currentFrameIndex = 0;
+                showFrame(0);
+                setTimeout(() => { if (radarTimeframe === 'future') startLoop(); }, 300);
+            }
         }
 
         function togglePlay() {
