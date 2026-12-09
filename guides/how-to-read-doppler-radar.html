@@ -53,6 +53,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "name": "How to Read Doppler Radar – dBZ Scale & Velocity Guide",
       "url": "https://weatherradarusa.online/guides/how-to-read-doppler-radar.html",
       "description": "Learn how to read Doppler radar: the dBZ reflectivity scale, velocity colors, loop controls, and how to tell rain, storms, hail, and rotation apart on a radar map.",
+      "dateModified": "2026-12-09",
       "applicationCategory": "WeatherApplication",
       "operatingSystem": "All",
       "provider": {
@@ -93,7 +94,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "name": "What does dBZ mean on a radar map?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "dBZ stands for decibels of reflectivity, the unit radar uses to measure how much energy bounces back from precipitation. Higher dBZ means heavier precipitation or larger particles: roughly 15 to 30 dBZ is light rain, 35 to 45 dBZ is moderate rain, 50 to 55 dBZ is heavy rain and strong storms, and 60 or more dBZ suggests very heavy rain, hail, or severe storms."
+        "text": "dBZ stands for decibels of reflectivity, the unit radar uses to measure how much energy bounces back from precipitation. Higher dBZ means heavier precipitation or larger particles: roughly 20 to 30 dBZ is light rain, 30 to 40 dBZ is light to moderate rain, 40 to 50 dBZ is moderate to heavy rain, 50 to 60 dBZ is heavy rain and strong thunderstorms, and 60 dBZ or more suggests very heavy rain and hail — 65 dBZ and above usually means large hail."
       }
     },
     {
@@ -118,6 +119,30 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Radar beams tilt upward with distance, so the radar may be seeing rain high in the atmosphere that evaporates before reaching the ground, a process called virga. Radar also covers a wide area, so rain shown a few miles away may genuinely miss your exact location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often does weather radar update?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A full volume scan takes about 4 to 10 minutes: around 10 minutes in clear-air mode and 4 to 6 minutes in precipitation mode. In severe weather, the SAILS technique refreshes the lowest scan every 75 to 150 seconds. Because of that, a radar image is always a few minutes old — check the timestamp on the map before you act on it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can radar actually see a tornado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No — radar cannot see the tornado itself. It sees the rotation around it, as a tight green-and-red velocity couplet, and the debris it lifts, as a drop in correlation coefficient (a debris ball). A hook echo plus a strong couplet, especially with a debris signature, is the combination forecasters use to confirm a tornado is on the ground."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between reflectivity and velocity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reflectivity shows how much precipitation is in the air, measured in dBZ — the coloured map most people know. Velocity shows motion: whether that precipitation is moving toward the radar (green) or away from it (red). They are different products with different colour meanings, so always check which one you are looking at."
       }
     }
   ]
@@ -407,24 +432,33 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             <h2>Live Severe Weather Alerts (NWS)</h2>
             <p class="alerts-status" id="alertsStatus">Loading live National Weather Service alerts...</p>
             <div class="alerts-feed-grid" id="alertsGrid"></div>
-            <p style="color:var(--text-muted);font-size:0.85rem;margin-top:14px;">Alerts are fetched live in your browser from the official National Weather Service API (api.weather.gov). Always confirm warnings with weather.gov and local emergency officials.</p>
+            <p style="color:var(--text-muted);font-size:0.85rem;margin-top:14px;">Alerts are fetched live in your browser from the official National Weather Service API (api.weather.gov). A watch means conditions favour severe weather — be prepared. A warning means severe weather is happening or is about to happen — take action now. Always confirm warnings with weather.gov and local emergency officials.</p>
+        </section>
+
+        <!-- Guide -->
+        <section class="guide-section">
+            <h2>How Doppler Radar Works</h2>
+<p>A weather radar sends out short pulses of microwave energy and listens for the echo. Three things in that echo tell the whole story: how long it takes to return gives the distance, how strong it is gives the reflectivity (dBZ), and the tiny shift in its frequency — the Doppler shift — gives motion toward or away from the radar. Radar does not show clouds or fog; it shows precipitation (and, sometimes, birds, insects and other things in the air).</p><p>In the United States the network behind these maps is <strong>NEXRAD</strong> (Next Generation Radar): 158 WSR-88D Doppler radars, S-band instruments with a roughly 10 cm wavelength, run jointly by the National Weather Service, the Federal Aviation Administration and the US Air Force. One radar sees reflectivity out to about 460 km (248 nautical miles) and velocity out to about 230 km (124 nautical miles).</p><p>A radar image is never quite live. Each radar sweeps the sky in a stack of tilts called a volume scan, which takes about 4 to 10 minutes: around 10 minutes in clear-air mode and 4 to 6 minutes in precipitation mode. In severe weather, the SAILS technique refreshes the lowest tilt every 75 to 150 seconds, so the lowest, most important slice updates fastest. Always check the timestamp on the map — the picture you are looking at is a few minutes old, and fast storms move in that time.</p>
         </section>
 
         <!-- Guide -->
         <section class="guide-section">
             <h2>Reflectivity: What the Colors Mean</h2>
-<p>Reflectivity radar measures how much energy bounces back from precipitation, and it is shown in decibels (dBZ). Higher dBZ means heavier precipitation or larger particles. The scale used on this site runs from light greens for gentle rain up to purples and whites for the most intense cores. Use this table as your quick reference:</p><div class="table-wrap"><table class="scale-table"><thead><tr><th>Reflectivity (dBZ)</th><th>What It Usually Means</th></tr></thead><tbody>
-<tr><td><strong>15 – 30 dBZ</strong></td><td>Light rain or light snow. The lightest greens on the map.</td></tr>
-<tr><td><strong>35 – 45 dBZ</strong></td><td>Moderate rain. Steady precipitation worth an umbrella.</td></tr>
-<tr><td><strong>50 – 55 dBZ</strong></td><td>Heavy rain and strong thunderstorms. Watch for warnings.</td></tr>
-<tr><td><strong>60+ dBZ</strong></td><td>Very heavy rain, hail, or severe storms. Check warnings immediately.</td></tr>
-</tbody></table></div><p>Colors alone never tell the whole story. A bright core over a city means heavy rain or hail is likely there, but only a warning tells you whether it is officially dangerous. Always pair what you see on radar with the live warnings feed above.</p><p>See the live <a href="/radar-reflectivity.html">radar reflectivity map</a> with the full dBZ scale, what reflectivity is for, and how the radar image is made.</p><p>To read the same map as how hard it is raining, see the live <a href="/radar-rain-rate.html">rain rate radar map</a> with the mm/h scale and how radar estimates rainfall.</p><p>To tell whether precipitation on the map is rain, snow, sleet or freezing rain, see the live <a href="/radar-rain-or-snow.html">rain or snow radar map</a> with the dBZ scale, temperature check, and dual-pol guide.</p><p>To see how much rain has already fallen, see the live <a href="/radar-rain-totals.html">rain totals radar map</a> with the 1-hour and 24-hour totals in inches and how radar accumulates rainfall.</p><p>To see how tall the storms are, see the live <a href="/radar-echo-tops.html">echo tops radar map</a> with the storm-height scale in thousands of feet and how radar measures storm height.</p>
+<p>Reflectivity radar measures how much energy bounces back from precipitation, and it is shown in decibels (dBZ). Higher dBZ means heavier precipitation or larger particles. The scale used on this site runs from light greens for gentle rain up to purples and whites for the most intense cores. Use this table as your quick reference:</p><div class="table-wrap"><table class="scale-table"><thead><tr><th>Reflectivity (dBZ)</th><th>Colour on Most Maps</th><th>What It Usually Means (Approx. Rain Rate)</th></tr></thead><tbody>
+<tr><td><strong>Below 20 dBZ</strong></td><td>Light blue / pale green</td><td>Very light rain, drizzle or light snow — can also be ground clutter or birds. Under ~0.6 mm/h.</td></tr>
+<tr><td><strong>20 – 30 dBZ</strong></td><td>Green</td><td>Light rain or light snow. About 0.6 – 2.7 mm/h (0.02 – 0.10 in/h).</td></tr>
+<tr><td><strong>30 – 40 dBZ</strong></td><td>Green to yellow</td><td>Light to moderate rain. About 2.7 – 11.5 mm/h (0.10 – 0.45 in/h).</td></tr>
+<tr><td><strong>40 – 50 dBZ</strong></td><td>Yellow to orange</td><td>Moderate to heavy rain. About 11.5 – 48.6 mm/h (0.45 – 1.9 in/h).</td></tr>
+<tr><td><strong>50 – 60 dBZ</strong></td><td>Red</td><td>Heavy rain and strong thunderstorms; small hail possible. About 48.6 – 205 mm/h (1.9 – 8 in/h).</td></tr>
+<tr><td><strong>60 – 65 dBZ</strong></td><td>Red to purple</td><td>Very heavy rain, hail likely. About 205 – 421 mm/h (8 – 16.6 in/h).</td></tr>
+<tr><td><strong>65+ dBZ</strong></td><td>Purple to white</td><td>Extremely heavy rain, large hail likely. Over 421 mm/h (over 16.6 in/h).</td></tr>
+</tbody></table></div><p>Rain rates are approximate, from the standard Marshall–Palmer relationship between dBZ and rainfall rate (NOAA's dBZ table). Remember that dBZ measures returned energy, not rainfall directly: NOAA's own example shows the same 29 dBZ can come from many tiny drops or one large drop, with very different rainfall rates. Colours also vary between apps, so always check the legend on the map you are using.</p><p>Colors alone never tell the whole story. A bright core over a city means heavy rain or hail is likely there, but only a warning tells you whether it is officially dangerous. Always pair what you see on radar with the live warnings feed above.</p><p>See the live <a href="/radar-reflectivity.html">radar reflectivity map</a> with the full dBZ scale, what reflectivity is for, and how the radar image is made.</p><p>To read the same map as how hard it is raining, see the live <a href="/radar-rain-rate.html">rain rate radar map</a> with the mm/h scale and how radar estimates rainfall.</p><p>To tell whether precipitation on the map is rain, snow, sleet or freezing rain, see the live <a href="/radar-rain-or-snow.html">rain or snow radar map</a> with the dBZ scale, temperature check, and dual-pol guide.</p><p>To see how much rain has already fallen, see the live <a href="/radar-rain-totals.html">rain totals radar map</a> with the 1-hour and 24-hour totals in inches and how radar accumulates rainfall.</p><p>To see how tall the storms are, see the live <a href="/radar-echo-tops.html">echo tops radar map</a> with the storm-height scale in thousands of feet and how radar measures storm height.</p>
         </section>
 
         <!-- Guide -->
         <section class="guide-section">
             <h2>Velocity: How Radar Sees Wind</h2>
-<p>Doppler radar also measures motion. Its velocity product colors wind moving toward the radar differently from wind moving away, usually green for inbound and red for outbound. When green and red sit tightly together, the air is rotating, and that rotation signature is what forecasters watch for tornado potential. Broad, smooth velocity patterns show the general wind flow, while a tight couplet is the pattern that matters most for severe weather.</p><h3>Using the Loop Controls</h3><ul style="padding-left:22px;color:var(--text-sub);margin-bottom:14px;"><li style="margin-bottom:6px;">Press play to animate the loop and watch how storms move, grow, or fade over time. Direction of movement tells you where a storm is headed next.</li><li style="margin-bottom:6px;">Pause on the latest frame for the current picture, and step back through earlier frames to see whether a storm is strengthening or weakening.</li><li style="margin-bottom:6px;">Zoom into your area for street-level detail, and zoom out to see the larger system driving your local weather.</li><li style="margin-bottom:6px;">Compare the radar with the warnings feed: warned storms are outlined by the National Weather Service, and the warning text names the hazard and the areas affected.</li></ul><h3>Common Radar Patterns to Recognize</h3><ul style="padding-left:22px;color:var(--text-sub);margin-bottom:14px;"><li style="margin-bottom:6px;">Scattered green blobs: light, spotty rain showers with no severe threat.</li><li style="margin-bottom:6px;">A solid line of storms: a squall line, which can bring strong winds along its whole length.</li><li style="margin-bottom:6px;">A bow shape in a line: a bow echo, often linked to damaging straight-line winds near the bulge.</li><li style="margin-bottom:6px;">A hook shape on the end of a storm: a hook echo, a classic sign of a rotating supercell that may produce a tornado.</li><li style="margin-bottom:6px;">A bright band that stays in one place: training storms, which can cause flash flooding even without a severe warning.</li></ul>
+<p>Doppler radar also measures motion. Its velocity product colors wind moving toward the radar differently from wind moving away, usually green for inbound and red for outbound. When green and red sit tightly together, the air is rotating, and that rotation signature is what forecasters watch for tornado potential. Broad, smooth velocity patterns show the general wind flow, while a tight couplet is the pattern that matters most for severe weather.</p><p>Velocity only measures motion <strong>along the beam</strong> — straight toward or away from the radar. Wind blowing across the beam reads as zero, however strong it is, so the same storm looks different from two different radars. And red on a velocity map is <strong>not</strong> heavier rain: it only means motion away from the radar. Always check which product you are looking at before you read a colour.</p><p>Most apps offer two velocity products. <strong>Base velocity</strong> shows raw, ground-relative motion and is best for straight-line wind — a wide patch of strong inbound wind aimed at your town is the damaging-wind threat. <strong>Storm-relative velocity</strong> subtracts the storm's own motion, which makes rotation stand out. Rule of thumb: base velocity for wind, storm-relative velocity for rotation. The strongest rotation shows as a tight, "gate-to-gate" couplet: bright green and bright red in directly adjacent pixels.</p><h3>Using the Loop Controls</h3><ul style="padding-left:22px;color:var(--text-sub);margin-bottom:14px;"><li style="margin-bottom:6px;">Press play to animate the loop and watch how storms move, grow, or fade over time. Direction of movement tells you where a storm is headed next.</li><li style="margin-bottom:6px;">Pause on the latest frame for the current picture, and step back through earlier frames to see whether a storm is strengthening or weakening.</li><li style="margin-bottom:6px;">Zoom into your area for street-level detail, and zoom out to see the larger system driving your local weather.</li><li style="margin-bottom:6px;">Compare the radar with the warnings feed: warned storms are outlined by the National Weather Service, and the warning text names the hazard and the areas affected.</li></ul><h3>Common Radar Patterns to Recognize</h3><ul style="padding-left:22px;color:var(--text-sub);margin-bottom:14px;"><li style="margin-bottom:6px;">Scattered green blobs: light, spotty rain showers with no severe threat.</li><li style="margin-bottom:6px;">A solid line of storms: a squall line, which can bring strong winds along its whole length.</li><li style="margin-bottom:6px;">A bow shape in a line: a bow echo, often linked to damaging straight-line winds near the bulge.</li><li style="margin-bottom:6px;">A hook shape on the end of a storm: a hook echo, a classic sign of a rotating supercell that may produce a tornado.</li><li style="margin-bottom:6px;">A bright band that stays in one place: training storms, which can cause flash flooding even without a severe warning.</li></ul><h3>What Radar Can't See — False Echoes and Blind Spots</h3><p>Radar has limits worth knowing. Because the Earth curves, the beam rises with distance: far from the radar it can pass over low rain and miss it, while directly above the radar there is a "cone of silence" the beam never samples. Mountains block the beam, so valleys behind ranges may be poorly covered. And not every echo is weather — ground clutter, birds, insects, wind turbines and smoke can paint light echoes, especially on clear nights, and a bright band of melting snow high up can look stronger than the rain falling below it.</p><h3>Dual-Polarization and the Debris Ball</h3><p>The NWS upgraded the network to dual-polarization (completed around 2013): each radar now sends both horizontal and vertical pulses, and the shape of what the beam hits tells forecasters whether it is rain, snow, hail or debris. That upgrade powers the correlation coefficient product: a compact drop in correlation coefficient sitting on a velocity couplet inside high reflectivity is a debris ball — radar evidence that a tornado is on the ground and lifting debris into the air.</p><h3>Worked Example: Reading One Storm</h3><p>Put it together. A cell shows a 55 dBZ red core, a hook curling off its south-west side, and a tight green-and-red couplet at the tip of the hook. Reflectivity says heavy rain and possible hail; the hook and couplet say the storm is rotating; if correlation coefficient also drops at that spot, debris is being lofted and a tornado is likely on the ground. That is the moment to take shelter — not to keep watching the map.</p>
         </section>
 
         <!-- FAQ -->
@@ -434,7 +468,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 <details class="faq-item" open>
                     <summary>What does dBZ mean on a radar map?</summary>
                     <div class="faq-answer">
-                        dBZ stands for decibels of reflectivity, the unit radar uses to measure how much energy bounces back from precipitation. Higher dBZ means heavier precipitation or larger particles: roughly 15 to 30 dBZ is light rain, 35 to 45 dBZ is moderate rain, 50 to 55 dBZ is heavy rain and strong storms, and 60 or more dBZ suggests very heavy rain, hail, or severe storms.
+                        dBZ stands for decibels of reflectivity, the unit radar uses to measure how much energy bounces back from precipitation. Higher dBZ means heavier precipitation or larger particles: roughly 20 to 30 dBZ is light rain, 30 to 40 dBZ is light to moderate rain, 40 to 50 dBZ is moderate to heavy rain, 50 to 60 dBZ is heavy rain and strong thunderstorms, and 60 dBZ or more suggests very heavy rain and hail — 65 dBZ and above usually means large hail.
                     </div>
                 </details>
 
@@ -456,6 +490,27 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <summary>Why does radar sometimes show rain when it is not raining at my house?</summary>
                     <div class="faq-answer">
                         Radar beams tilt upward with distance, so the radar may be seeing rain high in the atmosphere that evaporates before reaching the ground, a process called virga. Radar also covers a wide area, so rain shown a few miles away may genuinely miss your exact location.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How often does weather radar update?</summary>
+                    <div class="faq-answer">
+                        A full volume scan takes about 4 to 10 minutes: around 10 minutes in clear-air mode and 4 to 6 minutes in precipitation mode. In severe weather, the SAILS technique refreshes the lowest scan every 75 to 150 seconds. Because of that, a radar image is always a few minutes old — check the timestamp on the map before you act on it.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Can radar actually see a tornado?</summary>
+                    <div class="faq-answer">
+                        No — radar cannot see the tornado itself. It sees the rotation around it, as a tight green-and-red velocity couplet, and the debris it lifts, as a drop in correlation coefficient (a debris ball). A hook echo plus a strong couplet, especially with a debris signature, is the combination forecasters use to confirm a tornado is on the ground.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What is the difference between reflectivity and velocity?</summary>
+                    <div class="faq-answer">
+                        Reflectivity shows how much precipitation is in the air, measured in dBZ — the coloured map most people know. Velocity shows motion: whether that precipitation is moving toward the radar (green) or away from it (red). They are different products with different colour meanings, so always check which one you are looking at.
                     </div>
                 </details>
             </div>
