@@ -55,7 +55,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "description": "Live Texas weather radar — NEXRAD Doppler loop and NWS warnings for Dallas, Houston, Austin and San Antonio, plus severe storms and Gulf Coast weather.",
       "applicationCategory": "WeatherApplication",
       "operatingSystem": "All",
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-10",
       "provider": {
         "@type": "Organization",
         "name": "Weather Radar USA",
@@ -241,6 +241,8 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         table.scale-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
         table.scale-table th { background: #f8fafc; padding: 12px 14px; border-bottom: 2px solid var(--border); font-weight: 700; color: var(--text-primary); }
         table.scale-table td { padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+        table.scale-table a { color: var(--primary); text-decoration: none; }
+        table.scale-table a:hover { text-decoration: underline; }
         .cat-badge { display: inline-block; padding: 4px 10px; border-radius: 6px; font-weight: 800; font-size: 0.85rem; color: #fff; }
         .cat-1 { background: #3b82f6; }
         .cat-2 { background: #eab308; }
@@ -391,7 +393,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             </div>
             <h1 class="hero-title">Texas Weather Radar (2026) – Live Doppler Map</h1>
             <p class="hero-desc">Live Texas weather radar with a statewide Doppler loop and current National Weather Service warnings. Follow storms from Dallas and Houston to Austin and San Antonio, and watch Gulf Coast systems as they move inland.</p>
-            <p style="font-size:0.88rem;color:var(--text-muted);margin-top:6px;">Updated 20 November 2026 &middot; Radar data: NOAA / NWS NEXRAD &amp; RainViewer</p>
+            <p style="font-size:0.88rem;color:var(--text-muted);margin-top:6px;">Updated 10 December 2026 &middot; Radar data: NOAA / NWS NEXRAD &amp; RainViewer</p>
         </div>
     </section>
 
@@ -423,7 +425,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         <!-- Guide -->
         <section class="guide-section">
             <h2>Texas Weather Radar by City</h2>
-<h3>Dallas</h3><p>North Texas radar covers the Dallas-Fort Worth metroplex, where severe thunderstorms, large hail, and tornadoes are a regular spring threat. The Dallas radar is the one to watch when storms roll in from the west and northwest.</p><h3>Houston</h3><p>Houston radar tracks Gulf moisture, tropical downpours, and hurricane-season storms along the upper Texas coast. Slow-moving storms over the metro area can drop very heavy rain in a short time.</p><h3>Austin</h3><p>Austin sits in Flash Flood Alley, where Hill Country terrain turns heavy rain into fast-rising floods. The Austin radar is essential viewing during any slow-moving storm or tropical moisture surge.</p><h3>San Antonio</h3><p>San Antonio radar covers south-central Texas, where storms moving up from Mexico and the Gulf meet Hill Country terrain. Flash flooding and severe thunderstorms are the main threats to follow here.</p>
+<h3>Dallas</h3><p>North Texas radar covers the Dallas-Fort Worth metroplex, where severe thunderstorms, large hail, and tornadoes are a regular spring threat. The Dallas radar is the one to watch when storms roll in from the west and northwest.</p><h3>Houston</h3><p>Houston radar tracks Gulf moisture, tropical downpours, and hurricane-season storms along the upper Texas coast. Slow-moving storms over the metro area can drop very heavy rain in a short time.</p><h3>Austin</h3><p>Austin sits in Flash Flood Alley, where Hill Country terrain turns heavy rain into fast-rising floods. The Austin radar is essential viewing during any slow-moving storm or tropical moisture surge.</p><h3>San Antonio</h3><p>San Antonio radar covers south-central Texas, where storms moving up from Mexico and the Gulf meet Hill Country terrain. Flash flooding and severe thunderstorms are the main threats to follow here.</p><h3>El Paso</h3><p>El Paso radar covers far West Texas and the Trans-Pecos, where desert terrain and mountain storms behave very differently from the rest of the state. The El Paso NEXRAD (KEPZ) sits at Santa Teresa, New Mexico, just across the state line.</p><h3>Corpus Christi</h3><p>Corpus Christi radar covers the Coastal Bend and the middle Texas coast, where tropical systems moving in from the Gulf bring heavy rain and strong winds.</p>
         </section>
 
         <!-- Guide -->
@@ -431,33 +433,34 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             <h2>Texas NEXRAD Radar Stations</h2>
 <p>Texas is covered by 13 NEXRAD (WSR-88D) Doppler radar stations run by the National Weather Service. Each station scans its own area, and the statewide loop on this page stitches their data together. If you live near one of these cities, that station gives you the sharpest view of storms overhead.</p>
 <div class="table-wrap"><table class="scale-table"><tr><th>Station</th><th>Location</th></tr>
-<tr><td><strong>AMA</strong></td><td>Amarillo</td></tr>
-<tr><td><strong>EWX</strong></td><td>Austin / San Antonio</td></tr>
-<tr><td><strong>BRO</strong></td><td>Brownsville</td></tr>
-<tr><td><strong>GRK</strong></td><td>Fort Hood (Central Texas)</td></tr>
-<tr><td><strong>CRP</strong></td><td>Corpus Christi</td></tr>
-<tr><td><strong>FWS</strong></td><td>Dallas / Fort Worth</td></tr>
-<tr><td><strong>DYX</strong></td><td>Dyess AFB (Abilene)</td></tr>
-<tr><td><strong>EPZ</strong></td><td>El Paso</td></tr>
-<tr><td><strong>HGX</strong></td><td>Houston / Galveston</td></tr>
-<tr><td><strong>DFX</strong></td><td>Laughlin AFB (Del Rio)</td></tr>
-<tr><td><strong>LBB</strong></td><td>Lubbock</td></tr>
-<tr><td><strong>MAF</strong></td><td>Midland / Odessa</td></tr>
-<tr><td><strong>SJT</strong></td><td>San Angelo</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KAMA/standard">AMA</a></strong></td><td>Amarillo</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KEWX/standard">EWX</a></strong></td><td>Austin / San Antonio</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KBRO/standard">BRO</a></strong></td><td>Brownsville</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KGRK/standard">GRK</a></strong></td><td>Fort Hood (Central Texas)</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KCRP/standard">CRP</a></strong></td><td>Corpus Christi</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KFWS/standard">FWS</a></strong></td><td>Dallas / Fort Worth</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KDYX/standard">DYX</a></strong></td><td>Dyess AFB (Abilene)</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KEPZ/standard">EPZ</a></strong></td><td>El Paso</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KHGX/standard">HGX</a></strong></td><td>Houston / Galveston</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KDFX/standard">DFX</a></strong></td><td>Laughlin AFB (Del Rio)</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KLBB/standard">LBB</a></strong></td><td>Lubbock</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KMAF/standard">MAF</a></strong></td><td>Midland / Odessa</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KSJT/standard">SJT</a></strong></td><td>San Angelo</td></tr>
 </table></div>
-<p style="margin-top:12px;">Station codes follow the National Weather Service radar network (source: NOAA). The closest station to you is usually the best one to watch during severe weather.</p>
+<p>Each WSR-88D radar sees reflectivity out to 460 km (about 290 miles) and Doppler velocity to 230 km (about 140 miles); the Super Resolution upgrade extends velocity data to 300 km (about 190 miles). Click a station code above to open that radar&rsquo;s official National Weather Service page. Dallas&ndash;Fort Worth also has two extra FAA Terminal Doppler Weather Radars &mdash; TDAL at Dallas Love Field and TDFW at Dallas/Fort Worth International &mdash; which watch for low-level wind shear around the airports.</p>
+<p>Station codes follow the National Weather Service radar network (sources: NOAA NCEI, NWS Radar Operations Center). The closest station to you is usually the best one to watch during severe weather.</p>
         </section>
 
         <!-- Guide -->
         <section class="guide-section">
             <h2>Understand What the Radar Shows</h2>
-<p>The colours on the loop are reflectivity — how much of the radar beam bounces back from rain, hail or snow. Learn to read the map properly with our radar guides: <a href="/radar-reflectivity.html">what reflectivity means</a>, <a href="/radar-rain-rate.html">how rain rate is estimated</a>, <a href="/radar-rain-or-snow.html">rain or snow</a>, <a href="/radar-rain-totals.html">rain totals</a> and <a href="/radar-echo-tops.html">echo tops</a>.</p>
+<p>The colours on the loop are reflectivity &mdash; how much of the radar beam bounces back from rain, hail or snow. Read the colours at a glance: <span style="display:inline-block;background:#00e400;color:#000;padding:1px 8px;border-radius:4px;font-weight:700;font-size:0.85rem;">15&ndash;25 dBZ light rain</span> <span style="display:inline-block;background:#009e00;color:#fff;padding:1px 8px;border-radius:4px;font-weight:700;font-size:0.85rem;">25&ndash;35 dBZ moderate rain</span> <span style="display:inline-block;background:#ffff00;color:#000;padding:1px 8px;border-radius:4px;font-weight:700;font-size:0.85rem;">35&ndash;45 dBZ heavy rain</span> <span style="display:inline-block;background:#ff7e00;color:#000;padding:1px 8px;border-radius:4px;font-weight:700;font-size:0.85rem;">45&ndash;50 dBZ very heavy rain</span> <span style="display:inline-block;background:#ff0000;color:#fff;padding:1px 8px;border-radius:4px;font-weight:700;font-size:0.85rem;">50&ndash;60 dBZ severe storm</span> <span style="display:inline-block;background:#99004c;color:#fff;padding:1px 8px;border-radius:4px;font-weight:700;font-size:0.85rem;">60&ndash;70+ dBZ hail core</span> <span style="display:inline-block;background:#00bfff;color:#000;padding:1px 8px;border-radius:4px;font-weight:700;font-size:0.85rem;">snow / freezing mix</span> Values of 50 dBZ and above often mean hail &mdash; NOAA JetStream puts heavy precipitation or some hail at 50 to 65 dBZ. Learn to read the map properly with our radar guides: <a href="/radar-reflectivity.html">what reflectivity means</a>, <a href="/radar-rain-rate.html">how rain rate is estimated</a>, <a href="/radar-rain-or-snow.html">rain or snow</a>, <a href="/radar-rain-totals.html">rain totals</a> and <a href="/radar-echo-tops.html">echo tops</a>.</p>
         </section>
 
         <!-- Guide -->
         <section class="guide-section">
             <h2>How to Use This Texas Radar Hub</h2>
-<p>Start with the statewide radar loop above for the big picture, then open a city radar below for street-level detail. The live warnings feed shows current National Weather Service alerts for Texas, so you can see at a glance whether any part of the state is under a warning right now.</p><p>For a wider view, the regional radar page covers neighboring states and the same storm systems from a different angle. During hurricane season, coastal city radars are the ones to watch first; during severe weather season, inland city radars show storms as they develop.</p>
+<p>Start with the statewide radar loop above for the big picture, then open a city radar below for street-level detail. The live warnings feed shows current National Weather Service alerts for Texas, so you can see at a glance whether any part of the state is under a warning right now.</p><p>For a wider view, the <a href="/regions/texas-gulf-coast-radar.html">regional Texas &amp; Gulf Coast radar page</a> covers neighboring states and the same storm systems from a different angle. During hurricane season, coastal city radars are the ones to watch first; during severe weather season, inland city radars show storms as they develop.</p>
         </section>
 
         <!-- FAQ -->
