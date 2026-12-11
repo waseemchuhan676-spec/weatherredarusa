@@ -11,7 +11,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>US Rain Map – Live National Precipitation Radar</title>
-    <meta name="description" content="Live US rain map with national precipitation radar: check if it is raining near you, follow rain bands across the country, and read radar colors.">
+    <meta name="description" content="Live US rain map with national precipitation radar, updated every 5–10 minutes: check if it is raining near you, follow rain bands across the country, and read radar colors with the dBZ scale.">
     <meta name="keywords" content="US rain map, is it raining near me, live precipitation map, national rain radar, rain map USA">
     <meta name="author" content="Weather Radar USA">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -55,6 +55,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "description": "Live US rain map with national precipitation radar. Check if it is raining near you, follow rain bands across the country, and read radar colors with the dBZ scale.",
       "applicationCategory": "WeatherApplication",
       "operatingSystem": "All",
+      "dateModified": "2026-12-11",
       "provider": {
         "@type": "Organization",
         "name": "Weather Radar USA",
@@ -101,7 +102,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "name": "What do the colors on a rain map mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Radar colors show precipitation intensity: light green is light rain, yellow to orange is moderate to heavy rain, and red and magenta cores are very heavy rain that may come with hail or severe weather. Our guide to reading Doppler radar explains the full dBZ reflectivity scale behind these colors."
+        "text": "Radar colors show precipitation intensity: light green is light rain, yellow to orange is moderate to heavy rain, and red and magenta cores are very heavy rain that may come with hail or severe weather. The dBZ table on this page lists the exact reflectivity value behind each color, and our guide to reading Doppler radar explains the scale in more depth."
       }
     },
     {
@@ -110,6 +111,22 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Radar beams tilt upward with distance, so radar can see rain high in the atmosphere that evaporates before reaching the ground. Storms can also weaken, shift direction, or split before arriving, which is why watching the loop movement, not just a single frame, gives the best forecast."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often does the US rain map update?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The radar data refreshes about every 5–10 minutes, as each NEXRAD station completes its scan and the national mosaic is rebuilt. The time badge above the map shows the newest frame, so you can tell at a glance how fresh the picture is."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a rain map the same as a rain forecast?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A rain map shows precipitation that is falling right now, while a forecast shows where weather models expect rain to fall next. Use the loop on this page to see which way the rain is moving, then check the National Weather Service forecast for your city for the hours ahead."
       }
     },
     {
@@ -218,7 +235,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         .time-badge { font-size: 0.82rem; font-weight: 600; color: #38bdf8; }
         #rainRadarMap { width: 100%; height: 560px; background: #e2e8f0; }
 
-        /* Saffir-Simpson Table */
+        /* dBZ Scale Table */
         .scale-section {
             margin: 36px 0;
             background: var(--bg-card);
@@ -400,6 +417,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 </div>
                 <div id="rainRadarMap"></div>
             </div>
+            <p style="color:var(--text-muted);font-size:0.85rem;margin-top:10px;">Radar frames refresh about every 5–10 minutes as each NEXRAD station completes its scan; the time badge above the map shows the newest frame. If the live loop stalls, the map falls back to the NOAA feed automatically.</p>
         </section>
 
         <!-- Live NWS Alerts -->
@@ -414,6 +432,31 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         <section class="guide-section">
             <h2>How to Check If It Is Raining Near You</h2>
 <p>Start with the national loop above and find your region. Green shades mean light rain, yellows and oranges mean moderate to heavy rain, and the brightest cores mark the heaviest downpours. Press play to see which direction the rain is moving: if a band is moving toward your town and holding together, rain is on the way. If it is breaking apart or moving away, your window of dry weather is opening.</p><p>For street-level detail, open your nearest city radar from the links below. City radars zoom into your metro area so you can see individual showers and rain bands instead of the whole-country picture. During a warning, the live alerts feed above shows which areas the National Weather Service has flagged, so you can tell at a glance whether the rain near you is just rain or something more serious.</p><h3>Reading Rain on the Map</h3><ul style="padding-left:22px;color:var(--text-sub);margin-bottom:14px;"><li style="margin-bottom:6px;">Light green: light rain or drizzle. Plans outdoors are usually fine with a jacket.</li><li style="margin-bottom:6px;">Yellow to orange: moderate to heavy rain. Expect wet roads and slower travel.</li><li style="margin-bottom:6px;">Red and magenta cores: very heavy rain, possibly with hail or severe weather. Check warnings before heading out.</li><li style="margin-bottom:6px;">A band that stays in one place: training storms that can cause flash flooding, even if no severe warning is active.</li><li style="margin-bottom:6px;">Clear air behind a band: the rain has passed, though roads and low areas may still be wet or flooded.</li></ul>
+        </section>
+
+        <!-- dBZ Scale -->
+        <section class="scale-section">
+            <h2>US Rain Map Colors and the dBZ Scale</h2>
+            <p style="color:var(--text-sub);font-size:0.95rem;">Every color on the map is a dBZ value — decibels of radar reflectivity. The scale is logarithmic, so each 10 dBZ step means roughly ten times more reflected energy. Use this table to read the map like a forecaster:</p>
+            <div class="table-wrap">
+            <table class="scale-table">
+                <thead><tr><th>Color</th><th>dBZ</th><th>Approx. rain rate</th><th>What it usually means</th></tr></thead>
+                <tbody>
+                <tr><td><span class="cat-badge cat-1">Light green</span></td><td>~20 dBZ</td><td>~0.02 in/h</td><td>Light rain or drizzle</td></tr>
+                <tr><td><span class="cat-badge cat-2">Yellow</span></td><td>30–35 dBZ</td><td>~0.10–0.22 in/h</td><td>Light to moderate rain</td></tr>
+                <tr><td><span class="cat-badge cat-3">Orange</span></td><td>40–45 dBZ</td><td>~0.45–0.92 in/h</td><td>Moderate to heavy rain</td></tr>
+                <tr><td><span class="cat-badge cat-4">Red</span></td><td>50–55 dBZ</td><td>~1.90–4 in/h</td><td>Heavy rain; small hail possible</td></tr>
+                <tr><td><span class="cat-badge cat-5">Magenta / purple</span></td><td>60+ dBZ</td><td>~8 in/h</td><td>Very heavy rain; hail likely</td></tr>
+                </tbody>
+            </table>
+            </div>
+            <p style="color:var(--text-sub);font-size:0.9rem;margin-top:14px;">Values follow the NOAA dBZ scale. Reflectivity above about 60 dBZ is almost always hail, because it is very hard to pack raindrops close enough together to return that much energy. Exact colors vary slightly by display, and a bright core can still be mostly hail delivering relatively little water — a steady 35 dBZ band can drop more rain over an hour than a brief 60 dBZ core.</p>
+        </section>
+
+        <!-- Guide -->
+        <section class="guide-section">
+            <h2>How This Live Rain Map Works — and Its Limits</h2>
+<p>The map is built from the NEXRAD network of about 158 WSR-88D Doppler radar stations across the United States. Each station scans the sky every 4–10 minutes, with a reflectivity range of about 460 km and a velocity range of about 230 km, and the national mosaic stitches those scans together. Tiles refresh about every 5–10 minutes; if the live feed fails, the map falls back to the NOAA feed automatically.</p><p>Radar is a very good picture of where precipitation is falling, but it is not perfect. The beam travels in a straight line while the Earth curves away beneath it, so the farther from a station you look, the higher above the ground the beam samples. That is why radar can show rain high in the atmosphere that evaporates before reaching the ground, and why it can miss low rain far from any station. Mountains can block the beam, and radar cannot directly tell rain from snow — heavy snow tends to look fuzzier on radar than rain, because snowflakes blow around the edges of a band. Radar-derived rain totals are estimates that are calibrated against actual rain-gauge observations, which is why totals can shift slightly as gauges report in.</p><h3>Rain map vs. rain forecast</h3><p>A rain map shows rain that is falling right now; a forecast shows where models expect rain to fall next. This page is the first kind. To judge the next hour, watch which way the bands move on the loop and how fast, then check the National Weather Service forecast for your city — steady, widespread rain is far easier to project forward than scattered thunderstorms, where new cells can pop up at any time.</p>
         </section>
 
         <!-- Guide -->
@@ -436,7 +479,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 <details class="faq-item">
                     <summary>What do the colors on a rain map mean?</summary>
                     <div class="faq-answer">
-                        Radar colors show precipitation intensity: light green is light rain, yellow to orange is moderate to heavy rain, and red and magenta cores are very heavy rain that may come with hail or severe weather. Our guide to reading Doppler radar explains the full dBZ reflectivity scale behind these colors.
+                        Radar colors show precipitation intensity: light green is light rain, yellow to orange is moderate to heavy rain, and red and magenta cores are very heavy rain that may come with hail or severe weather. The dBZ table on this page lists the exact reflectivity value behind each color, and our guide to reading Doppler radar explains the scale in more depth.
                     </div>
                 </details>
 
@@ -444,6 +487,20 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <summary>Why does the rain map show rain that never reaches me?</summary>
                     <div class="faq-answer">
                         Radar beams tilt upward with distance, so radar can see rain high in the atmosphere that evaporates before reaching the ground. Storms can also weaken, shift direction, or split before arriving, which is why watching the loop movement, not just a single frame, gives the best forecast.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How often does the US rain map update?</summary>
+                    <div class="faq-answer">
+                        The radar data refreshes about every 5–10 minutes, as each NEXRAD station completes its scan and the national mosaic is rebuilt. The time badge above the map shows the newest frame, so you can tell at a glance how fresh the picture is.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Is a rain map the same as a rain forecast?</summary>
+                    <div class="faq-answer">
+                        No. A rain map shows precipitation that is falling right now, while a forecast shows where weather models expect rain to fall next. Use the loop on this page to see which way the rain is moving, then check the National Weather Service forecast for your city for the hours ahead.
                     </div>
                 </details>
 
@@ -466,6 +523,19 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 <a href="/cities/miami-fl.html" class="city-link">Miami, FL</a>
                 <a href="/cities/dallas-tx.html" class="city-link">Dallas, TX</a>
                 <a href="/cities/seattle-wa.html" class="city-link">Seattle, WA</a>
+                <a href="/cities/new-york-ny.html" class="city-link">New York, NY</a>
+                <a href="/cities/chicago-il.html" class="city-link">Chicago, IL</a>
+                <a href="/cities/los-angeles-ca.html" class="city-link">Los Angeles, CA</a>
+                <a href="/cities/atlanta-ga.html" class="city-link">Atlanta, GA</a>
+                <a href="/cities/houston-tx.html" class="city-link">Houston, TX</a>
+                <a href="/cities/phoenix-az.html" class="city-link">Phoenix, AZ</a>
+                <a href="/cities/philadelphia-pa.html" class="city-link">Philadelphia, PA</a>
+                <a href="/cities/san-antonio-tx.html" class="city-link">San Antonio, TX</a>
+                <a href="/radar-rain-totals.html" class="city-link">Rain Totals</a>
+                <a href="/radar-rain-rate.html" class="city-link">Rain Rate</a>
+                <a href="/radar-reflectivity.html" class="city-link">Reflectivity (dBZ)</a>
+                <a href="/radar-rain-or-snow.html" class="city-link">Rain or Snow?</a>
+                <a href="/regions.html" class="city-link">US Regions Radar</a>
             </div>
         </section>
     </main>
@@ -630,7 +700,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         async function fetchTopicAlerts() {
             const grid = document.getElementById('alertsGrid');
             const status = document.getElementById('alertsStatus');
-            const KEYWORDS = [];
+            const KEYWORDS = ['flood', 'thunderstorm', 'tornado', 'winter storm', 'blizzard', 'hurricane', 'tropical storm', 'rain', 'snow', 'ice storm', 'high wind'];
             try {
                 const res = await fetch('https://api.weather.gov/alerts/active?status=actual&message_type=alert');
                 const data = await res.json();
