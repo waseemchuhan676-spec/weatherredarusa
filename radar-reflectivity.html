@@ -136,7 +136,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
               "name": "Can reflectivity tell rain from snow?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Not by itself. The same reflectivity value can mean different things: 20 dBZ is roughly light rain or moderate to heavy snow, and snow generally returns less energy than rain falling at the same rate. To tell rain from snow, use the reflectivity map together with the surface temperature and the forecast — the colors alone cannot separate rain, snow and sleet."
+                "text": "Not by itself. The same reflectivity value can mean different things: 20 dBZ is roughly light rain or moderate to heavy snow. Ice returns about five times less energy than a water drop of the same size — roughly 7 dBZ lower — so heavy snow can look like light rain on the map. To tell rain from snow, use the reflectivity map together with the surface temperature and the forecast — the colors alone cannot separate rain, snow and sleet."
               }
             },
             {
@@ -160,7 +160,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
               "name": "How much rain does 40 dBZ mean?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "About 10 mm of rain per hour (roughly 0.4 inches per hour) under the Marshall-Palmer Z-R relation \u2014 moderate rain. For comparison, 20 dBZ is about 0.6 mm/h and 50 dBZ is about 49 mm/h. Hail can push the value higher than the real rain rate, so treat it as an estimate, not a gauge reading."
+                "text": "About 11.5 mm of rain per hour (roughly 0.45 inches per hour) under the Marshall-Palmer Z-R relation \u2014 moderate rain. For comparison, 20 dBZ is about 0.6 mm/h and 50 dBZ is about 49 mm/h. Hail can push the value higher than the real rain rate, so treat it as an estimate, not a gauge reading."
               }
             },
             {
@@ -169,6 +169,14 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "The WSR-88D reflectivity scale runs from about -35 dBZ to +85 dBZ. In practice, values above about 75 dBZ are almost always hail or debris, not rain \u2014 the brightest white and magenta cores on the map."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is a hook echo on radar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A hook echo is a hook-shaped appendage on the side of a supercell thunderstorm in base reflectivity, and it is a sign the storm has rotation. Tornadoes in supercells are often located at the tip of the hook. If you see one, check the National Weather Service warnings for your area immediately \u2014 a hook echo alone does not confirm a tornado on the ground, but it is one of the strongest radar clues forecasters watch for."
               }
             }
           ]
@@ -599,7 +607,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "url": "https://weatherradarusa.online/radar-reflectivity.html",
       "description": "Live radar reflectivity map for the United States: watch rain, snow and hail in dBZ, learn the reflectivity scale, and how NEXRAD Doppler radar is made.",
       "datePublished": "2026-11-10",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-12",
       "provider": {
         "@type": "Organization",
         "@name": "Weather Radar USA",
@@ -760,7 +768,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <p>Reflectivity is one of the three base products of a pulsed Doppler radar, and it is the one the public knows best — the other two, velocity and spectrum width, describe wind motion and turbulence. This page shows the composite reflectivity mosaic for the whole United States, built from the National Weather Service NEXRAD network.</p>
 
                     <h3>How to Read It: The dBZ Scale</h3>
-                    <p>Reflectivity is measured in <strong>dBZ</strong> — decibels of reflectivity (Z). The raw values span an enormous range, from tiny drizzle droplets to giant hailstones, so the logarithmic dBZ scale compresses them into a range of about -35 to +85 dBZ. The higher the number, the heavier the precipitation or the larger the particles. The scale below follows the National Oceanic and Atmospheric Administration's JetStream guide:</p>
+                    <p>Reflectivity is measured in <strong>dBZ</strong> — decibels of reflectivity (Z). The raw values span an enormous range, from tiny drizzle droplets to giant hailstones, so the logarithmic dBZ scale compresses them into a range of about -35 to +85 dBZ. Because the scale is logarithmic, every 10 dBZ step means ten times more returned energy — 50 dBZ is ten times the echo of 40 dBZ and a hundred times that of 30 dBZ. The higher the number, the heavier the precipitation or the larger the particles. The scale below follows the National Oceanic and Atmospheric Administration's JetStream guide:</p>
                     <div style="background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;padding:14px;margin-bottom:18px;font-size:0.88rem;line-height:1.9;">
                         <div><strong style="color:#38bdf8;">-35 – 0 dBZ:</strong> Extremely light — drizzle or very light snow</div>
                         <div><strong style="color:#00e400;">0 – 20 dBZ:</strong> Very light precipitation — or ground clutter, not rain</div>
@@ -774,10 +782,12 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <div style="background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;padding:14px;margin-bottom:18px;font-size:0.88rem;line-height:1.9;">
                         <div><strong>20 dBZ:</strong> about 0.6 mm/h &mdash; light rain or drizzle</div>
                         <div><strong>30 dBZ:</strong> about 2.7 mm/h &mdash; light rain</div>
-                        <div><strong>40 dBZ:</strong> about 10 mm/h &mdash; moderate rain</div>
+                        <div><strong>40 dBZ:</strong> about 11.5 mm/h &mdash; moderate rain</div>
                         <div><strong>50 dBZ:</strong> about 49 mm/h &mdash; very heavy rain</div>
                     </div>
                     <p>These are estimates, not gauge readings: hail inflates the value, snow returns less energy than rain at the same rate, and only a rain gauge measures the real total.</p>
+                    <p>One more caveat: the Marshall&ndash;Palmer relation is the classic formula for steady, stratiform rain. The WSR-88D network&rsquo;s operational default for convective rain is Z = 300&middot;R<sup>1.4</sup>, which gives slightly higher rates &mdash; about 12 mm/h at 40 dBZ and about 63 mm/h at 50 dBZ. Two honest formulas, two different answers: another reason to treat any dBZ-to-rain conversion as an estimate.</p>
+                    <p>Drop size matters as much as drop count. NOAA&rsquo;s own example: 729 raindrops of 1 mm in a cubic metre return exactly the same 29 dBZ as a single 3 mm drop &mdash; yet the first box is raining 22 times harder. Tropical rain reads low for the same reason: Hurricane Ida&rsquo;s bands showed only 35&ndash;45 dBZ while dropping 10 to 15 inches of rain across southeast Louisiana, because warm tropical raindrops are small and contain almost no hail.</p>
                     <p>Two things to keep in mind. First, the radar does <strong>not</strong> measure rainfall directly — it measures returned power, and a rainfall rate is only estimated from it with a Z–R relationship. Hail inflates that estimate, because a water-coated hailstone reflects far more energy than the same amount of rain. Second, colors are a guide, not a verdict: a 55 dBZ core means a strong storm, but only a National Weather Service warning tells you it is officially dangerous. Always pair the map with the live warnings feed on this page.</p>
 
                     <h3>What Reflectivity Is For</h3>
@@ -790,6 +800,9 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                         <li><strong>Planning around weather:</strong> Commutes, outdoor work, and events — check the loop, not just a single frame, to see whether rain is arriving or clearing.</li>
                     </ul>
 
+                    <h3>Storm Patterns to Spot on the Map</h3>
+                    <p>Reflectivity also shows the shapes forecasters watch for. A <strong>hook echo</strong> &mdash; a hook-shaped appendage on a supercell &mdash; is a sign the storm is rotating, and tornadoes in supercells are often found at the tip of the hook. A <strong>bow echo</strong>, a radar line bowing outward, can mean damaging straight-line winds. And <strong>training echoes</strong>, storms tracking repeatedly over the same area, are a classic flash-flooding setup. These patterns are clearest on base reflectivity, where low-level storm structure is not masked by higher scans.</p>
+
                     <h3>How Reflectivity Is Made</h3>
                     <p>The picture starts at more than 160 <strong>WSR-88D NEXRAD</strong> Doppler radar stations across the United States, jointly operated by the National Weather Service, the Department of Defense, and the Federal Aviation Administration. Each radar sends out pulses of microwave energy and listens for the echo. The strength of the returning energy at each point is the reflectivity, and modern dual-polarization radars send both horizontal and vertical pulses, which helps tell rain from hail, snow, and non-weather targets.</p>
                     <p>Two views come from the same scans. <strong>Base reflectivity</strong> is the lowest sweep, at a 0.5-degree elevation angle, and shows precipitation near the ground around one radar. <strong>Composite reflectivity</strong> takes the strongest echo at any height in a vertical column, so it shows the most intense part of a thunderstorm wherever it sits in the cloud. The National Weather Service stitches every station's scans into one national mosaic, refreshed every few minutes.</p>
@@ -799,7 +812,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <ul>
                         <li><strong>Exact rainfall amounts:</strong> Radar estimates rain from reflectivity; only a rain gauge measures it. Hail makes the estimate run high.</li>
                         <li><strong>Rain versus snow, from color alone:</strong> Light rain and steady snow can share the same dBZ. Temperature and the forecast decide which it is.</li>
-                        <li><strong>Weather behind the beam:</strong> The beam rises with distance and the Earth curves away, so far from a radar the beam can overshoot low rain — and hills can block it entirely.</li>
+                        <li><strong>Weather behind the beam:</strong> The beam rises with distance and the Earth curves away &mdash; the lowest (0.5&deg;) beam is already about 2 km above the ground 124 km from the radar &mdash; so far from a radar it can overshoot low rain entirely, and hills can block it. Directly above each radar there is also a cone of silence the tilts never sample.</li>
                         <li><strong>Rain that never lands:</strong> Virga — rain evaporating on the way down — lights up the radar while the ground stays dry.</li>
                         <li><strong>False echoes:</strong> The bright band of melting snow, ground clutter, and anomalous propagation can all paint colors where there is no weather. A lone bright patch on a clear day is usually one of these, not rain.</li>
                     </ul>
@@ -842,7 +855,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                             <span class="faq-icon">+</span>
                         </button>
                         <div class="faq-answer">
-                            Not by itself. The same reflectivity value can mean different things: 20 dBZ is roughly light rain or moderate to heavy snow, and snow generally returns less energy than rain falling at the same rate. To tell rain from snow, use the reflectivity map together with the surface temperature and the forecast — the colors alone cannot separate rain, snow and sleet.
+                            Not by itself. The same reflectivity value can mean different things: 20 dBZ is roughly light rain or moderate to heavy snow. Ice returns about five times less energy than a water drop of the same size — roughly 7 dBZ lower — so heavy snow can look like light rain on the map. To tell rain from snow, use the reflectivity map together with the surface temperature and the forecast — the colors alone cannot separate rain, snow and sleet.
                         </div>
                     </div>
 
@@ -872,7 +885,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                             <span class="faq-icon">+</span>
                         </button>
                         <div class="faq-answer">
-                            About 10 mm of rain per hour (roughly 0.4 inches per hour) under the Marshall&ndash;Palmer Z&ndash;R relation &mdash; moderate rain. For comparison, 20 dBZ is about 0.6 mm/h and 50 dBZ is about 49 mm/h. Hail can push the value higher than the real rain rate, so treat it as an estimate, not a gauge reading.
+                            About 11.5 mm of rain per hour (roughly 0.45 inches per hour) under the Marshall&ndash;Palmer Z&ndash;R relation &mdash; moderate rain. For comparison, 20 dBZ is about 0.6 mm/h and 50 dBZ is about 49 mm/h. Hail can push the value higher than the real rain rate, so treat it as an estimate, not a gauge reading.
                         </div>
                     </div>
 
@@ -886,8 +899,18 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                         </div>
                     </div>
 
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>What is a hook echo on radar?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            A hook echo is a hook-shaped appendage on the side of a supercell thunderstorm in base reflectivity, and it is a sign the storm has rotation. Tornadoes in supercells are often located at the tip of the hook. If you see one, check the National Weather Service warnings for your area immediately &mdash; a hook echo alone does not confirm a tornado on the ground, but it is one of the strongest radar clues forecasters watch for.
+                        </div>
+                    </div>
+
                     <h3>About This Page</h3>
-                    <p style="font-size:0.88rem;">Published: 10 November 2026 &bull; Updated: 8 December 2026. Sources: NOAA JetStream &mdash; Radar Images: Reflectivity (noaa.gov/jetstream/reflectivity); National Weather Service &mdash; NEXRAD radar (radar.weather.gov); RainViewer radar API; Iowa State University IEM NEXRAD tile service. dBZ-to-rain-rate values use the Marshall&ndash;Palmer Z&ndash;R relation. Radar data updates every 5 to 10 minutes; the "Next 2 hours" view is a NOAA HRRR forecast, not observed radar.</p>
+                    <p style="font-size:0.88rem;">Published: 10 November 2026 &bull; Updated: 12 December 2026. Sources: NOAA JetStream &mdash; Radar Images: Reflectivity (noaa.gov/jetstream/reflectivity); National Weather Service &mdash; NEXRAD radar (radar.weather.gov); RainViewer radar API; Iowa State University IEM NEXRAD tile service. dBZ-to-rain-rate values use the Marshall&ndash;Palmer Z&ndash;R relation. Radar data updates every 5 to 10 minutes; the "Next 2 hours" view is a NOAA HRRR forecast, not observed radar.</p>
                 </div>
 
                 <!-- Sidebar -->
@@ -912,7 +935,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         <!-- Sources -->
         <section id="sources">
             <h2>&#128218; Sources &amp; Data for This Page</h2>
-            <p>Reflectivity values and the dBZ scale on this page come from NOAA / NWS and RainViewer, and were checked on December 7, 2026.</p>
+            <p>Reflectivity values and the dBZ scale on this page come from NOAA / NWS and RainViewer, and were checked on December 12, 2026.</p>
             <ul style="font-size:0.92rem;line-height:1.8;opacity:.92;padding-left:20px;">
                 <li><a href="https://www.weather.gov/jetstream/reflectivity" target="_blank" rel="noopener">NOAA JetStream &mdash; Radar Images: Reflectivity</a></li>
                 <li><a href="https://radar.weather.gov/" target="_blank" rel="noopener">National Weather Service &mdash; NEXRAD radar (radar.weather.gov)</a></li>
