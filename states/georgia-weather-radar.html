@@ -55,7 +55,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "description": "Live Georgia weather radar — NEXRAD Doppler loop and NWS warnings for Atlanta, Savannah and Augusta, plus severe storms and tropical systems.",
       "applicationCategory": "WeatherApplication",
       "operatingSystem": "All",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-15",
       "provider": {
         "@type": "Organization",
         "name": "Weather Radar USA",
@@ -110,7 +110,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "name": "Does Georgia get hurricanes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, on the coast. Savannah and the Golden Isles take tropical-storm and hurricane impacts, and tropical remnants bring heavy rain and tornadoes inland as far as Atlanta."
+        "text": "Yes, on the coast. Atlantic hurricane season runs from 1 June to 30 November, with most activity from mid-August to mid-October. Savannah and the Golden Isles take tropical-storm and hurricane impacts, and tropical remnants bring heavy rain and tornadoes inland as far as Atlanta."
       }
     },
     {
@@ -127,6 +127,30 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Each NEXRAD radar completes a full volume scan every 4.5 to 6 minutes in precipitation mode, and about every 10 minutes in clear-air mode when there is little or no rain. During active weather the loop on this page refreshes within a few minutes of each new scan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is tornado season in Georgia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Georgia tornadoes can occur in any month, but the National Weather Service says they are most likely from March to May, with the peak in April, most often from mid-afternoon to early evening. Georgia averages about 6 tornado days a year."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which radar covers Savannah and Augusta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Neither city has a NEXRAD station of its own. Savannah's closest radar is KCLX at Charleston, South Carolina, about 45 miles north-northeast. Augusta's nearest radar is KCAE at Columbia, South Carolina, about 61 miles away. Atlanta uses KFFC, Macon and central Georgia use KJGX at Robins AFB, and Valdosta and south Georgia use KVAX at Moody AFB."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far can a Georgia NEXRAD radar see?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each WSR-88D radar sees reflectivity out to 460 km (248 nautical miles) and Doppler velocity to 230 km (124 nautical miles), with Super Resolution velocity data extending to 300 km (162 nautical miles). Detail is sharpest near the station, because the beam climbs higher above the ground with distance."
       }
     }
   ]
@@ -393,7 +417,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             </div>
             <h1 class="hero-title">Georgia Weather Radar (2026) – Live Doppler Map</h1>
             <p class="hero-desc">Live Georgia weather radar with a statewide Doppler loop and current National Weather Service warnings. Follow storms from Atlanta to Savannah and Augusta, and watch severe thunderstorms, tornadoes and tropical systems.</p>
-            <p style="font-size:0.88rem;color:var(--text-muted);margin-top:6px;">Updated 10 December 2026 &middot; Radar data: NOAA / NWS NEXRAD &amp; RainViewer</p>
+            <p style="font-size:0.88rem;color:var(--text-muted);margin-top:6px;">Updated 15 December 2026 &middot; Radar data: NOAA / NWS NEXRAD &amp; RainViewer</p>
         </div>
     </section>
 
@@ -425,20 +449,30 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         <!-- Guide -->
         <section class="guide-section">
             <h2>Georgia Weather Radar by City</h2>
-<h3>Atlanta</h3><p>Atlanta radar covers the metro area and north Georgia, where severe thunderstorms, large hail and tornadoes are a regular spring threat. The Atlanta radar is the one to watch when storms roll in from the west and northwest.</p><h3>Savannah</h3><p>Savannah radar covers the Georgia coast, where tropical storms and hurricanes bring heavy rain, strong winds and storm surge. The Savannah radar is the one to watch all hurricane season.</p><h3>Augusta</h3><p>Augusta radar covers east Georgia and the Savannah River valley, where severe thunderstorms develop in spring and summer. Tropical remnants moving inland also bring heavy rain to the area.</p><h3>Macon</h3><p>Macon radar covers central Georgia, where tornadoes and severe thunderstorms are the main threats. Storms moving across the state from west to east show up on the Macon radar as they develop.</p>
+<h3>Atlanta (KFFC)</h3><p>Atlanta radar covers the metro area and north Georgia, where severe thunderstorms, large hail and tornadoes are a regular spring threat. The KFFC radar at Peachtree City is the one to watch when storms roll in from the west and northwest &mdash; see our <a href="/cities/atlanta-ga.html">Atlanta radar page</a> for the city view.</p><h3>Savannah (via KCLX Charleston, SC)</h3><p>Savannah has no NEXRAD station of its own in Georgia: the closest Doppler radar is KCLX at Charleston, South Carolina, about 45 miles north-northeast, and it watches the Georgia coast where tropical storms and hurricanes bring heavy rain, strong winds and storm surge. It is the radar to watch all hurricane season.</p><h3>Augusta (via KCAE Columbia, SC)</h3><p>Augusta also has no NEXRAD station of its own; its nearest radar is KCAE at Columbia, South Carolina, about 61 miles away, covering east Georgia and the Savannah River valley, where severe thunderstorms develop in spring and summer. Tropical remnants moving inland also bring heavy rain to the area.</p><h3>Macon &amp; Central Georgia (KJGX)</h3><p>The KJGX radar at Robins Air Force Base covers Macon and central Georgia, where tornadoes and severe thunderstorms are the main threats. Storms moving across the state from west to east show up on this radar as they develop.</p><h3>Valdosta &amp; South Georgia (KVAX)</h3><p>The KVAX radar at Moody Air Force Base, near Valdosta, watches south Georgia and the Florida border, where summer thunderstorms, tropical systems moving up from the Gulf or Atlantic, and spring tornadoes are the main threats.</p>
         </section>
 
         <!-- Guide -->
         <section class="guide-section">
             <h2>Georgia NEXRAD Radar Stations</h2>
-<p>Georgia is covered by 3 NEXRAD (WSR-88D) Doppler radar stations run by the National Weather Service. Each station scans its own area, and the statewide loop on this page stitches their data together. If you live near one of these cities, that station gives you the sharpest view of storms overhead.</p>
-<div class="table-wrap"><table class="scale-table"><tr><th>Station</th><th>Location</th></tr>
-<tr><td><strong><a href="https://radar.weather.gov/station/KFFC/standard">FFC</a></strong></td><td>Atlanta (Peachtree City)</td></tr>
-<tr><td><strong><a href="https://radar.weather.gov/station/KJGX/standard">JGX</a></strong></td><td>Robins AFB</td></tr>
-<tr><td><strong><a href="https://radar.weather.gov/station/KVAX/standard">VAX</a></strong></td><td>Moody AFB</td></tr>
+<p>Georgia has 3 NEXRAD (WSR-88D) Doppler radar stations in the national NEXRAD network &mdash; KFFC run by the National Weather Service and the Robins AFB (KJGX) and Moody AFB (KVAX) stations run by the Department of Defense. Each station scans its own area, and the statewide loop on this page stitches their data together. If you live near one of these cities, that station gives you the sharpest view of storms overhead. Savannah and Augusta are covered from just across the state line, by KCLX (Charleston, SC) and KCAE (Columbia, SC) respectively.</p>
+<div class="table-wrap"><table class="scale-table"><tr><th>Station</th><th>Radar location</th><th>Best for</th></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KFFC/standard">KFFC</a></strong></td><td>Atlanta (Peachtree City)</td><td>Atlanta metro, north Georgia, spring severe storms</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KJGX/standard">KJGX</a></strong></td><td>Robins AFB</td><td>Macon, central Georgia</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KVAX/standard">KVAX</a></strong></td><td>Moody AFB (near Valdosta)</td><td>Valdosta, south Georgia, tropical systems from Florida</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KCLX/standard">KCLX</a></strong></td><td>Charleston, SC (neighbouring)</td><td>Savannah and the Georgia coast</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KCAE/standard">KCAE</a></strong></td><td>Columbia, SC (neighbouring)</td><td>Augusta and east Georgia</td></tr>
 </table></div>
-<p>Each WSR-88D radar sees reflectivity out to 460 km (about 290 miles) and Doppler velocity to 230 km (about 140 miles); the Super Resolution upgrade extends velocity data to 300 km (about 190 miles). Click a station code above to open that radar&rsquo;s official National Weather Service page.</p>
+<p>Each WSR-88D radar sees reflectivity out to 460 km (248 nautical miles) and Doppler velocity to 230 km (124 nautical miles); the Super Resolution upgrade extends velocity data to 300 km (162 nautical miles). Detail is sharpest near each station: the beam climbs higher above the ground the farther it travels, so low-level rotation far from a radar can be under-sampled &mdash; one more reason Savannah and Augusta viewers should check KCLX and KCAE, their nearest stations, during severe weather. Click a station code above to open that radar&rsquo;s official National Weather Service page.</p>
 <p>Station codes follow the National Weather Service radar network (sources: NOAA NCEI, NWS Radar Operations Center). The closest station to you is usually the best one to watch during severe weather.</p>
+        </section>
+
+        <!-- Guide -->
+        <section class="guide-section">
+            <h2>When the Georgia Radar Matters Most</h2>
+<p><strong>Tornado season (March to May, peak in April).</strong> The National Weather Service says Georgia tornadoes have been reported in every month, but are most likely from March to May with the peak in April, most often from mid-afternoon to early evening. Georgia averages about 6 days a year with reported tornadoes, and 37 percent of its tornadoes are strong or violent (EF2 or greater). The state has never recorded an EF5; its most recent EF4 was at Newnan in late March 2021. Georgia tornadoes are often wrapped in rain and hard to see, so the radar loop and NWS warnings above matter more than looking out of the window.</p>
+<p><strong>Hurricane season (1 June to 30 November).</strong> Atlantic hurricane season runs from 1 June to 30 November, with most activity from mid-August to mid-October and a climatological peak around 10 September, according to the National Hurricane Center. Savannah and the Golden Isles take the direct coastal impacts, while tropical remnants bring heavy rain, flooding and tornadoes well inland, as far as Atlanta and Augusta.</p>
+<p><strong>Watch vs warning.</strong> A Tornado Watch means conditions are favourable for tornadoes to develop; a Tornado Warning means a tornado has been detected and there is an imminent threat to life and property &mdash; take shelter on the lowest floor, away from windows, and do not stay in a mobile home or car.</p>
         </section>
 
         <!-- Guide -->
@@ -474,7 +508,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 <details class="faq-item">
                     <summary>Does Georgia get hurricanes?</summary>
                     <div class="faq-answer">
-                        Yes, on the coast. Savannah and the Golden Isles take tropical-storm and hurricane impacts, and tropical remnants bring heavy rain and tornadoes inland as far as Atlanta.
+                        Yes, on the coast. Atlantic hurricane season runs from 1 June to 30 November, with most activity from mid-August to mid-October. Savannah and the Golden Isles take tropical-storm and hurricane impacts, and tropical remnants bring heavy rain and tornadoes inland as far as Atlanta.
                     </div>
                 </details>
 
@@ -489,6 +523,27 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <summary>How often does the Georgia radar update?</summary>
                     <div class="faq-answer">
                         Each NEXRAD radar completes a full volume scan every 4.5 to 6 minutes in precipitation mode, and about every 10 minutes in clear-air mode when there is little or no rain. During active weather the loop on this page refreshes within a few minutes of each new scan.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>When is tornado season in Georgia?</summary>
+                    <div class="faq-answer">
+                        Georgia tornadoes can occur in any month, but the National Weather Service says they are most likely from March to May, with the peak in April, most often from mid-afternoon to early evening. Georgia averages about 6 tornado days a year.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Which radar covers Savannah and Augusta?</summary>
+                    <div class="faq-answer">
+                        Neither city has a NEXRAD station of its own. Savannah's closest radar is KCLX at Charleston, South Carolina, about 45 miles north-northeast. Augusta's nearest radar is KCAE at Columbia, South Carolina, about 61 miles away. Atlanta uses KFFC, Macon and central Georgia use KJGX at Robins AFB, and Valdosta and south Georgia use KVAX at Moody AFB.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How far can a Georgia NEXRAD radar see?</summary>
+                    <div class="faq-answer">
+                        Each WSR-88D radar sees reflectivity out to 460 km (248 nautical miles) and Doppler velocity to 230 km (124 nautical miles), with Super Resolution velocity data extending to 300 km (162 nautical miles). Detail is sharpest near the station, because the beam climbs higher above the ground with distance.
                     </div>
                 </details>
 
