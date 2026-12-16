@@ -55,7 +55,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "description": "Live Illinois weather radar — NEXRAD Doppler loop and NWS warnings for Chicago, Springfield and Peoria, plus severe storms and tornadoes.",
       "applicationCategory": "WeatherApplication",
       "operatingSystem": "All",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-16",
       "provider": {
         "@type": "Organization",
         "name": "Weather Radar USA",
@@ -110,7 +110,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "name": "Does Illinois get tornadoes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Illinois is one of the most tornado-prone states, with the peak season in spring and early summer. Follow the radar and National Weather Service warnings, and know where to shelter before a storm arrives."
+        "text": "Yes. Illinois averaged 54 tornadoes per year in the 1991-2020 record, with about 63% occurring between April and June and half between 3 p.m. and 7 p.m. (Illinois State Climatologist). Tornadoes can occur in any month. Follow the radar and National Weather Service warnings, and know where to shelter before a storm arrives."
       }
     },
     {
@@ -127,6 +127,30 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Each NEXRAD radar completes a full volume scan every 4.5 to 6 minutes in precipitation mode, and about every 10 minutes in clear-air mode when there is little or no rain. During active weather the loop on this page refreshes within a few minutes of each new scan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which radar station covers Chicago?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "KLOT, the NEXRAD station at Romeoville southwest of Chicago, run by the National Weather Service Chicago office. It covers the Chicago metro area and the Lake Michigan shore, including lake-effect snow bands in winter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which radar covers Springfield, Peoria and the rest of Illinois?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "KILX at Lincoln covers central Illinois, including Springfield, Peoria and Champaign-Urbana. The edges of the state are covered by neighbouring radars: KDVN (Davenport, Iowa) for the Quad Cities, KMKX (Milwaukee/Sullivan, Wisconsin) for Rockford and the far north, KLSX (St. Louis, Missouri) for East St. Louis and the Metro East, and KPAH (Paducah, Kentucky) and KVWX (Evansville, Indiana) for southern Illinois."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Chicago get lake-effect snow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, but less often than cities on the eastern shore of Lake Michigan. Chicago is on the southwest shore, so the usual west to northwest winter winds reach the city before crossing the lake. The big Chicago lake-effect events happen when cold northeast winds pull air down the long axis of Lake Michigan, which the KLOT radar shows as intense snow bands coming onshore."
       }
     }
   ]
@@ -393,7 +417,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             </div>
             <h1 class="hero-title">Illinois Weather Radar (2026) – Live Doppler Map</h1>
             <p class="hero-desc">Live Illinois weather radar with a statewide Doppler loop and current National Weather Service warnings. Follow storms from Chicago to Springfield and Peoria, and watch severe thunderstorms, tornadoes and winter storms.</p>
-            <p style="font-size:0.88rem;color:var(--text-muted);margin-top:6px;">Updated 10 December 2026 &middot; Radar data: NOAA / NWS NEXRAD &amp; RainViewer</p>
+            <p style="font-size:0.88rem;color:var(--text-muted);margin-top:6px;">Updated 16 December 2026 &middot; Radar data: NOAA / NWS NEXRAD &amp; RainViewer</p>
         </div>
     </section>
 
@@ -425,19 +449,33 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         <!-- Guide -->
         <section class="guide-section">
             <h2>Illinois Weather Radar by City</h2>
-<h3>Chicago</h3><p>Chicago radar covers the metro area and the Lake Michigan shore, where lake-effect snow, lake-breeze thunderstorms and severe storms are the main threats. The Chicago radar is the one to watch when storms move in from the west and northwest.</p><h3>Springfield</h3><p>Springfield radar covers central Illinois, where tornadoes and severe thunderstorms develop most often in spring. The Springfield radar watches storms moving across the flat farmland of the central part of the state.</p><h3>Peoria</h3><p>Peoria radar covers the Illinois River valley in central Illinois, where severe thunderstorms and tornadoes are the main threats. Storms moving in from Iowa and Missouri show up here first.</p><h3>Rockford</h3><p>Rockford radar covers northern Illinois, where winter storms and blizzards are the main winter threat and severe thunderstorms develop in spring and summer.</p>
+<h3>Chicago (KLOT)</h3><p>The Chicago radar is KLOT, the NEXRAD station at Romeoville southwest of the city, run by the National Weather Service Chicago office. It is the sharpest view for the metro area and the Lake Michigan shore. In spring and summer it tracks severe thunderstorms and lake-breeze storms; in winter it shows lake-effect snow bands coming off Lake Michigan. Chicago sits on the southwest shore of the lake, so with the usual west to northwest winter winds the city is often upwind of the lake and misses the heaviest lake-effect snow &mdash; the memorable Chicago lake-effect events come when northeast winds pull cold air down the long axis of the lake (Illinois State Water Survey).</p><h3>Springfield, Peoria &amp; Champaign (KILX)</h3><p>Central Illinois is covered by KILX at Lincoln, run by the National Weather Service Central Illinois office. Lincoln sits between Springfield, Peoria and Champaign-Urbana, so all three cities get a close, low-level view from the same station. This is prime spring tornado and severe-thunderstorm country across flat farmland, and KILX is the radar to watch when storms move in from Iowa and Missouri toward the Illinois River valley.</p><h3>Rockford &amp; Northern Illinois (KLOT + KMKX)</h3><p>Rockford has no NEXRAD station of its own. It lies between KLOT (Chicago/Romeoville) to the southeast and KMKX (Milwaukee/Sullivan, Wisconsin) to the northeast, and both radars cover it &mdash; KMKX is slightly closer. Compare the two views during winter storms and blizzards, when low snow bands can look different from each angle.</p><h3>Quad Cities (via KDVN Davenport, IA)</h3><p>The Illinois Quad Cities &mdash; Moline, Rock Island and East Moline &mdash; are covered by KDVN, the Quad Cities/Davenport radar just across the Mississippi River in Iowa. It is by far the closest station for northwest Illinois, far nearer than KLOT or KILX.</p><h3>East St. Louis &amp; the Metro East (via KLSX St. Louis, MO)</h3><p>Southwestern Illinois, including East St. Louis, Belleville and the Metro East, is covered by KLSX, the St. Louis radar at Weldon Spring, Missouri. Storms crossing the Mississippi River from Missouri show up on KLSX long before they reach central Illinois, so Metro East viewers should watch KLSX, not the Lincoln radar.</p><h3>Southern Illinois (via KPAH Paducah, KY + KVWX Evansville, IN)</h3><p>Southern Illinois has no in-state NEXRAD station. Carbondale and the Shawnee Hills are best covered by KPAH at Paducah, Kentucky, while southeastern Illinois toward Effingham and the Wabash valley is covered by KVWX at Evansville, Indiana. The far eastern edge of the state also falls within range of KIND at Indianapolis.</p>
         </section>
 
         <!-- Guide -->
         <section class="guide-section">
             <h2>Illinois NEXRAD Radar Stations</h2>
-<p>Illinois is covered by 2 NEXRAD (WSR-88D) Doppler radar stations run by the National Weather Service. Each station scans its own area, and the statewide loop on this page stitches their data together. If you live near one of these cities, that station gives you the sharpest view of storms overhead.</p>
-<div class="table-wrap"><table class="scale-table"><tr><th>Station</th><th>Location</th></tr>
-<tr><td><strong><a href="https://radar.weather.gov/station/KLOT/standard">LOT</a></strong></td><td>Chicago (Romeoville)</td></tr>
-<tr><td><strong><a href="https://radar.weather.gov/station/KILX/standard">ILX</a></strong></td><td>Lincoln</td></tr>
+<p>Only 2 NEXRAD (WSR-88D) Doppler radar stations sit inside Illinois &mdash; KLOT at Chicago (Romeoville) and KILX at Lincoln &mdash; but the state is long, so six neighbouring National Weather Service radars in Iowa, Wisconsin, Missouri, Indiana and Kentucky cover its edges. The statewide loop on this page stitches all of them together. The station closest to you gives the sharpest, lowest-level view of storms overhead, so find your area in the table:</p>
+<div class="table-wrap"><table class="scale-table"><tr><th>Station</th><th>Location</th><th>Illinois areas best covered</th></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KLOT/standard">KLOT</a></strong></td><td>Chicago (Romeoville), IL</td><td>Chicago metro, Lake Michigan shore, Rockford area</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KILX/standard">KILX</a></strong></td><td>Lincoln, IL</td><td>Springfield, Peoria, Champaign-Urbana, central Illinois</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KDVN/standard">KDVN</a></strong></td><td>Quad Cities / Davenport, IA</td><td>Moline, Rock Island, northwest Illinois</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KMKX/standard">KMKX</a></strong></td><td>Milwaukee / Sullivan, WI</td><td>Rockford and far northern Illinois, Waukegan shore</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KLSX/standard">KLSX</a></strong></td><td>St. Louis (Weldon Spring), MO</td><td>East St. Louis, Belleville, Metro East, southwest Illinois</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KPAH/standard">KPAH</a></strong></td><td>Paducah, KY</td><td>Carbondale, Shawnee Hills, far southern Illinois</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KVWX/standard">KVWX</a></strong></td><td>Evansville, IN</td><td>Southeastern Illinois, Wabash valley, Effingham area</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KIND/standard">KIND</a></strong></td><td>Indianapolis, IN</td><td>Far eastern Illinois edge</td></tr>
 </table></div>
 <p>Each WSR-88D radar sees reflectivity out to 460 km (about 290 miles) and Doppler velocity to 230 km (about 140 miles); the Super Resolution upgrade extends velocity data to 300 km (about 190 miles). Click a station code above to open that radar&rsquo;s official National Weather Service page.</p>
-<p>Station codes follow the National Weather Service radar network (sources: NOAA NCEI, NWS Radar Operations Center). The closest station to you is usually the best one to watch during severe weather.</p>
+<p>Station codes follow the National Weather Service WSR-88D radar list (sources: NOAA NCEI, NWS Radar Operations Center). One limit to know: the radar beam rises as it travels, so far from a station it passes over low clouds, drizzle and shallow snow near the ground. That is why southern and northwestern Illinois viewers get a better picture from the neighbouring-state radars above than from KLOT or KILX far away.</p>
+        </section>
+
+        <!-- Guide -->
+        <section class="guide-section">
+            <h2>When the Illinois Radar Matters Most</h2>
+<p><strong>Spring tornado and severe-storm season (April&ndash;June).</strong> Illinois averaged 54 tornadoes per year in the 1991&ndash;2020 record, and about 63% of them occur between April and June, most often in the afternoon and evening &mdash; half between 3 p.m. and 7 p.m. (Illinois State Climatologist, Illinois State Water Survey). Tornadoes can still happen in any month, so during spring keep the loop open whenever a watch is issued and know your shelter before storms arrive.</p>
+<p><strong>Summer thunderstorms and flash flooding.</strong> Slow-moving summer storms can drop heavy rain over the same counties for hours. Watch the loop for storms training over one area, and check the live NWS warnings feed above for flash flood warnings, especially along the Illinois, Mississippi and Wabash rivers.</p>
+<p><strong>Winter storms, blizzards and lake-effect snow.</strong> Statewide winter storms and blizzards are the main cold-season threat, while the Chicago shore adds lake-effect snow when cold northeast winds cross Lake Michigan. Snow shows as lighter radar returns than rain, so even modest colours on the loop can mean steady, accumulating snow.</p>
         </section>
 
         <!-- Guide -->
@@ -473,7 +511,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 <details class="faq-item">
                     <summary>Does Illinois get tornadoes?</summary>
                     <div class="faq-answer">
-                        Yes. Illinois is one of the most tornado-prone states, with the peak season in spring and early summer. Follow the radar and National Weather Service warnings, and know where to shelter before a storm arrives.
+                        Yes. Illinois averaged 54 tornadoes per year in the 1991-2020 record, with about 63% occurring between April and June and half between 3 p.m. and 7 p.m. (Illinois State Climatologist). Tornadoes can occur in any month. Follow the radar and National Weather Service warnings, and know where to shelter before a storm arrives.
                     </div>
                 </details>
 
@@ -488,6 +526,27 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <summary>How often does the Illinois radar update?</summary>
                     <div class="faq-answer">
                         Each NEXRAD radar completes a full volume scan every 4.5 to 6 minutes in precipitation mode, and about every 10 minutes in clear-air mode when there is little or no rain. During active weather the loop on this page refreshes within a few minutes of each new scan.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Which radar station covers Chicago?</summary>
+                    <div class="faq-answer">
+                        KLOT, the NEXRAD station at Romeoville southwest of Chicago, run by the National Weather Service Chicago office. It covers the Chicago metro area and the Lake Michigan shore, including lake-effect snow bands in winter.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Which radar covers Springfield, Peoria and the rest of Illinois?</summary>
+                    <div class="faq-answer">
+                        KILX at Lincoln covers central Illinois, including Springfield, Peoria and Champaign-Urbana. The edges of the state are covered by neighbouring radars: KDVN (Davenport, Iowa) for the Quad Cities, KMKX (Milwaukee/Sullivan, Wisconsin) for Rockford and the far north, KLSX (St. Louis, Missouri) for East St. Louis and the Metro East, and KPAH (Paducah, Kentucky) and KVWX (Evansville, Indiana) for southern Illinois.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Does Chicago get lake-effect snow?</summary>
+                    <div class="faq-answer">
+                        Yes, but less often than cities on the eastern shore of Lake Michigan. Chicago is on the southwest shore, so the usual west to northwest winter winds reach the city before crossing the lake. The big Chicago lake-effect events happen when cold northeast winds pull air down the long axis of Lake Michigan, which the KLOT radar shows as intense snow bands coming onshore.
                     </div>
                 </details>
 
