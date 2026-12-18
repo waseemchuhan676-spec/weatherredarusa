@@ -55,7 +55,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "description": "Live North Carolina weather radar — NEXRAD Doppler loop and NWS warnings for Charlotte, Raleigh and Wilmington, plus hurricanes and mountain snow.",
       "applicationCategory": "WeatherApplication",
       "operatingSystem": "All",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-18",
       "provider": {
         "@type": "Organization",
         "name": "Weather Radar USA",
@@ -102,7 +102,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "name": "What severe weather is most common in North Carolina?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "North Carolina sees hurricanes and tropical storms on the coast, severe thunderstorms and tornadoes statewide, and mountain snow and flooding in the west."
+        "text": "North Carolina sees hurricanes and tropical storms on the coast, severe thunderstorms and tornadoes statewide, and mountain snow and flooding in the west. The state averages about 29 tornadoes a year, most commonly between March and June with April and May the most active months (NC State Extension)."
       }
     },
     {
@@ -110,7 +110,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "name": "How do hurricanes affect North Carolina?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Outer Banks and Wilmington take direct hits from hurricanes. Tropical remnants bring heavy rain, flooding and tornadoes inland to Raleigh and Charlotte."
+        "text": "The Outer Banks and Wilmington take direct hits from hurricanes. Since 1851, 36 storms have made landfall in North Carolina at hurricane strength, and between 1851 and 2019 the state had a direct landfall every two years on average (North Carolina State Climate Office). Tropical remnants bring heavy rain, flooding and tornadoes inland to Raleigh and Charlotte."
       }
     },
     {
@@ -127,6 +127,30 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Each NEXRAD radar completes a full volume scan every 4.5 to 6 minutes in precipitation mode, and about every 10 minutes in clear-air mode when there is little or no rain. During active weather the loop on this page refreshes within a few minutes of each new scan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Charlotte have its own NEXRAD radar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Charlotte has no NEXRAD (WSR-88D) station of its own. Its WSR-88D view comes from KGSP at Greer, South Carolina, and the city is also covered at low level by TCLT, the FAA Terminal Doppler Weather Radar 9.25 miles northeast of Charlotte-Douglas International Airport. The National Weather Service Greenville-Spartanburg office notes the lowest KGSP scan over centre-city Charlotte is about 7,245 feet above ground, while the lowest TCLT scan is only about 315 feet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which radar is best for Asheville and Greensboro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Neither Asheville nor Greensboro has a NEXRAD station of its own. Asheville and the western mountains are best covered by KGSP at Greer, South Carolina, with KMRX at Morristown, Tennessee as a second view. Greensboro and Winston-Salem sit between KRAX at Clayton, east of Raleigh, and KFCX at Roanoke, Virginia, so compare those two radars for the Piedmont Triad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is North Carolina tornado and hurricane season?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tornadoes are most common between March and June in North Carolina, with April and May the most active months, although they can occur at any time of year and tropical systems can also spin up tornadoes. Hurricane landfalls have historically clustered in late summer and early autumn: Hazel struck on 15 October 1954, Florence on 14 September 2018 and Dorian on 6 September 2019 (North Carolina State Climate Office)."
       }
     }
   ]
@@ -393,7 +417,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
             </div>
             <h1 class="hero-title">North Carolina Weather Radar (2026) – Live Doppler Map</h1>
             <p class="hero-desc">Live North Carolina weather radar with a statewide Doppler loop and current National Weather Service warnings. Follow storms from Charlotte and Raleigh to Wilmington, and watch hurricanes, severe thunderstorms and mountain snow.</p>
-            <p style="font-size:0.88rem;color:var(--text-muted);margin-top:6px;">Updated 10 December 2026 &middot; Radar data: NOAA / NWS NEXRAD &amp; RainViewer</p>
+            <p style="font-size:0.88rem;color:var(--text-muted);margin-top:6px;">Updated 18 December 2026 &middot; Radar data: NOAA / NWS NEXRAD &amp; RainViewer</p>
         </div>
     </section>
 
@@ -425,20 +449,34 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         <!-- Guide -->
         <section class="guide-section">
             <h2>North Carolina Weather Radar by City</h2>
-<h3>Charlotte</h3><p>Charlotte radar covers the Piedmont and the state's largest metro area, where severe thunderstorms develop in spring and summer. The Charlotte radar is the one to watch when storms move in from the west.</p><h3>Raleigh</h3><p>Raleigh radar covers the Triangle and central North Carolina, where tornadoes and hurricanes are the main threats. Tropical remnants moving inland bring heavy rain and tornadoes to the area.</p><h3>Wilmington</h3><p>Wilmington radar covers the southeastern coast and the Cape Fear region, where hurricanes and coastal storms make landfall. The Wilmington radar is the one to watch all hurricane season.</p><h3>Asheville</h3><p>Asheville radar covers the mountains of western North Carolina, where winter snow and heavy rain can cause flooding in the valleys. Mountain terrain makes storms behave very differently from the rest of the state.</p>
+<h3>Charlotte (via KGSP Greer, SC + TCLT airport radar)</h3><p>Charlotte has no NEXRAD (WSR-88D) station of its own, despite being the state&rsquo;s largest metro area. Its WSR-88D view comes from KGSP, the Greenville-Spartanburg radar at Greer, South Carolina, and the city is also covered at low level by TCLT, the FAA Terminal Doppler Weather Radar (TDWR) 9.25 miles northeast of Charlotte-Douglas International Airport. That low-level view matters: the National Weather Service Greenville-Spartanburg office notes the lowest KGSP scan over centre-city Charlotte is about 7,245 feet above ground level, while the lowest TCLT scan is only about 315 feet &mdash; so shallow rotation and damaging winds near the ground show up far better on the airport radar than on the distant WSR-88D. In spring and summer, watch both when severe thunderstorms move into the Piedmont from the west.</p><h3>Raleigh-Durham &amp; the Triangle (KRAX)</h3><p>Raleigh-Durham does have its own NEXRAD station: KRAX, at Clayton southeast of Raleigh, run by the National Weather Service Raleigh office. It is the sharpest view for the Triangle, central North Carolina and, to the south, Fayetteville. Tornadoes in spring and tropical remnants moving inland &mdash; with heavy rain, flooding and brief tornadoes &mdash; are the main threats to follow on KRAX.</p><h3>Greensboro &amp; Winston-Salem, the Piedmont Triad (via KRAX + KFCX Roanoke, VA)</h3><p>Greensboro and Winston-Salem have no NEXRAD station of their own either. The Triad sits between KRAX at Clayton to the east and KFCX, the Roanoke/Blacksburg radar in Virginia, to the north &mdash; compare the two for the best low-level view of storms crossing the northern Piedmont and foothills. Because both radars are some distance away, their beams are already well above the ground over the Triad, so very shallow rain, drizzle and low cloud can be under-sampled.</p><h3>Asheville &amp; the Western Mountains (via KGSP Greer, SC + KMRX Morristown, TN)</h3><p>Asheville has no NEXRAD station of its own. The mountains of western North Carolina are best covered by KGSP at Greer, South Carolina, to the south, with KMRX at Morristown, Tennessee, giving a second view from the west for the far western counties. Mountain terrain complicates the picture: ridges can block or partly block the beam into valleys, and winter snow and heavy rain can cause flooding in those same valleys, so compare both radars rather than trusting one angle.</p><h3>Wilmington, Morehead City &amp; the Outer Banks (KLTX + KMHX)</h3><p>The coast has two in-state NEXRAD stations. KLTX, the Wilmington radar at Shallotte southwest of the city, covers Wilmington, the Cape Fear region and the Brunswick County coast &mdash; the radar to watch when hurricanes approach the southeastern coast. KMHX, the Morehead City radar at Newport, covers the Crystal Coast, Pamlico Sound and the southern Outer Banks, and is the first to show landfalling storms around Cape Lookout and Cape Hatteras. For the northern Outer Banks and northeastern North Carolina around Elizabeth City, KAKQ at Wakefield, Virginia, gives a useful second view from the north.</p>
         </section>
 
         <!-- Guide -->
         <section class="guide-section">
             <h2>North Carolina NEXRAD Radar Stations</h2>
-<p>North Carolina is covered by 3 NEXRAD (WSR-88D) Doppler radar stations run by the National Weather Service. Each station scans its own area, and the statewide loop on this page stitches their data together. If you live near one of these cities, that station gives you the sharpest view of storms overhead.</p>
-<div class="table-wrap"><table class="scale-table"><tr><th>Station</th><th>Location</th></tr>
-<tr><td><strong><a href="https://radar.weather.gov/station/KRAX/standard">RAX</a></strong></td><td>Raleigh / Durham (Clayton)</td></tr>
-<tr><td><strong><a href="https://radar.weather.gov/station/KMHX/standard">MHX</a></strong></td><td>Morehead City (Newport)</td></tr>
-<tr><td><strong><a href="https://radar.weather.gov/station/KLTX/standard">LTX</a></strong></td><td>Wilmington (Shallotte)</td></tr>
+<p>Only 3 NEXRAD (WSR-88D) Doppler radar stations sit inside North Carolina &mdash; KRAX at Clayton for Raleigh-Durham, KMHX at Newport for Morehead City and KLTX at Shallotte for Wilmington, all run by the National Weather Service &mdash; so six neighbouring National Weather Service radars in South Carolina, Tennessee and Virginia cover the state&rsquo;s west, north and far south, including Charlotte, Asheville and Greensboro, which have no NEXRAD station of their own. The statewide loop on this page stitches all of them together. The station closest to you gives the sharpest, lowest-level view of storms overhead, so find your area in the table:</p>
+<div class="table-wrap"><table class="scale-table"><tr><th>Station</th><th>Location</th><th>North Carolina areas best covered</th></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KRAX/standard">KRAX</a></strong></td><td>Raleigh / Durham (Clayton), NC</td><td>Triangle, central North Carolina, Fayetteville (north view), Greensboro/Triad (east view)</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KMHX/standard">KMHX</a></strong></td><td>Morehead City (Newport), NC</td><td>Crystal Coast, Pamlico Sound, southern Outer Banks, Greenville</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KLTX/standard">KLTX</a></strong></td><td>Wilmington (Shallotte), NC</td><td>Wilmington, Cape Fear, Brunswick County coast, Fayetteville (south view)</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KGSP/standard">KGSP</a></strong></td><td>Greer / Greenville-Spartanburg, SC</td><td>Charlotte metro (WSR-88D view), Asheville and the southern mountains</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KMRX/standard">KMRX</a></strong></td><td>Morristown / Knoxville, TN</td><td>Asheville and far western North Carolina (second view)</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KFCX/standard">KFCX</a></strong></td><td>Roanoke / Blacksburg, VA</td><td>Greensboro and Winston-Salem (north view), northern Piedmont and foothills</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KAKQ/standard">KAKQ</a></strong></td><td>Wakefield / Norfolk, VA</td><td>Elizabeth City, northeastern North Carolina, northern Outer Banks (second view)</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KCAE/standard">KCAE</a></strong></td><td>Columbia (West Columbia), SC</td><td>South Charlotte and the Sandhills (second view)</td></tr>
+<tr><td><strong><a href="https://radar.weather.gov/station/KCLX/standard">KCLX</a></strong></td><td>Charleston (Grays), SC</td><td>Far southern Brunswick County coast (second view)</td></tr>
 </table></div>
 <p>Each WSR-88D radar sees reflectivity out to 460 km (about 290 miles) and Doppler velocity to 230 km (about 140 miles); the Super Resolution upgrade extends velocity data to 300 km (about 190 miles). Click a station code above to open that radar&rsquo;s official National Weather Service page.</p>
-<p>Station codes follow the National Weather Service radar network (sources: NOAA NCEI, NWS Radar Operations Center). The closest station to you is usually the best one to watch during severe weather.</p>
+<p>Station codes and locations follow the National Weather Service WSR-88D radar list (sources: NOAA NCEI, NWS Radar Operations Center). One limit to know: the radar beam rises as it travels, so far from a station it passes over low clouds, drizzle and shallow snow near the ground, and in the western mountains ridges can block the beam into valleys. That is why Charlotte viewers also get the low-level TCLT airport radar, and why Asheville and Triad viewers should compare the neighbouring-state radars above rather than relying on a single distant view.</p>
+        </section>
+
+        <!-- Guide -->
+        <section class="guide-section">
+            <h2>When the North Carolina Radar Matters Most</h2>
+<p><strong>Spring tornado and severe-storm season (March&ndash;June).</strong> North Carolina averages about 29 tornadoes a year, most commonly between March and June with April and May the most active months, although tornadoes can occur at any time of year (NC State Extension). Outbreaks can be deadly: in April 2011, 30 tornadoes in North Carolina caused 22 deaths during a three-day outbreak across 16 states. During spring, keep the loop open whenever a watch is issued, watch for rotation on the velocity view, and know your shelter before storms arrive.</p>
+<p><strong>Hurricane season on the coast (late summer to early autumn).</strong> Since 1851, 36 storms have made landfall in North Carolina at hurricane strength, and between 1851 and 2019 the state had a direct landfall every two years on average (North Carolina State Climate Office, from National Hurricane Center best-track data). The strongest was Hazel, which struck at the NC/SC border on 15 October 1954 as a Category 4; Florence made landfall at Wrightsville Beach on 14 September 2018 and Dorian at Cape Hatteras on 6 September 2019. Watch KLTX and KMHX first as a storm approaches, then follow the inland rain bands on KRAX and KGSP &mdash; remnants bring flooding and brief tornadoes far from the coast, to Raleigh and Charlotte.</p>
+<p><strong>Winter mountain snow and Piedmont ice.</strong> Asheville averages roughly 10 inches of snow in a normal season (1991&ndash;2020 normals in the National Weather Service Greenville-Spartanburg Asheville climate summary), with higher totals on the surrounding peaks, while the Piedmont more often faces freezing rain and ice. Snow and ice show as lighter radar returns than rain, and mountain ridges can block the KGSP and KMRX beams into valleys, so even modest colours on the western loop can mean steady, accumulating snow &mdash; check the live NWS warnings feed above alongside the radar.</p>
         </section>
 
         <!-- Guide -->
@@ -467,14 +505,14 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 <details class="faq-item">
                     <summary>What severe weather is most common in North Carolina?</summary>
                     <div class="faq-answer">
-                        North Carolina sees hurricanes and tropical storms on the coast, severe thunderstorms and tornadoes statewide, and mountain snow and flooding in the west.
+                        North Carolina sees hurricanes and tropical storms on the coast, severe thunderstorms and tornadoes statewide, and mountain snow and flooding in the west. The state averages about 29 tornadoes a year, most commonly between March and June with April and May the most active months (NC State Extension).
                     </div>
                 </details>
 
                 <details class="faq-item">
                     <summary>How do hurricanes affect North Carolina?</summary>
                     <div class="faq-answer">
-                        The Outer Banks and Wilmington take direct hits from hurricanes. Tropical remnants bring heavy rain, flooding and tornadoes inland to Raleigh and Charlotte.
+                        The Outer Banks and Wilmington take direct hits from hurricanes. Since 1851, 36 storms have made landfall in North Carolina at hurricane strength, and between 1851 and 2019 the state had a direct landfall every two years on average (North Carolina State Climate Office). Tropical remnants bring heavy rain, flooding and tornadoes inland to Raleigh and Charlotte.
                     </div>
                 </details>
 
@@ -489,6 +527,27 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     <summary>How often does the North Carolina radar update?</summary>
                     <div class="faq-answer">
                         Each NEXRAD radar completes a full volume scan every 4.5 to 6 minutes in precipitation mode, and about every 10 minutes in clear-air mode when there is little or no rain. During active weather the loop on this page refreshes within a few minutes of each new scan.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Does Charlotte have its own NEXRAD radar?</summary>
+                    <div class="faq-answer">
+                        No. Charlotte has no NEXRAD (WSR-88D) station of its own. Its WSR-88D view comes from KGSP at Greer, South Carolina, and the city is also covered at low level by TCLT, the FAA Terminal Doppler Weather Radar 9.25 miles northeast of Charlotte-Douglas International Airport. The National Weather Service Greenville-Spartanburg office notes the lowest KGSP scan over centre-city Charlotte is about 7,245 feet above ground, while the lowest TCLT scan is only about 315 feet.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Which radar is best for Asheville and Greensboro?</summary>
+                    <div class="faq-answer">
+                        Neither Asheville nor Greensboro has a NEXRAD station of its own. Asheville and the western mountains are best covered by KGSP at Greer, South Carolina, with KMRX at Morristown, Tennessee as a second view. Greensboro and Winston-Salem sit between KRAX at Clayton, east of Raleigh, and KFCX at Roanoke, Virginia, so compare those two radars for the Piedmont Triad.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>When is North Carolina tornado and hurricane season?</summary>
+                    <div class="faq-answer">
+                        Tornadoes are most common between March and June in North Carolina, with April and May the most active months, although they can occur at any time of year and tropical systems can also spin up tornadoes. Hurricane landfalls have historically clustered in late summer and early autumn: Hazel struck on 15 October 1954, Florence on 14 September 2018 and Dorian on 6 September 2019 (North Carolina State Climate Office).
                     </div>
                 </details>
 
