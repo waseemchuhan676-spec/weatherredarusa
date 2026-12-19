@@ -167,6 +167,30 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         "@type": "Answer",
         "text": "The \"Tornado Alerts Near Me\" section uses your browser's geolocation only when you press the button. Your coordinates are sent only to the National Weather Service (api.weather.gov) to look up active alerts at that point. We do not store your location, no account or signup is needed, and if you decline permission you can still see every active tornado warning in the live feed at the top of this page."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What does an EF0 to EF5 tornado rating mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Enhanced Fujita (EF) Scale rates a tornado from EF0 to EF5 by the damage it caused, not by a live wind measurement. After the storm, National Weather Service survey teams compare damage with 28 damage indicators and estimate the three-second wind gust: EF0 is 65-85 mph, EF1 86-110 mph, EF2 111-135 mph, EF3 136-165 mph, EF4 166-200 mph, and EF5 over 200 mph. EF0-EF1 are weak, EF2-EF3 strong, and EF4-EF5 violent. The rating arrives days later, so never wait for one before sheltering during a warning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a Tornado Emergency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Tornado Emergency is the National Weather Service's highest tornado alert level, above a Tornado Warning. It is issued when a violent tornado has touched down with catastrophic damage confirmed and a severe threat to human life and property. Seek refuge in the safest location possible immediately, and do not attempt to outrun the tornado in a vehicle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a tornado debris ball or Tornado Debris Signature (TDS)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A debris ball is a compact blob of high radar reflectivity at the location of a velocity couplet, caused by debris a tornado has lofted rather than rain. Dual-polarization radar confirms it as a Tornado Debris Signature (TDS) when the correlation coefficient drops sharply at the same spot, because tumbling boards, shingles and vegetation look chaotic to the radar while rain and hail do not. A TDS is physical evidence of a damaging tornado on the ground, even at night or in rain, but its absence proves nothing because a tornado over open fields may loft little debris."
+      }
     }
   ]
 }
@@ -443,7 +467,7 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
       "url": "https://weatherradarusa.online/tornado-tracker.html",
       "description": "Live tornado warnings across the US: Doppler radar, NWS alerts, SPC outlooks, storm replay (48-hour, 7-day, 30-day), county tornado history and alerts near you.",
       "datePublished": "2026-10-15",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-19",
       "provider": {
         "@type": "Organization",
         "@name": "Weather Radar USA",
@@ -540,6 +564,8 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                     </tbody>
                 </table>
             </div>
+            <h3>How rare are the higher categories?</h3>
+            <p>The SPC notes that a Moderate risk occurs on about 14 days a year on average, and a High risk on only 2&ndash;3 days a year — so either one deserves close attention. The tornado percentages also look small for a reason: even in the most tornado-prone parts of the Plains and Southeast, the peak daily climatological chance of a tornado within 25 miles is slightly above 2%. A 15% tornado contour is therefore many times the normal odds, not a small threat.</p>
             <h3>Outlook vs warning — do not confuse them</h3>
             <p>An outlook is a <strong>forecast of potential</strong>: it says severe weather is possible in an area over the coming day. A Tornado Watch means conditions are favorable right now, and a Tornado Warning means a tornado is happening or imminent. A Slight risk does not mean a tornado will happen, and a Marginal risk does not mean you are safe — tornadoes can still form outside the highlighted areas. When a warning is issued for your location, take shelter immediately, whatever the outlook said.</p>
             <p style="color:var(--text-muted);font-size:0.85rem;">Source: NOAA / NWS Storm Prediction Center (spc.noaa.gov). Outlooks are issued and updated by SPC forecasters; this page links to the live official outlook rather than copying a map that would go stale.</p>
@@ -637,13 +663,36 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
         <!-- Guide -->
         <section class="guide-section">
             <h2>How to Read Tornado Rotation on Doppler Radar</h2>
-<p>Doppler radar does more than show rain. Its velocity product measures wind moving toward and away from the radar site, and that is how forecasters spot a possible tornado. Look for a tight couplet: a patch of strong inbound wind (usually shown in green) sitting right next to a patch of strong outbound wind (usually shown in red). When those two colors are paired closely together and the couplet persists over several radar scans, it is a classic rotation signature.</p><p>Rotation alone is not proof of a tornado on the ground. The National Weather Service confirms tornadoes through a combination of radar signatures, trained spotter reports, and damage surveys after the storm. That is why a radar-indicated tornado warning can be issued before any funnel is seen: the rotation signature is strong enough that forecasters treat it as a real threat.</p><h3>Tornado Watch vs Tornado Warning</h3><p>A Tornado Watch means conditions are favorable for tornadoes to develop in and near the watch area. It is a heads-up to review your safety plan and stay near a source of weather information. A Tornado Warning means a tornado has been sighted or indicated by weather radar, and there is imminent danger to life and property. When a warning is issued for your location, take shelter immediately.</p><h3>What to Do During a Tornado Warning</h3><ul style="padding-left:22px;color:var(--text-sub);margin-bottom:14px;"><li style="margin-bottom:6px;">Go to an interior room on the lowest floor of a sturdy building, away from windows, doors, and outside walls.</li><li style="margin-bottom:6px;">A basement, storm cellar, or interior bathroom or closet offers the best protection available in most homes.</li><li style="margin-bottom:6px;">If you are in a vehicle or a mobile home, leave it and seek a sturdy building. Never try to outrun a tornado in a car.</li><li style="margin-bottom:6px;">Stay away from windows and do not open them. Flying debris, not wind alone, causes most tornado injuries.</li><li style="margin-bottom:6px;">Stay sheltered until the warning expires or local officials give the all-clear, and keep a battery-powered weather radio or phone alerts on.</li></ul>
+<p>Doppler radar does more than show rain. Its velocity product measures wind moving toward and away from the radar site, and that is how forecasters spot a possible tornado. Look for a tight couplet: a patch of strong inbound wind (usually shown in green) sitting right next to a patch of strong outbound wind (usually shown in red). When those two colors are paired closely together and the couplet persists over several radar scans, it is a classic rotation signature.</p><p>Rotation alone is not proof of a tornado on the ground. The National Weather Service confirms tornadoes through a combination of radar signatures, trained spotter reports, and damage surveys after the storm. That is why a radar-indicated tornado warning can be issued before any funnel is seen: the rotation signature is strong enough that forecasters treat it as a real threat.</p><h3>Hook echo and debris ball: the other two signatures</h3><p>On the reflectivity display (the familiar rain map), a classic supercell may grow a hook- or comma-shaped appendage on its rear flank as rotation wraps rain and hail around the mesocyclone. That <strong>hook echo</strong> is a warning flag, not proof: not every hook produces a tornado, and rain-wrapped or squall-line tornadoes may never show a clean hook. When a tornado is already on the ground lofting debris, reflectivity can show a compact blob of high returns at the couplet — a <strong>debris ball</strong>. Dual-polarization radar confirms it as a Tornado Debris Signature (TDS): tumbling boards, shingles and vegetation make the correlation coefficient drop sharply where the couplet is, which ordinary rain and hail do not do. A TDS is physical evidence of a damaging tornado, usable at night and in rain-wrapped storms — but its absence proves nothing, because a tornado over open fields may loft little that radar can distinguish. Radar also has geometric limits: the beam rises with distance, so far from a radar site it may only sample rotation well above the ground.</p><h3>Tornado Watch vs Tornado Warning</h3><p>A Tornado Watch means conditions are favorable for tornadoes to develop in and near the watch area. It is a heads-up to review your safety plan and stay near a source of weather information. A Tornado Warning means a tornado has been sighted or indicated by weather radar, and there is imminent danger to life and property. When a warning is issued for your location, take shelter immediately. The two alerts also come from different offices and cover very different areas: watches are issued by the Storm Prediction Center for a large area, typically numerous counties or even states, while warnings are issued by your local NWS forecast office for a much smaller area, around the size of a city or small county — drawn as a polygon around the storm&rsquo;s expected path, not the whole county. Above both sits the <strong>Tornado Emergency</strong>, the National Weather Service&rsquo;s highest alert level, issued when a violent tornado has touched down with catastrophic damage confirmed: seek refuge in the safest location possible immediately. A watch may also carry &ldquo;Particularly Dangerous Situation&rdquo; (PDS) wording when destructive tornadoes are likely.</p><h3>What to Do During a Tornado Warning</h3><ul style="padding-left:22px;color:var(--text-sub);margin-bottom:14px;"><li style="margin-bottom:6px;">Go to an interior room on the lowest floor of a sturdy building, away from windows, doors, and outside walls.</li><li style="margin-bottom:6px;">A basement, storm cellar, or interior bathroom or closet offers the best protection available in most homes.</li><li style="margin-bottom:6px;">If you are in a vehicle or a mobile home, leave it and seek a sturdy building. Never try to outrun a tornado in a car.</li><li style="margin-bottom:6px;">Stay away from windows and do not open them. Flying debris, not wind alone, causes most tornado injuries.</li><li style="margin-bottom:6px;">Never shelter under a highway overpass, and do not try to outrun a tornado in a vehicle — move to the closest substantial shelter and protect yourself from flying debris.</li><li style="margin-bottom:6px;">Stay sheltered until the warning expires or local officials give the all-clear, and keep a battery-powered weather radio or phone alerts on.</li></ul>
         </section>
 
         <!-- Guide -->
         <section class="guide-section">
             <h2>Where Tornadoes Are Most Common in the US</h2>
 <p>Tornadoes can occur in every US state, but they are most frequent in the central and southern Plains and the Southeast, where warm, moist Gulf air regularly meets cooler air and strong wind shear. Spring is the peak season for the Plains, while the Southeast sees a second active period in late autumn and winter. The city radars below cover some of the most tornado-prone metro areas in the country, so you can follow local warnings where they matter most.</p><p>No matter where you live, a tornado warning deserves the same response: shelter first, then check the radar. The live warnings feed above updates directly from the National Weather Service, so the alerts you see here are the same official warnings issued to local media and emergency managers.</p>
+        </section>
+
+        <!-- EF Scale -->
+        <section class="guide-section" id="ef-scale">
+            <h2>Enhanced Fujita (EF) Scale: Tornado Ratings EF0 to EF5</h2>
+            <p>The EF ratings in the county history table above come from the Enhanced Fujita Scale, operational since February 1, 2007. A rating is <strong>not measured live</strong>: after a tornado, trained National Weather Service personnel survey the damage, compare it with 28 damage indicators (from small barns and one- or two-family residences to trees), and estimate the three-second wind gust that caused it. The NWS is the only federal agency with authority to provide official EF ratings, and the final rating reflects the highest wind speed indicated anywhere in the damage path — which is why surveyed ratings arrive days after the storm, not during it.</p>
+            <div class="table-wrap">
+                <table class="scale-table">
+                    <thead>
+                        <tr><th>Rating</th><th>Estimated 3-second gust</th><th>Typical observed damage</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>EF0</strong></td><td>65&ndash;85 mph</td><td>Light damage: surface peeled off some roofs, gutter or siding damage, broken branches, shallow-rooted trees pushed over.</td></tr>
+                        <tr><td><strong>EF1</strong></td><td>86&ndash;110 mph</td><td>Moderate damage: roofs severely stripped, mobile homes overturned or badly damaged, exterior doors lost, windows broken.</td></tr>
+                        <tr><td><strong>EF2</strong></td><td>111&ndash;135 mph</td><td>Considerable damage: roofs torn off well-constructed houses, frame homes shifted off foundations, mobile homes completely destroyed, large trees snapped or uprooted, cars lifted off the ground.</td></tr>
+                        <tr><td><strong>EF3</strong></td><td>136&ndash;165 mph</td><td>Severe damage: entire stories of well-constructed houses destroyed, severe damage to large buildings such as shopping malls, trains overturned, trees debarked, heavy cars lifted and thrown.</td></tr>
+                        <tr><td><strong>EF4</strong></td><td>166&ndash;200 mph</td><td>Devastating damage: well-constructed and whole frame houses completely leveled, cars thrown, small missiles generated.</td></tr>
+                        <tr><td><strong>EF5</strong></td><td>Over 200 mph</td><td>Incredible damage: strong frame houses leveled off foundations and swept away, automobile-sized missiles thrown through the air, high-rise buildings with significant structural deformation.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>EF0&ndash;EF1 tornadoes are classed as weak, EF2&ndash;EF3 as strong, and EF4&ndash;EF5 as violent. The wind figures are estimates from damage, not direct measurements, and a three-second gust is not the same as the one-minute wind a weather station reports. Never wait for a rating before sheltering: during a warning, the rating does not exist yet.</p>
+            <p style="color:var(--text-muted);font-size:0.85rem;">Source: National Weather Service, <a href="https://www.weather.gov/oun/efscale" target="_blank" rel="noopener">The Enhanced Fujita Scale</a> and Weather Spotter&rsquo;s Field Guide.</p>
         </section>
 
         <!-- FAQ -->
@@ -719,6 +768,27 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                         The "Tornado Alerts Near Me" section uses your browser's geolocation only when you press the button. Your coordinates are sent only to the National Weather Service (api.weather.gov) to look up active alerts at that point. We do not store your location, no account or signup is needed, and if you decline permission you can still see every active tornado warning in the live feed at the top of this page.
                     </div>
                 </details>
+
+                <details class="faq-item">
+                    <summary>What does an EF0 to EF5 tornado rating mean?</summary>
+                    <div class="faq-answer">
+                        The Enhanced Fujita (EF) Scale rates a tornado from EF0 to EF5 by the damage it caused, not by a live wind measurement. After the storm, National Weather Service survey teams compare damage with 28 damage indicators and estimate the three-second wind gust: EF0 is 65-85 mph, EF1 86-110 mph, EF2 111-135 mph, EF3 136-165 mph, EF4 166-200 mph, and EF5 over 200 mph. EF0-EF1 are weak, EF2-EF3 strong, and EF4-EF5 violent. The rating arrives days later, so never wait for one before sheltering during a warning.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What is a Tornado Emergency?</summary>
+                    <div class="faq-answer">
+                        A Tornado Emergency is the National Weather Service's highest tornado alert level, above a Tornado Warning. It is issued when a violent tornado has touched down with catastrophic damage confirmed and a severe threat to human life and property. Seek refuge in the safest location possible immediately, and do not attempt to outrun the tornado in a vehicle.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What is a tornado debris ball or Tornado Debris Signature (TDS)?</summary>
+                    <div class="faq-answer">
+                        A debris ball is a compact blob of high radar reflectivity at the location of a velocity couplet, caused by debris a tornado has lofted rather than rain. Dual-polarization radar confirms it as a Tornado Debris Signature (TDS) when the correlation coefficient drops sharply at the same spot, because tumbling boards, shingles and vegetation look chaotic to the radar while rain and hail do not. A TDS is physical evidence of a damaging tornado on the ground, even at night or in rain, but its absence proves nothing because a tornado over open fields may loft little debris.
+                    </div>
+                </details>
             </div>
         </section>
 
@@ -735,15 +805,16 @@ gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
                 <a href="/regions/southeast-radar.html" class="city-link">Southeast Radar</a>
             </div>
         </section>
-            <p style="font-size:0.82rem;opacity:.85;margin-top:18px;">Published: October 15, 2026 &middot; Last updated: December 7, 2026. Live tornado warnings, outlooks and radar on this page come from the sources listed below &mdash; see <a href="#sources">Sources</a> below.</p>
+            <p style="font-size:0.82rem;opacity:.85;margin-top:18px;">Published: October 15, 2026 &middot; Last updated: December 19, 2026. Live tornado warnings, outlooks and radar on this page come from the sources listed below &mdash; see <a href="#sources">Sources</a> below.</p>
         <!-- Sources -->
         <section id="sources">
             <h2>&#128218; Sources &amp; Data for This Page</h2>
-            <p>Live tornado warnings, outlooks and radar on this page come from the National Weather Service, the Storm Prediction Center and RainViewer, and were checked on December 7, 2026.</p>
+            <p>Live tornado warnings, outlooks and radar on this page come from the National Weather Service, the Storm Prediction Center and RainViewer, and were checked on December 19, 2026.</p>
             <ul style="font-size:0.92rem;line-height:1.8;opacity:.92;padding-left:20px;">
                 <li>Alerts: <a href="https://api.weather.gov/" target="_blank" rel="noopener">National Weather Service API</a> &mdash; active warnings and watches, straight from NWS.</li>
                 <li>Convective outlooks (Day 1 &amp; Day 2): <a href="https://www.spc.noaa.gov/products/outlook/day1otlk.html" target="_blank" rel="noopener">Storm Prediction Center outlooks</a>.</li>
                 <li>Live radar data: <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> (past and forecast frames) and NOAA NEXRAD mosaics via the <a href="https://mesonet.agron.iastate.edu/" target="_blank" rel="noopener">Iowa Environmental Mesonet</a>.</li>
+                <li>EF scale &amp; tornado alert levels: <a href="https://www.weather.gov/oun/efscale" target="_blank" rel="noopener">NWS Enhanced Fujita Scale</a> and <a href="https://www.weather.gov/safety/tornado-ww" target="_blank" rel="noopener">Understand Tornado Alerts</a>.</li>
                 <li>Tornado history &amp; storm events: <a href="https://www.ncdc.noaa.gov/stormevents/" target="_blank" rel="noopener">NOAA Storm Events Database</a>.</li>
             </ul>
             <p style="font-size:0.88rem;margin-top:14px;">How we source our data: <a href="/about.html#how-we-source-data">see our sourcing note</a>.</p>
