@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4DD7NXK3E2"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-4DD7NXK3E2');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title targeting: future weather radar, weather radar future, future radar forecast, forecast radar, hourly forecast radar, weather radar tomorrow -->
+    <title>Future Weather Radar – US Forecast Radar Map (Next 12 Hours)</title>
+
+    <meta name="description" content="Future weather radar forecast map for the USA: hourly forecast radar frames up to 12 hours ahead from NOAA's HRRR model, plus how future radar works and its limits.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Weather Radar USA">
+    <meta name="keywords" content="future weather radar, weather radar future, future radar forecast, forecast radar, hourly forecast radar, weather radar tomorrow, future radar, radar forecast">
+    <meta name="geo.region" content="US">
+    <meta name="theme-color" content="#f1f5fa">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://weatherradarusa.online/future-weather-radar.html">
+
+    <!-- Favicon & Icons -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="favicon.svg">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Future Weather Radar – US Forecast Radar Map (Next 12 Hours)">
+    <meta property="og:description" content="Future weather radar forecast map for the USA: hourly forecast radar frames up to 12 hours ahead from NOAA's HRRR model, plus how future radar works and its limits.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://weatherradarusa.online/future-weather-radar.html">
+    <meta property="og:image" content="https://weatherradarusa.online/og-radar-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:site_name" content="Weather Radar USA">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Future Weather Radar – US Forecast Radar Map (Next 12 Hours)">
+    <meta name="twitter:description" content="Future weather radar forecast map for the USA: hourly forecast radar frames up to 12 hours ahead from NOAA's HRRR model, plus how future radar works and its limits.">
+    <meta name="twitter:image" content="https://weatherradarusa.online/og-radar-preview.jpg">
+    <meta name="twitter:image:alt" content="Future Weather Radar Forecast Map &amp; NOAA HRRR">
+    <meta property="og:image:alt" content="Future Weather Radar Forecast Map &amp; NOAA HRRR">
+    <meta name="application-name" content="Weather Radar USA">
+    <meta name="apple-mobile-web-app-title" content="Weather Radar USA">
+
+    <!-- Core Web Vitals Resource Hints -->
+    <link rel="dns-prefetch" href="https://mesonet.agron.iastate.edu">
+    <link rel="dns-prefetch" href="https://api.weather.gov">
+    <link rel="preconnect" href="https://mesonet.agron.iastate.edu" crossorigin>
+
+    <!-- Google Fonts & Leaflet Map CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+
+    <!-- BreadcrumbList, WebApplication, WebPage & FAQPage Schema -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://weatherradarusa.online/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Future Weather Radar",
+          "item": "https://weatherradarusa.online/future-weather-radar.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Future Weather Radar – US Forecast Radar Map (Next 12 Hours)",
+      "url": "https://weatherradarusa.online/future-weather-radar.html",
+      "applicationCategory": "WeatherApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Future Weather Radar Forecast Map (Next 12 Hours)",
+        "Hourly Forecast Radar Frames from NOAA HRRR",
+        "Simulated Radar Reflectivity — Forecast, Not Observed Radar",
+        "How Future Radar Works and Where It Misleads",
+        "Interactive Zoom and Pan to Local Street Level"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://weatherradarusa.online/future-weather-radar.html",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is future weather radar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Future weather radar (also called forecast radar) is a model forecast drawn to look like radar: a weather model such as NOAA's HRRR simulates where rain and snow will be, and the result is displayed as simulated radar reflectivity. It is not observed radar — real radar only shows precipitation that is falling now or fell in the past. On this site, the future radar view uses the NOAA HRRR model, refreshed with a new model run every hour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far ahead can weather radar forecast?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Radar itself cannot forecast — it only observes. Future radar comes from weather models: short-range nowcasts cover roughly the next 0 to 2 hours, and hourly models like NOAA's HRRR extend the simulated radar picture many hours ahead. This page shows future radar frames up to 12 hours ahead from the latest hourly HRRR run. The further ahead the frame, the less certain the exact placement and timing of rain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I see tomorrow's weather radar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no observed radar for tomorrow, because tomorrow's rain has not fallen yet. What forecast sites show as tomorrow's radar is model-simulated reflectivity, and it changes with every new model run. For tomorrow, use the 12-hour future radar frames here as a guide to the pattern, then check the hourly forecast and National Weather Service guidance for timing at your location."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is hourly forecast radar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hourly forecast radar is a future radar loop with one frame per hour, so you can step through the expected rain hour by hour instead of watching a continuous loop. It is most useful for timing: when a rain band is expected to arrive, when the heaviest rain passes, and when it clears. The frames on this page are labelled with their valid time so you can read the hourly progression directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate is future radar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Future radar is most accurate in the first 30 to 60 minutes, especially for steady, organized rain systems that move predictably. It is less reliable for fast-developing scattered thunderstorms, which can form, merge, or fade faster than the model expects, and for exact rain/snow lines in winter. Treat frames several hours ahead as the expected pattern, not a guarantee for one street, and compare with the live radar loop as the time approaches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between live radar and future radar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Live radar is observation: NOAA NEXRAD stations measure precipitation that is actually falling, updated every few minutes. Future radar is prediction: a model simulates reflectivity for times that have not happened yet. Use live radar to see what is happening now, and future radar to plan the next few hours — and expect the future view to shift slightly with each hourly model run."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        /* Pure Blue Sky & Crisp White American Theme */
+        :root {
+            --bg-body: #f0f7ff;
+            --bg-header: rgba(255, 255, 255, 0.96);
+            --bg-card: #ffffff;
+            --bg-elevated: #f0f7ff;
+            --border: #bae6fd;
+            --border-hover: #0284c7;
+            --text-primary: #0f172a;
+            --text-muted: #475569;
+            --text-sub: #1e293b;
+            --primary: #0284c7;
+            --primary-hover: #0369a1;
+            --accent: #0284c7;
+            --accent-glow: rgba(2, 132, 199, 0.16);
+            --danger: #dc2626;
+            --radius: 14px;
+            --radius-lg: 20px;
+            --shadow: 0 10px 28px -4px rgba(2, 132, 199, 0.08);
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #f0f7ff;
+            background: linear-gradient(180deg, #dbeafe 0%, #e0f2fe 180px, #f0f7ff 500px, #ffffff 1000px);
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        body.theme-dark, body.theme-light {
+            background-color: #f0f7ff !important;
+            background: linear-gradient(180deg, #dbeafe 0%, #e0f2fe 180px, #f0f7ff 500px, #ffffff 1000px) !important;
+            color: #0f172a !important;
+        }
+        .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+        a { color: var(--accent); text-decoration: none; transition: 0.2s; }
+        a:hover { color: #7dd3fc; }
+
+        /* Header */
+        .header {
+            position: sticky; top: 0; z-index: 100;
+            background: var(--bg-header);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border);
+        }
+        .header .container { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+        .logo { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.25rem; font-family: 'Outfit', sans-serif; }
+        .logo-radar-icon {
+            width: 36px; height: 36px; border-radius: 10px;
+            background: linear-gradient(135deg, #0284c7, #2563eb);
+            display: flex; align-items: center; justify-content: center;
+        }
+        .logo-radar-icon svg { width: 22px; height: 22px; }
+        .logo-text { color: var(--text-primary); }
+        .highlight {
+            background: linear-gradient(135deg, #38bdf8 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav { display: flex; align-items: center; gap: 20px; }
+        .nav a { color: var(--text-muted); font-weight: 500; font-size: 0.92rem; }
+        .nav a:hover, .nav a.active { color: var(--text-primary); }
+        .theme-btn {
+            background: var(--bg-elevated); border: 1px solid var(--border);
+            color: var(--text-primary); width: 36px; height: 36px; border-radius: 8px;
+            display: flex; align-items: center; justify-content: center; cursor: pointer;
+        }
+
+        /* Breadcrumbs */
+        .breadcrumbs {
+            padding: 14px 0 6px;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+        .breadcrumbs a { color: var(--text-muted); }
+        .breadcrumbs a:hover { color: var(--accent); }
+        .breadcrumbs span { margin: 0 6px; }
+
+        /* Hero */
+        .loop-hero {
+            padding: 16px 0 20px;
+            text-align: center;
+        }
+        .loop-hero h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 2.7rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+        .loop-hero p {
+            color: var(--text-muted);
+            max-width: 720px;
+            margin: 0 auto;
+            font-size: 1rem;
+        }
+
+        /* Regional Quick-Zoom Bar */
+        .region-bar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin: 14px 0 20px;
+        }
+        .region-btn {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-sub);
+            padding: 6px 13px;
+            border-radius: 999px;
+            font-size: 0.83rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .region-btn:hover, .region-btn.active {
+            border-color: var(--accent);
+            color: var(--text-primary);
+            background: rgba(56, 189, 248, 0.12);
+        }
+
+        /* Radar Container */
+        .radar-box {
+            background: var(--bg-card);
+            border: 1px solid rgba(56, 189, 248, 0.28);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: 0 0 35px -5px rgba(14, 165, 233, 0.22), var(--shadow);
+            margin-bottom: 30px;
+            position: relative;
+            transition: box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .radar-box:hover {
+            border-color: rgba(56, 189, 248, 0.45);
+            box-shadow: 0 0 45px -5px rgba(14, 165, 233, 0.30), var(--shadow);
+        }
+        .radar-header-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 18px;
+            background: var(--bg-elevated);
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .radar-title-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .radar-title-group h2 { font-size: 1.1rem; font-weight: 700; margin: 0; }
+        .live-dot {
+            width: 8px; height: 8px; background: var(--danger); border-radius: 50%;
+            animation: pulseDot 1.4s infinite;
+        }
+        @keyframes pulseDot {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(1.3); }
+        }
+        .badge {
+            background: var(--bg-card); border: 1px solid var(--border);
+            padding: 4px 10px; border-radius: 999px; font-size: 0.78rem;
+            display: inline-flex; align-items: center; gap: 6px; font-weight: 600;
+        }
+
+        #radarMap {
+            width: 100%; height: 560px; background: #e0f2fe; position: relative;
+        }
+        #mosaicContainer {
+            width: 100%; height: 560px; background: #f0f7ff; display: none;
+            align-items: center; justify-content: center;
+        }
+        #mosaicContainer img { max-height: 100%; width: 100%; object-fit: contain; }
+
+        /* Floating On-Map Rain or Snow Legend Bar */
+        .radar-legend-overlay {
+            position: absolute;
+            bottom: 22px;
+            left: 12px;
+            z-index: 500;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 7px 12px;
+            box-shadow: 0 8px 24px rgba(2, 132, 199, 0.12);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            pointer-events: auto;
+            max-width: 320px;
+        }
+        .legend-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .legend-title {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+        }
+        .legend-scale-bar {
+            display: flex;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+        }
+        .scale-color {
+            font-size: 0.62rem;
+            font-weight: 800;
+            color: #ffffff;
+            padding: 2px 5px;
+            flex: 1;
+            text-align: center;
+            line-height: 14px;
+            white-space: nowrap;
+        }
+        .legend-labels {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.64rem;
+            color: var(--text-muted);
+            padding-top: 1px;
+        }
+
+        /* Fullscreen */
+        :fullscreen .radar-box, :-webkit-full-screen .radar-box {
+            border-radius: 0; width: 100vw; height: 100vh; display: flex; flex-direction: column;
+        }
+        :fullscreen #radarMap, :-webkit-full-screen #radarMap {
+            flex: 1; height: calc(100vh - 120px) !important;
+        }
+
+        /* Toolbar */
+        .radar-toolbar {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 12px 18px; background: var(--bg-elevated); border-top: 1px solid var(--border);
+            flex-wrap: wrap; gap: 12px;
+        }
+        .player-controls { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 290px; }
+        .play-btn {
+            background: var(--primary); color: #ffffff; border: none; border-radius: 8px;
+            padding: 8px 14px; font-weight: 700; font-size: 0.88rem; cursor: pointer;
+            transition: background 0.2s; white-space: nowrap;
+        }
+        .play-btn:hover { background: var(--primary-hover); }
+        .radar-step-btn {
+            background: var(--bg-card); border: 1px solid var(--border); color: var(--text-primary);
+            border-radius: 8px; padding: 8px 11px; font-weight: 700; font-size: 0.85rem;
+            cursor: pointer; transition: all 0.2s;
+        }
+        .radar-step-btn:hover { border-color: var(--accent); background: var(--bg-card-hover); color: var(--accent); }
+        .time-slider-wrap { flex: 1; display: flex; align-items: center; gap: 10px; }
+        .time-slider {
+            flex: 1; -webkit-appearance: none; appearance: none;
+            height: 6px; border-radius: 3px; background: var(--border); outline: none; cursor: pointer;
+        }
+        .time-slider::-webkit-slider-thumb {
+            -webkit-appearance: none; appearance: none; width: 16px; height: 16px;
+            border-radius: 50%; background: var(--accent); cursor: pointer;
+        }
+        .time-badge {
+            font-size: 0.82rem; font-weight: 700; color: var(--accent);
+            background: var(--bg-card); border: 1px solid var(--border);
+            padding: 4px 10px; border-radius: 6px; min-width: 110px; text-align: center;
+        }
+        .secondary-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .radar-ctrl-btn, .radar-ctrl-select {
+            background: var(--bg-card); border: 1px solid var(--border); color: var(--text-sub);
+            padding: 6px 12px; border-radius: 8px; font-size: 0.82rem; font-weight: 600; cursor: pointer;
+            transition: all 0.2s;
+        }
+        .radar-ctrl-btn:hover, .radar-ctrl-select:hover { border-color: var(--accent); color: var(--text-primary); }
+
+        /* Guide & Content Sections */
+        .content-section {
+            padding: 30px 0 50px;
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 28px;
+        }
+        @media (max-width: 860px) {
+            .content-grid { grid-template-columns: 1fr; }
+            #radarMap, #mosaicContainer { height: 420px; }
+            .nav { display: none; }
+        }
+        .article-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 26px;
+        }
+        .article-card h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.45rem;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+        .article-card h3 {
+            font-size: 1.15rem;
+            margin: 20px 0 8px;
+            color: var(--accent);
+        }
+        .article-card p {
+            color: var(--text-muted);
+            margin-bottom: 14px;
+            font-size: 0.95rem;
+        }
+        .article-card ul {
+            padding-left: 20px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+        }
+        .article-card li { margin-bottom: 6px; }
+
+        .sidebar-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 22px;
+            height: fit-content;
+        }
+        .sidebar-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* FAQ Accordion */
+        .faq-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+        .faq-question {
+            width: 100%; text-align: left; background: none; border: none;
+            padding: 14px 18px; color: var(--text-primary); font-weight: 600;
+            font-size: 0.95rem; display: flex; justify-content: space-between;
+            align-items: center; cursor: pointer;
+        }
+        .faq-answer {
+            display: none; padding: 0 18px 14px;
+            color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;
+        }
+        .faq-item.open .faq-answer { display: block; }
+        .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+        /* Footer */
+        .footer {
+            background: var(--bg-header);
+            border-top: 1px solid var(--border);
+            padding: 36px 0 24px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+        .footer-links {
+            display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 14px;
+        }
+
+
+        /* Cookie Consent Banner */
+        .cookie-banner {
+            position: fixed; bottom: 0; left: 0; right: 0; z-index: 9999;
+            background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border); padding: 14px 20px;
+            display: flex; align-items: center; justify-content: space-between;
+            gap: 16px; box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.4);
+            transform: translateY(100%); transition: transform 0.3s ease;
+        }
+        .cookie-banner.show { transform: translateY(0); }
+        .cookie-text { font-size: 0.86rem; color: var(--text-sub); line-height: 1.4; flex: 1; }
+        .cookie-text a { color: var(--accent); font-weight: 600; }
+        .cookie-btn {
+            background: var(--primary); color: #ffffff; border: none;
+            padding: 8px 18px; border-radius: 8px; font-weight: 700; font-size: 0.85rem;
+            cursor: pointer; white-space: nowrap; transition: background 0.2s;
+        }
+        .cookie-btn:hover { background: var(--primary-hover); }
+        @media (max-width: 600px) {
+            .cookie-banner { flex-direction: column; align-items: stretch; text-align: center; }
+        }
+    </style>
+
+    <!-- Monetag Site Verification -->
+    <meta name="monetag" content="30aaf71eab099197f934568b5d3c17d0">
+
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "yvkks26wwu");
+    </script>
+</head>
+<body class="theme-light">
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="/" class="logo" aria-label="Weather Radar USA Homepage">
+                <div class="logo-radar-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2a10 10 0 1 0 10 10"></path>
+                        <path d="M12 6a6 6 0 1 0 6 6"></path>
+                        <path d="M12 10a2 2 0 1 0 2 2"></path>
+                        <line x1="12" y1="12" x2="20" y2="4"></line>
+                    </svg>
+                </div>
+                <div class="logo-text">Weather Radar <span class="highlight">USA</span></div>
+            </a>
+
+            <nav class="nav" aria-label="Navigation">
+                <a href="/">Full Weather Radar Map</a>
+                <a href="/national-radar-loop.html">National Radar Loop</a>
+                <a href="/hurricane-tracker.html" style="color:#ef4444;font-weight:700;">🌀 Hurricane Tracker</a>
+                <a href="/#severe-alerts">NWS Alerts</a>
+                <a href="/#popular-cities">US Cities</a>
+                <a href="/radar-tools.html">Radar Tools</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <span>›</span>
+            <strong>Future Weather Radar</strong>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="loop-hero">
+            <h1>Future Weather Radar – US Forecast Radar for the Next 12 Hours</h1>
+            <p>See where rain and snow are expected next: this <strong>future weather radar</strong> map shows hourly <strong>forecast radar</strong> frames up to 12 hours ahead, simulated by NOAA's HRRR weather model — plus how future radar works, how far ahead it can go, and where it can mislead you.</p>
+        </section>
+
+        <!-- Regional Quick-Zoom Bar -->
+        <div class="region-bar" aria-label="Regional Radar Shortcuts">
+            <span style="font-size:0.8rem;color:var(--text-muted);font-weight:600;">QUICK REGIONS:</span>
+            <button class="region-btn active" onclick="zoomRegion('us')">🇺🇸 Entire USA</button>
+            <button class="region-btn" onclick="zoomRegion('southeast')">🏖️ Florida &amp; Southeast</button>
+            <button class="region-btn" onclick="zoomRegion('texas')">🤠 Texas &amp; Gulf Coast</button>
+            <button class="region-btn" onclick="zoomRegion('northeast')">🗽 Northeast Corridor</button>
+            <button class="region-btn" onclick="zoomRegion('midwest')">🌾 Midwest &amp; Ohio Valley</button>
+            <button class="region-btn" onclick="zoomRegion('west')">🌴 West Coast &amp; California</button>
+            <button class="region-btn" onclick="zoomRegion('plains')">🌪️ Central Plains</button>
+        </div>
+
+        <!-- Radar Map Box -->
+        <section class="radar-box">
+            <div class="radar-header-bar">
+                <div class="radar-title-group">
+                    <span class="live-dot"></span>
+                    <h2>Future Radar Forecast Map</h2>
+                    <span class="badge" id="futureStatusBadge" style="background:rgba(56,189,248,0.12);color:var(--accent);border-color:var(--accent);">🔮 Future Radar</span>
+                </div>
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                    <div style="display:flex;background:var(--bg-card);border:1px solid var(--border);border-radius:8px;overflow:hidden;flex-wrap:wrap;" role="group" aria-label="Future radar forecast hour" id="futureFrameBtns"></div>
+                    <button class="radar-ctrl-btn" id="futurePlayBtn" onclick="toggleFuturePlay()">▶ Play</button>
+                    <button class="radar-ctrl-btn" onclick="toggleRadarFullscreen()" title="Fullscreen Mode">⛶ Fullscreen</button>
+                    <a href="/" class="radar-ctrl-btn" style="background:linear-gradient(135deg, #0284c7, #2563eb);color:#ffffff;border:none;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:4px;box-shadow:0 2px 8px rgba(37,99,235,0.3);" title="Open the live weather radar map">📡 Live Radar »</a>
+                </div>
+            </div>
+
+            <!-- Leaflet Future Radar Map -->
+            <div id="radarMap" aria-label="Interactive Future Weather Radar Forecast Map">
+                <div class="radar-legend-overlay" aria-label="Forecast Reflectivity Scale">
+                    <div class="legend-header">
+                        <span class="legend-title">🔮 Forecast Reflectivity (dBZ)</span>
+                    </div>
+                    <div class="legend-scale-bar">
+                        <span class="scale-color" style="background:#04e9e7;color:#000;" title="15 dBZ — light precipitation">15</span>
+                        <span class="scale-color" style="background:#019ff4;color:#fff;" title="30 dBZ — moderate rain">30</span>
+                        <span class="scale-color" style="background:#0300f4;color:#fff;" title="40 dBZ — heavy rain">40</span>
+                        <span class="scale-color" style="background:#02fd02;color:#000;" title="48 dBZ — very heavy rain">48</span>
+                        <span class="scale-color" style="background:#fdf802;color:#000;" title="55 dBZ — intense rain, possible hail">55</span>
+                        <span class="scale-color" style="background:#fd9500;color:#000;" title="65+ dBZ — extreme, hail likely">65+</span>
+                    </div>
+                    <div class="legend-labels">
+                        <span>Light</span>
+                        <span>Moderate</span>
+                        <span>Heavy</span>
+                        <span>Hail ⛈️</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Future Radar Toolbar -->
+            <div class="radar-toolbar">
+                <p id="radarUpdated" style="font-size:0.8rem;color:var(--text-muted);margin:6px 0;">Future radar: loading the latest NOAA HRRR model run&hellip;</p>
+                <div class="secondary-controls">
+                    <button class="radar-ctrl-btn" onclick="zoomRegion('us')" title="Reset to Continental US">🇺🇸 Center US</button>
+                    <button class="radar-ctrl-btn" onclick="refreshFutureData()" title="Fetch the newest model run">↻ Refresh</button>
+                </div>
+            </div>
+            <div id="futureError" style="display:none;border-top:1px solid var(--border);padding:12px 16px;font-size:0.85rem;color:var(--text-muted);"></div>
+            <div style="border-top:1px solid var(--border);padding:12px 16px;font-size:0.85rem;color:var(--text-muted);">
+                <strong style="color:var(--text-primary);">🔮 About this future radar:</strong>
+                This is a <strong>forecast, not observed radar</strong>. The frames are simulated radar reflectivity from NOAA's HRRR weather model (new model run every hour, served via Iowa State University's IEM service), labelled with the time each frame is valid for. It is most accurate for steady, organized rain in the first 30–60 minutes and less reliable for fast-developing scattered thunderstorms. For rain falling right now, open the <a href="/national-radar-loop.html">live national radar loop</a>; for the next 2 hours on the main map, use the “Next 2 hours” view on our <a href="/">live weather radar homepage</a>.
+            </div>
+        </section>
+
+        <!-- Detailed Guide & FAQs -->
+        <section class="content-section">
+            <div class="content-grid">
+                <div class="article-card">
+                    <h2>How Future Weather Radar Works</h2>
+                    <p>Real weather radar is an observing instrument: NOAA NEXRAD stations send out pulses and measure precipitation that is falling <em>now</em>. There is no radar observation of the future, so every <strong>future radar</strong> or <strong>forecast radar</strong> picture is a weather model's simulation, drawn in radar colours. The model — here NOAA's HRRR, a high-resolution model that runs every hour — starts from current observations, simulates the atmosphere forward, and outputs <em>simulated reflectivity</em>: what radar would be expected to show at that future time if the forecast is right.</p>
+                    <p>That is why future radar frames carry a valid time and why the picture shifts a little with each new hourly model run. It is also why two sites can show slightly different future radar for the same town: they may use different models or different model runs.</p>
+
+                    <h3>Hourly Forecast Radar: Reading the Frames</h3>
+                    <p>An <strong>hourly forecast radar</strong> steps through the future one frame at a time. Use the hour buttons above the map — or press Play — and read each frame's valid time in your local time zone. The useful questions are timing questions: when does the rain band arrive, when is the heaviest rain (yellow, orange and red reflectivity) overhead, and when does it clear? For the <strong>weather next hour</strong>, the first frame is the one to watch; for planning the rest of the day, step through the 4, 6 and 12-hour frames.</p>
+
+                    <h3>Weather Radar Tomorrow and 12 Hours Ahead</h3>
+                    <p>Searches for <strong>weather radar tomorrow</strong> or <strong>weather radar 12 hours ahead</strong> are really asking for a forecast, because tomorrow's rain has not fallen and cannot be observed. The 12-hour frame on this page is the furthest future radar we show, and by then the exact placement of individual showers is uncertain even when the overall pattern — a front, a rain shield, a dry slot — is well forecast. For tomorrow specifically, treat future radar as pattern guidance and confirm timing with the hourly forecast for your city and National Weather Service guidance.</p>
+
+                    <h3>Nowcasting: The Next 0–2 Hours</h3>
+                    <p>The shortest-range future radar is called a <em>nowcast</em>: roughly the next 0 to 2 hours. Nowcasts lean heavily on the current radar picture — where rain is now and how fast it is moving — blended with model guidance. This is the range where future radar earns its keep: deciding whether to leave now or in 40 minutes, whether a storm will clip your town, or whether rain clears before an outdoor event. Our homepage map has a dedicated “Next 2 hours” future view for exactly this.</p>
+
+                    <h3>What Future Radar Can't Tell You</h3>
+                    <p>Future radar shows expected precipitation patterns, not certainties. Scattered summer thunderstorms can form, merge, or dissipate faster than any model resolves, so a cell painted over your street in 6 hours may never exist — or a new one may pop up where the map is clear. Winter rain/snow lines can shift by a county or two between runs. And future radar says nothing about warnings: a simulated red core is not a tornado warning. Always check the <a href="/#severe-alerts">live NWS alerts</a> and the <a href="/national-radar-loop.html">live radar loop</a> as weather approaches.</p>
+
+                    <h3>Future Radar FAQ</h3>
+                    <div class="faq-item open">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>What is future weather radar?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Future weather radar (also called forecast radar) is a model forecast drawn to look like radar: a weather model such as NOAA's HRRR simulates where rain and snow will be, and the result is displayed as simulated radar reflectivity. It is not observed radar — real radar only shows precipitation that is falling now or fell in the past. On this site, the future radar view uses the NOAA HRRR model, refreshed with a new model run every hour.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>How far ahead can weather radar forecast?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Radar itself cannot forecast — it only observes. Future radar comes from weather models: short-range nowcasts cover roughly the next 0 to 2 hours, and hourly models like NOAA's HRRR extend the simulated radar picture many hours ahead. This page shows future radar frames up to 12 hours ahead from the latest hourly HRRR run. The further ahead the frame, the less certain the exact placement and timing of rain.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>Can I see tomorrow's weather radar?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            There is no observed radar for tomorrow, because tomorrow's rain has not fallen yet. What forecast sites show as tomorrow's radar is model-simulated reflectivity, and it changes with every new model run. For tomorrow, use the 12-hour future radar frames here as a guide to the pattern, then check the hourly forecast and National Weather Service guidance for timing at your location.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>What is hourly forecast radar?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Hourly forecast radar is a future radar loop with one frame per hour, so you can step through the expected rain hour by hour instead of watching a continuous loop. It is most useful for timing: when a rain band is expected to arrive, when the heaviest rain passes, and when it clears. The frames on this page are labelled with their valid time so you can read the hourly progression directly.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>How accurate is future radar?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Future radar is most accurate in the first 30 to 60 minutes, especially for steady, organized rain systems that move predictably. It is less reliable for fast-developing scattered thunderstorms, which can form, merge, or fade faster than the model expects, and for exact rain/snow lines in winter. Treat frames several hours ahead as the expected pattern, not a guarantee for one street, and compare with the live radar loop as the time approaches.
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>What is the difference between live radar and future radar?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Live radar is observation: NOAA NEXRAD stations measure precipitation that is actually falling, updated every few minutes. Future radar is prediction: a model simulates reflectivity for times that have not happened yet. Use live radar to see what is happening now, and future radar to plan the next few hours — and expect the future view to shift slightly with each hourly model run.
+                        </div>
+                    </div>
+
+                    <h3>About This Page</h3>
+                    <p style="font-size:0.88rem;">Published: 26 December 2026 &bull; Updated: 26 December 2026. Sources: NOAA / National Weather Service &mdash; HRRR model (High-Resolution Rapid Refresh); Iowa State University Iowa Environmental Mesonet (IEM) &mdash; HRRR simulated reflectivity tile service (mesonet.agron.iastate.edu); National Weather Service &mdash; radar.weather.gov. Future radar frames are model-simulated reflectivity from the latest hourly HRRR run, not observed radar; each frame is labelled with its valid time.</p>
+                </div>
+
+                <!-- Sidebar -->
+                <div>
+                    <div class="sidebar-card">
+                        <h3>🚨 Active NWS Alerts</h3>
+                        <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:12px;">Live watches &amp; warnings across the US:</p>
+                        <p id="alertsUpdated" style="font-size:0.8rem;color:var(--text-muted);margin:0 0 12px;">Alerts feed: checking live data from the National Weather Service&hellip;</p>
+                        <div id="alertsFeed" style="display:flex;flex-direction:column;gap:10px;">
+                            <div style="font-size:0.85rem;color:var(--text-muted);">Fetching NOAA emergency warnings…</div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card" style="margin-top:20px;">
+                        <h3>🔍 Search Local Forecast</h3>
+                        <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:12px;">Want detailed hourly forecasts, temperature, UV, and Air Quality (AQI) for your location?</p>
+                        <a href="/" class="play-btn" style="text-align:center;display:block;text-decoration:none;">Go to City &amp; ZIP Search →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Sources -->
+        <section id="sources">
+            <h2>&#128218; Sources &amp; Data for This Page</h2>
+            <p>Future radar frames on this page are NOAA HRRR model simulations, checked on December 26, 2026.</p>
+            <ul style="font-size:0.92rem;line-height:1.8;opacity:.92;padding-left:20px;">
+                <li>NOAA / National Weather Service &mdash; HRRR (High-Resolution Rapid Refresh) model.</li>
+                <li><a href="https://mesonet.agron.iastate.edu/" target="_blank" rel="noopener">Iowa State University Iowa Environmental Mesonet (IEM)</a> &mdash; HRRR simulated reflectivity tiles.</li>
+                <li>Alerts: <a href="https://api.weather.gov/" target="_blank" rel="noopener">National Weather Service API</a> &mdash; active warnings and watches, straight from NWS.</li>
+                <li>Radar maps: <a href="https://radar.weather.gov/" target="_blank" rel="noopener">National Weather Service radar</a> (radar.weather.gov).</li>
+            </ul>
+            <p style="font-size:0.88rem;margin-top:14px;">How we source our data: <a href="/about.html#how-we-source-data">see our sourcing note</a>.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="/">Live Weather Radar Map</a>
+                <a href="/national-radar-loop.html">National Radar Loop (HD)</a>
+                <a href="/future-weather-radar.html">Future Weather Radar</a>
+                <a href="/hurricane-tracker.html" style="color:#ef4444;font-weight:700;">Live Hurricane Tracker</a>
+                <a href="/radar-tools.html">Radar Tools</a>
+                <a href="/cities/miami-fl.html">Miami Radar</a>
+                <a href="/cities/tampa-fl.html">Tampa Radar</a>
+                <a href="/cities/houston-tx.html">Houston Radar</a>
+                <a href="/cities/chicago-il.html">Chicago Radar</a>
+                <a href="/cities/oklahoma-city-ok.html">Oklahoma City Radar</a>
+                <a href="/privacy-policy.html">Privacy Policy</a>
+                <a href="/terms-of-service.html">Terms of Service</a>
+                <a href="/disclaimer.html">Disclaimer</a>
+                <a href="/about.html">About Us</a>
+                <a href="/contact.html">Contact Us</a>
+            </div>
+            <p>© 2026 Weather Radar USA • Data Source: NOAA HRRR via Iowa State IEM • Canonical: <a href="https://weatherradarusa.online/future-weather-radar.html">https://weatherradarusa.online/future-weather-radar.html</a></p>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Cookie and Privacy Consent">
+        <div class="cookie-text">
+            🍪 <strong>Cookie &amp; Privacy Notice:</strong> We use cookies to analyze radar traffic, remember preferences, and serve relevant Google advertisements. By using our site, you agree to our <a href="/privacy-policy.html">Privacy Policy</a> and <a href="/terms-of-service.html">Terms</a>.
+        </div>
+        <button class="cookie-btn" onclick="acceptCookieConsent()">Accept &amp; Continue</button>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <script>
+        // ==========================================
+        // 🔮 FUTURE RADAR ENGINE (2026-12-26)
+        // ==========================================
+        // Future radar = NOAA HRRR simulated reflectivity tiles via
+        // Iowa State University's IEM service (same source as the
+        // homepage "Next 2 hours" view). Layer template
+        // hrrr::REFD-FXXXX-0, FXXXX = forecast minute. HRRR runs
+        // hourly; the latest run is available ~:50 past the hour for
+        // the previous hour's initialization. Frames shown:
+        // +1h, +2h, +4h, +6h, +12h from run init — always in the
+        // future, each labelled with its valid local time.
+        let map = null;
+        let baseTileLayer = null;
+        let futureLayer = null;
+        let futureFrames = [];
+        let futureIndex = 0;
+        let futureTimer = null;
+
+        const REGIONS = {
+            us: { center: [38.5, -96.5], zoom: 4 },
+            southeast: { center: [29.5, -84.0], zoom: 6 },
+            texas: { center: [31.0, -97.5], zoom: 6 },
+            northeast: { center: [41.5, -74.5], zoom: 6 },
+            midwest: { center: [41.0, -87.5], zoom: 6 },
+            west: { center: [37.0, -119.5], zoom: 6 },
+            plains: { center: [36.5, -97.5], zoom: 6 }
+        };
+
+        function zoomRegion(reg) {
+            const conf = REGIONS[reg] || REGIONS.us;
+            if (map) map.flyTo(conf.center, conf.zoom, { duration: 1.1 });
+            document.querySelectorAll('.region-btn').forEach(btn => btn.classList.remove('active'));
+            if (event && event.target) event.target.classList.add('active');
+        }
+
+        function hrrrRunInit() {
+            const now = new Date();
+            const init = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), now.getUTCHours(), 0, 0));
+            if (now.getUTCMinutes() < 50) init.setUTCHours(init.getUTCHours() - 1);
+            return init;
+        }
+
+        function buildFutureFrames() {
+            const init = hrrrRunInit();
+            const initSec = Math.floor(init.getTime() / 1000);
+            return [60, 120, 240, 360, 720].map(function (m) {
+                return {
+                    minutes: m,
+                    valid: new Date((initSec + m * 60) * 1000),
+                    layer: 'hrrr::REFD-F' + String(m).padStart(4, '0') + '-0',
+                    runInit: init
+                };
+            });
+        }
+
+        function formatValidTime(date) {
+            return date.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit', hour12: true });
+        }
+
+        function renderFrameButtons() {
+            const wrap = document.getElementById('futureFrameBtns');
+            if (!wrap) return;
+            wrap.innerHTML = futureFrames.map(function (f, i) {
+                const label = '+' + (f.minutes / 60) + 'h';
+                return '<button type="button" class="region-btn' + (i === futureIndex ? ' active' : '') + '" style="border:none;border-radius:0;" onclick="showFutureFrame(' + i + ')" title="Future radar valid ' + formatValidTime(f.valid) + ' your local time">' + label + '</button>';
+            }).join('');
+        }
+
+        function showFutureFrame(i) {
+            if (!map || !futureFrames.length) return;
+            futureIndex = i;
+            const f = futureFrames[i];
+            const url = 'https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/' + f.layer + '/{z}/{x}/{y}.png';
+            if (futureLayer) map.removeLayer(futureLayer);
+            futureLayer = L.tileLayer(url, { opacity: 0.75, zIndex: 10, maxZoom: 12 }).addTo(map);
+            let tileErrors = 0;
+            futureLayer.on('tileerror', function () {
+                tileErrors++;
+                if (tileErrors === 6) {
+                    const err = document.getElementById('futureError');
+                    if (err) {
+                        err.style.display = 'block';
+                        err.innerHTML = 'The future radar layer is having trouble loading from the NOAA HRRR tile service. The live radar still works: <a href="/national-radar-loop.html">open the National Radar Loop</a>. This page retries automatically.';
+                    }
+                }
+            });
+            const aheadH = Math.max(0, Math.round((f.valid - Date.now()) / 360000) / 10);
+            const upd = document.getElementById('radarUpdated');
+            if (upd) upd.textContent = 'Future radar valid ' + formatValidTime(f.valid) + ' your local time (about ' + aheadH + ' hours from now) • NOAA HRRR model run ' + f.runInit.toLocaleString('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true }) + ' UTC • Simulated reflectivity — a forecast, not observed radar • Source: NOAA HRRR via Iowa State IEM';
+            const badge = document.getElementById('futureStatusBadge');
+            if (badge) badge.textContent = '🔮 Future Radar • +' + (f.minutes / 60) + 'h';
+            renderFrameButtons();
+        }
+
+        function toggleFuturePlay() {
+            const btn = document.getElementById('futurePlayBtn');
+            if (futureTimer) {
+                clearInterval(futureTimer);
+                futureTimer = null;
+                if (btn) btn.textContent = '▶ Play';
+            } else {
+                if (btn) btn.textContent = '⏸ Pause';
+                futureTimer = setInterval(function () {
+                    showFutureFrame((futureIndex + 1) % futureFrames.length);
+                }, 1400);
+            }
+        }
+
+        function refreshFutureData() {
+            futureFrames = buildFutureFrames();
+            showFutureFrame(futureIndex);
+        }
+
+        function initMap() {
+            map = L.map('radarMap', {
+                center: [38.5, -96.5],
+                zoom: 4,
+                minZoom: 3,
+                maxZoom: 12,
+                zoomControl: true,
+                attributionControl: false
+            });
+            L.control.attribution({ position: 'bottomright', prefix: false })
+                .addAttribution('&copy; CARTO &copy; OSM | Future radar: NOAA HRRR via <a href="https://mesonet.agron.iastate.edu/">Iowa State IEM</a>')
+                .addTo(map);
+            updateBaseMap();
+            futureFrames = buildFutureFrames();
+            showFutureFrame(0);
+            setTimeout(() => { if (map) map.invalidateSize(); }, 150);
+            setTimeout(() => { if (map) map.invalidateSize(); }, 600);
+            window.addEventListener('resize', () => { if (map) map.invalidateSize(); });
+        }
+
+        function updateBaseMap() {
+            if (!map) return;
+            if (baseTileLayer) map.removeLayer(baseTileLayer);
+            const tileUrl = 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_552e_1_9ae0169e1876e5cd9d3919cd';
+            baseTileLayer = L.tileLayer(tileUrl, { subdomains: 'abcd', maxZoom: 19 }).addTo(map);
+            baseTileLayer.on('tileerror', function() {
+                if (!window._osmFallback) {
+                    window._osmFallback = true;
+                    map.removeLayer(baseTileLayer);
+                    baseTileLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(map);
+                }
+            });
+        }
+
+        function toggleRadarFullscreen() {
+            const el = document.querySelector('.radar-box');
+            if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+                if (el.requestFullscreen) el.requestFullscreen();
+                else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+            } else {
+                if (document.exitFullscreen) document.exitFullscreen();
+                else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+            }
+        }
+        document.addEventListener('fullscreenchange', () => {
+            if (map) setTimeout(() => map.invalidateSize(), 200);
+        });
+
+        function toggleFaq(btn) {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        }
+
+        let lastAlertsUpdate = null;
+        function formatFeedTime(date) {
+            return date.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true });
+        }
+        async function fetchSidebarAlerts(attempt) {
+            attempt = attempt || 0;
+            const feed = document.getElementById('alertsFeed');
+            if (!feed) return;
+            const upd = document.getElementById('alertsUpdated');
+            try {
+                const res = await fetch('https://api.weather.gov/alerts/active?status=actual&message_type=alert');
+                if (!res.ok) throw new Error('NWS alerts API returned status ' + res.status);
+                const data = await res.json();
+                const features = data.features || [];
+                lastAlertsUpdate = new Date();
+                if (upd) upd.textContent = 'Alerts last updated: ' + formatFeedTime(lastAlertsUpdate) + ' \u2022 Source: National Weather Service (api.weather.gov)';
+                if (!features.length) {
+                    feed.innerHTML = '<div style="font-size:0.85rem;color:var(--text-muted);">No major severe emergency alerts right now. Radar operations normal.</div>';
+                    return;
+                }
+                feed.innerHTML = features.slice(0, 5).map(f => {
+                    const p = f.properties;
+                    return `
+                        <div style="background:var(--bg-elevated);border-left:3px solid var(--danger);border-radius:6px;padding:8px 12px;font-size:0.82rem;">
+                            <strong style="color:var(--danger);">${p.event || 'Severe Alert'}</strong>
+                            <div style="color:var(--text-muted);margin-top:2px;">\uD83D\uDCCD ${(p.areaDesc || 'USA').slice(0, 50)}</div>
+                        </div>
+                    `;
+                }).join('');
+            } catch (err) {
+                console.warn('NWS Alerts fetch error:', err);
+                if (attempt < 2) {
+                    setTimeout(() => fetchSidebarAlerts(attempt + 1), 3000);
+                    return;
+                }
+                const lastOk = lastAlertsUpdate ? ' Last successful update: ' + formatFeedTime(lastAlertsUpdate) + '.' : '';
+                feed.innerHTML = '<div style="font-size:0.85rem;color:var(--text-muted);">Alert feed temporarily unavailable. Last checked: ' + formatFeedTime(new Date()) + '.' + lastOk + ' Retrying automatically &mdash; see radar.weather.gov.</div>';
+                setTimeout(() => fetchSidebarAlerts(0), 60000);
+            }
+        }
+
+        function checkCookieConsent() {
+            if (!localStorage.getItem('wr_cookie_consent')) {
+                setTimeout(() => {
+                    const banner = document.getElementById('cookieBanner');
+                    if (banner) banner.classList.add('show');
+                }, 1200);
+            }
+        }
+
+        function acceptCookieConsent() {
+            localStorage.setItem('wr_cookie_consent', 'accepted');
+            const banner = document.getElementById('cookieBanner');
+            if (banner) banner.classList.remove('show');
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.remove('theme-dark');
+            document.body.classList.add('theme-light');
+            initMap();
+            fetchSidebarAlerts();
+            setInterval(fetchSidebarAlerts, 300000);
+            setInterval(refreshFutureData, 900000);
+            checkCookieConsent();
+            try {
+                const params = new URLSearchParams(window.location.search);
+                const reg = params.get('region');
+                if (reg && typeof zoomRegion === 'function') {
+                    setTimeout(() => zoomRegion(reg), 250);
+                }
+            } catch (e) {}
+        });
+    </script>
+</body>
+</html>
